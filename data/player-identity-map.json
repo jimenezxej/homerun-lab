@@ -1,12 +1,12 @@
 {
   "version": "8.0",
-  "updatedAt": "2026-07-09T11:48:58.713092",
+  "updatedAt": "2026-07-09T11:58:11.455520",
   "season": 2026,
   "totalHitters": 234,
-  "resolvedCount": 227,
-  "trustedCount": 227,
-  "suspiciousCount": 0,
-  "unresolvedCount": 7,
+  "resolvedCount": 228,
+  "trustedCount": 217,
+  "suspiciousCount": 11,
+  "unresolvedCount": 6,
   "identities": {
     "PIT|Mangum": {
       "slateKey": "PIT|Mangum",
@@ -16,7 +16,7 @@
       "resolvedMlbName": "Jake Mangum",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -29,7 +29,7 @@
       "resolvedMlbName": "Brandon Lowe",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -42,7 +42,7 @@
       "resolvedMlbName": "Bryan Reynolds",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -55,7 +55,7 @@
       "resolvedMlbName": "Esmerlyn Valdez",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -68,7 +68,7 @@
       "resolvedMlbName": "Ryan O'Hearn",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -81,7 +81,7 @@
       "resolvedMlbName": "Nick Gonzales",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -94,7 +94,7 @@
       "resolvedMlbName": "Tyler Callihan",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -107,7 +107,7 @@
       "resolvedMlbName": "Rafael Flores Jr.",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -120,7 +120,7 @@
       "resolvedMlbName": "Jared Triolo",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -133,7 +133,7 @@
       "resolvedMlbName": "Michael Harris II",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -146,7 +146,7 @@
       "resolvedMlbName": "Ozzie Albies",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -159,7 +159,7 @@
       "resolvedMlbName": "Matt Olson",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -172,7 +172,7 @@
       "resolvedMlbName": "Drake Baldwin",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -185,7 +185,7 @@
       "resolvedMlbName": "Mauricio Dub\u00f3n",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -212,7 +212,7 @@
       "resolvedMlbName": "Austin Riley",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -225,7 +225,7 @@
       "resolvedMlbName": "Mike Yastrzemski",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -238,7 +238,7 @@
       "resolvedMlbName": "Jim Jarvis",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -251,7 +251,7 @@
       "resolvedMlbName": "A.J. Ewing",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -264,7 +264,7 @@
       "resolvedMlbName": "Juan Soto",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -277,7 +277,7 @@
       "resolvedMlbName": "Bo Bichette",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -290,7 +290,7 @@
       "resolvedMlbName": "Carson Benge",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -303,7 +303,7 @@
       "resolvedMlbName": "Francisco Alvarez",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -329,7 +329,7 @@
       "resolvedMlbName": "Mark Vientos",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -342,7 +342,7 @@
       "resolvedMlbName": "Brett Baty",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -355,7 +355,7 @@
       "resolvedMlbName": "Luis Torrens",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -368,7 +368,7 @@
       "resolvedMlbName": "Lane Thomas",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -381,7 +381,7 @@
       "resolvedMlbName": "Bobby Witt Jr.",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -394,7 +394,7 @@
       "resolvedMlbName": "Salvador Perez",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -407,7 +407,7 @@
       "resolvedMlbName": "Starling Marte",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -420,7 +420,7 @@
       "resolvedMlbName": "Nick Loftin",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -433,7 +433,7 @@
       "resolvedMlbName": "Jac Caglianone",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -446,7 +446,7 @@
       "resolvedMlbName": "Isaac Collins",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -459,7 +459,7 @@
       "resolvedMlbName": "Tyler Tolbert",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -472,7 +472,7 @@
       "resolvedMlbName": "Luke Maile",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -498,7 +498,7 @@
       "resolvedMlbName": "Jonathan Aranda",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -511,7 +511,7 @@
       "resolvedMlbName": "Junior Caminero",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -524,7 +524,7 @@
       "resolvedMlbName": "Victor Mesa Jr.",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -537,7 +537,7 @@
       "resolvedMlbName": "Ryan Vilade",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -550,9 +550,9 @@
       "resolvedMlbName": "Chandler Simpson",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "TB|Williamson": {
@@ -563,9 +563,9 @@
       "resolvedMlbName": "Ben Williamson",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "TB|Walls": {
@@ -576,7 +576,7 @@
       "resolvedMlbName": "Taylor Walls",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -589,7 +589,7 @@
       "resolvedMlbName": "Nick Fortes",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -602,7 +602,7 @@
       "resolvedMlbName": "Trent Grisham",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -615,7 +615,7 @@
       "resolvedMlbName": "Ben Rice",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -628,9 +628,9 @@
       "resolvedMlbName": "Jasson Dom\u00ednguez",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "NYY|Bellinger": {
@@ -641,7 +641,7 @@
       "resolvedMlbName": "Cody Bellinger",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -654,7 +654,7 @@
       "resolvedMlbName": "Jos\u00e9 Caballero",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -667,7 +667,7 @@
       "resolvedMlbName": "Jazz Chisholm Jr.",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -680,7 +680,7 @@
       "resolvedMlbName": "Max Schuemann",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -693,7 +693,7 @@
       "resolvedMlbName": "Ryan McMahon",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -706,7 +706,7 @@
       "resolvedMlbName": "Austin Wells",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -719,7 +719,7 @@
       "resolvedMlbName": "Adley Rutschman",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -732,7 +732,7 @@
       "resolvedMlbName": "Taylor Ward",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -745,9 +745,9 @@
       "resolvedMlbName": "Gunnar Henderson",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "BAL|Alonso": {
@@ -758,7 +758,7 @@
       "resolvedMlbName": "Pete Alonso",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -771,7 +771,7 @@
       "resolvedMlbName": "Tyler O'Neill",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -784,7 +784,7 @@
       "resolvedMlbName": "Coby Mayo",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -797,7 +797,7 @@
       "resolvedMlbName": "Samuel Basallo",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -810,9 +810,9 @@
       "resolvedMlbName": "Blaze Alexander",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "fuzzy:0.93",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "BAL|Taveras, L": {
@@ -823,7 +823,7 @@
       "resolvedMlbName": "Leody Taveras",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -849,7 +849,7 @@
       "resolvedMlbName": "Alex Bregman",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -862,7 +862,7 @@
       "resolvedMlbName": "Seiya Suzuki",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -875,7 +875,7 @@
       "resolvedMlbName": "Carson Kelly",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -888,7 +888,7 @@
       "resolvedMlbName": "Michael Busch",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -901,7 +901,7 @@
       "resolvedMlbName": "Nico Hoerner",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -914,7 +914,7 @@
       "resolvedMlbName": "Ian Happ",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -927,7 +927,7 @@
       "resolvedMlbName": "Dansby Swanson",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -940,24 +940,23 @@
       "resolvedMlbName": "Miguel Amaya",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
     },
-    "MIN|Martin": {
-      "slateKey": "MIN|Martin",
-      "name": "Martin",
+    "MIN|Larnach": {
+      "slateKey": "MIN|Larnach",
+      "name": "Larnach",
       "team": "MIN",
-      "method": "unresolved",
-      "parts": {
-        "full": "martin",
-        "firstInitial": null,
-        "last": "martin",
-        "suffix": null
-      },
-      "resolved": false,
-      "trusted": false
+      "playerId": 663616,
+      "resolvedMlbName": "Trevor Larnach",
+      "resolvedCurrentTeam": null,
+      "position": "LF",
+      "method": "last_name:unique",
+      "suspicious": false,
+      "trusted": true,
+      "resolved": true
     },
     "MIN|Lee, B": {
       "slateKey": "MIN|Lee, B",
@@ -967,7 +966,7 @@
       "resolvedMlbName": "Brooks Lee",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -980,7 +979,7 @@
       "resolvedMlbName": "Kody Clemens",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -993,7 +992,7 @@
       "resolvedMlbName": "Josh Bell",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1006,33 +1005,7 @@
       "resolvedMlbName": "Royce Lewis",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
-      "resolved": true
-    },
-    "MIN|Jackson, A": {
-      "slateKey": "MIN|Jackson, A",
-      "name": "Jackson, A",
-      "team": "MIN",
-      "playerId": 656577,
-      "resolvedMlbName": "Alex Jackson",
-      "resolvedCurrentTeam": null,
-      "position": "C",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
-      "resolved": true
-    },
-    "MIN|Keaschall": {
-      "slateKey": "MIN|Keaschall",
-      "name": "Keaschall",
-      "team": "MIN",
-      "playerId": 807712,
-      "resolvedMlbName": "Luke Keaschall",
-      "resolvedCurrentTeam": null,
-      "position": "2B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1045,20 +1018,46 @@
       "resolvedMlbName": "Alan Roden",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
     },
-    "MIN|Kreidler": {
-      "slateKey": "MIN|Kreidler",
-      "name": "Kreidler",
+    "MIN|Keaschall": {
+      "slateKey": "MIN|Keaschall",
+      "name": "Keaschall",
       "team": "MIN",
-      "playerId": 668952,
-      "resolvedMlbName": "Ryan Kreidler",
+      "playerId": 807712,
+      "resolvedMlbName": "Luke Keaschall",
       "resolvedCurrentTeam": null,
-      "position": "CF",
-      "method": "direct_id",
+      "position": "2B",
+      "method": "last_name:unique",
+      "suspicious": false,
+      "trusted": true,
+      "resolved": true
+    },
+    "MIN|Gray, T": {
+      "slateKey": "MIN|Gray, T",
+      "name": "Gray, T",
+      "team": "MIN",
+      "playerId": 656484,
+      "resolvedMlbName": "Tristan Gray",
+      "resolvedCurrentTeam": null,
+      "position": "SS",
+      "method": "last_first_initial:unique",
+      "suspicious": false,
+      "trusted": true,
+      "resolved": true
+    },
+    "MIN|Jackson, A": {
+      "slateKey": "MIN|Jackson, A",
+      "name": "Jackson, A",
+      "team": "MIN",
+      "playerId": 656577,
+      "resolvedMlbName": "Alex Jackson",
+      "resolvedCurrentTeam": null,
+      "position": "C",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1071,7 +1070,7 @@
       "resolvedMlbName": "Travis Bazzana",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1084,7 +1083,7 @@
       "resolvedMlbName": "Brayan Rocchio",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1097,7 +1096,7 @@
       "resolvedMlbName": "Chase DeLauter",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1110,7 +1109,7 @@
       "resolvedMlbName": "Kyle Manzardo",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1123,9 +1122,9 @@
       "resolvedMlbName": "Kahlil Watson",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "CLE|Arias, G": {
@@ -1136,7 +1135,7 @@
       "resolvedMlbName": "Gabriel Arias",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1149,7 +1148,7 @@
       "resolvedMlbName": "Daniel Schneemann",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1162,7 +1161,7 @@
       "resolvedMlbName": "Patrick Bailey",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1175,7 +1174,7 @@
       "resolvedMlbName": "Steven Kwan",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1188,7 +1187,7 @@
       "resolvedMlbName": "Chase Meidroth",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1201,7 +1200,7 @@
       "resolvedMlbName": "Randal Grichuk",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1214,7 +1213,7 @@
       "resolvedMlbName": "Miguel Vargas",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1227,7 +1226,7 @@
       "resolvedMlbName": "Colson Montgomery",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1240,7 +1239,7 @@
       "resolvedMlbName": "Junior Perez",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1253,7 +1252,7 @@
       "resolvedMlbName": "Sam Antonacci",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1266,7 +1265,7 @@
       "resolvedMlbName": "Braden Montgomery",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1279,9 +1278,9 @@
       "resolvedMlbName": "Luisangel Acu\u00f1a",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "CWS|Romo": {
@@ -1292,7 +1291,7 @@
       "resolvedMlbName": "Drew Romo",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1305,7 +1304,7 @@
       "resolvedMlbName": "Anthony Seigler",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1318,7 +1317,7 @@
       "resolvedMlbName": "Ceddanne Rafaela",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1331,7 +1330,7 @@
       "resolvedMlbName": "Wilyer Abreu",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1344,7 +1343,7 @@
       "resolvedMlbName": "Romy Gonzalez",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1357,7 +1356,7 @@
       "resolvedMlbName": "Caleb Durbin",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1370,7 +1369,7 @@
       "resolvedMlbName": "Andruw Monasterio",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1383,7 +1382,7 @@
       "resolvedMlbName": "Nate Eaton",
       "resolvedCurrentTeam": null,
       "position": "OF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1396,7 +1395,7 @@
       "resolvedMlbName": "Brett Harris",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1409,7 +1408,7 @@
       "resolvedMlbName": "Connor Wong",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1422,7 +1421,7 @@
       "resolvedMlbName": "Matt Vierling",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1449,7 +1448,7 @@
       "resolvedMlbName": "Kevin McGonigle",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1462,7 +1461,7 @@
       "resolvedMlbName": "Spencer Torkelson",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1475,7 +1474,7 @@
       "resolvedMlbName": "Riley Greene",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1488,7 +1487,7 @@
       "resolvedMlbName": "Colt Keith",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1501,7 +1500,7 @@
       "resolvedMlbName": "James Outman",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1514,7 +1513,7 @@
       "resolvedMlbName": "Kerry Carpenter",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1527,7 +1526,7 @@
       "resolvedMlbName": "Zach McKinstry",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1540,7 +1539,7 @@
       "resolvedMlbName": "Zack Gelof",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1553,7 +1552,7 @@
       "resolvedMlbName": "Jeff McNeil",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1566,7 +1565,7 @@
       "resolvedMlbName": "Shea Langeliers",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1579,7 +1578,7 @@
       "resolvedMlbName": "Tyler Soderstrom",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1592,7 +1591,7 @@
       "resolvedMlbName": "Jacob Wilson",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1605,7 +1604,7 @@
       "resolvedMlbName": "Lawrence Butler",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1618,7 +1617,7 @@
       "resolvedMlbName": "Joshua Kuroda-Grauer",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1631,7 +1630,7 @@
       "resolvedMlbName": "Carlos Cortes",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1644,7 +1643,7 @@
       "resolvedMlbName": "Henry Bolte",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1657,7 +1656,7 @@
       "resolvedMlbName": "Liam Hicks",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1670,7 +1669,7 @@
       "resolvedMlbName": "Otto Lopez",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1683,7 +1682,7 @@
       "resolvedMlbName": "Xavier Edwards",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1696,7 +1695,7 @@
       "resolvedMlbName": "Kyle Stowers",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1709,7 +1708,7 @@
       "resolvedMlbName": "Griffin Conine",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1722,7 +1721,7 @@
       "resolvedMlbName": "Heriberto Hern\u00e1ndez",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1735,7 +1734,7 @@
       "resolvedMlbName": "Jakob Marsee",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1748,7 +1747,7 @@
       "resolvedMlbName": "Joe Mack",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1761,7 +1760,7 @@
       "resolvedMlbName": "Javier Sanoja",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1774,9 +1773,9 @@
       "resolvedMlbName": "J.P. Crawford",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "SEA|Arozarena": {
@@ -1787,7 +1786,7 @@
       "resolvedMlbName": "Randy Arozarena",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1800,7 +1799,7 @@
       "resolvedMlbName": "Dominic Canzone",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1813,7 +1812,7 @@
       "resolvedMlbName": "Cal Raleigh",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1826,7 +1825,7 @@
       "resolvedMlbName": "Josh Naylor",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1839,7 +1838,7 @@
       "resolvedMlbName": "Luke Raley",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1865,7 +1864,7 @@
       "resolvedMlbName": "Victor Robles",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1878,7 +1877,7 @@
       "resolvedMlbName": "Colt Emerson",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1904,7 +1903,7 @@
       "resolvedMlbName": "Sal Stewart",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1917,7 +1916,7 @@
       "resolvedMlbName": "JJ Bleday",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1930,7 +1929,7 @@
       "resolvedMlbName": "Eugenio Su\u00e1rez",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1943,7 +1942,7 @@
       "resolvedMlbName": "Spencer Steer",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1956,7 +1955,7 @@
       "resolvedMlbName": "Noelvi Marte",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1969,7 +1968,7 @@
       "resolvedMlbName": "Jose Trevino",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1982,7 +1981,7 @@
       "resolvedMlbName": "Edwin Arroyo",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -1995,7 +1994,7 @@
       "resolvedMlbName": "TJ Friedl",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2008,7 +2007,7 @@
       "resolvedMlbName": "Bryce Harper",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2021,7 +2020,7 @@
       "resolvedMlbName": "Kyle Schwarber",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2034,7 +2033,7 @@
       "resolvedMlbName": "Brandon Marsh",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2047,7 +2046,7 @@
       "resolvedMlbName": "Bryson Stott",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2060,7 +2059,7 @@
       "resolvedMlbName": "Alec Bohm",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2073,7 +2072,7 @@
       "resolvedMlbName": "Gabriel Rincones Jr.",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2086,9 +2085,9 @@
       "resolvedMlbName": "J.P. Crawford",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "PHI|March\u00e1n": {
@@ -2099,7 +2098,7 @@
       "resolvedMlbName": "Rafael March\u00e1n",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2112,7 +2111,7 @@
       "resolvedMlbName": "Edmundo Sosa",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2138,9 +2137,9 @@
       "resolvedMlbName": "Iv\u00e1n Herrera",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "STL|Walker, J": {
@@ -2165,7 +2164,7 @@
       "resolvedMlbName": "Nathan Church",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2178,7 +2177,7 @@
       "resolvedMlbName": "Alec Burleson",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2205,7 +2204,7 @@
       "resolvedMlbName": "Blaze Jordan",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2218,7 +2217,7 @@
       "resolvedMlbName": "Lars Nootbaar",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2231,7 +2230,7 @@
       "resolvedMlbName": "Pedro Pag\u00e9s",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2244,7 +2243,7 @@
       "resolvedMlbName": "Christian Yelich",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2257,7 +2256,7 @@
       "resolvedMlbName": "Jackson Chourio",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2270,7 +2269,7 @@
       "resolvedMlbName": "Jake Bauers",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2283,9 +2282,9 @@
       "resolvedMlbName": "William Contreras",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
-      "suspicious": false,
-      "trusted": true,
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
       "resolved": true
     },
     "MIL|Mitchell": {
@@ -2296,7 +2295,7 @@
       "resolvedMlbName": "Garrett Mitchell",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2309,7 +2308,7 @@
       "resolvedMlbName": "Luis Lara",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2322,7 +2321,7 @@
       "resolvedMlbName": "Cooper Pratt",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2335,7 +2334,7 @@
       "resolvedMlbName": "Sal Frelick",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2348,7 +2347,7 @@
       "resolvedMlbName": "Andrew Vaughn",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2361,7 +2360,7 @@
       "resolvedMlbName": "Kyle Higashioka",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2387,7 +2386,7 @@
       "resolvedMlbName": "Jake Burger",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2400,7 +2399,7 @@
       "resolvedMlbName": "Justin Foscue",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2413,7 +2412,7 @@
       "resolvedMlbName": "Ezequiel Duran",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2426,7 +2425,7 @@
       "resolvedMlbName": "Evan Carter",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2439,7 +2438,7 @@
       "resolvedMlbName": "Alejandro Osuna",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2466,7 +2465,7 @@
       "resolvedMlbName": "Cam Cauley",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2479,7 +2478,7 @@
       "resolvedMlbName": "Zach Neto",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2492,7 +2491,7 @@
       "resolvedMlbName": "Mike Trout",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2505,7 +2504,7 @@
       "resolvedMlbName": "Vaughn Grissom",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2518,7 +2517,7 @@
       "resolvedMlbName": "Jo Adell",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2531,7 +2530,7 @@
       "resolvedMlbName": "Denzer Guzman",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2544,7 +2543,7 @@
       "resolvedMlbName": "Oswald Peraza",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2557,7 +2556,7 @@
       "resolvedMlbName": "Jose Siri",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2583,7 +2582,7 @@
       "resolvedMlbName": "Josh Lowe",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2596,7 +2595,7 @@
       "resolvedMlbName": "Fernando Tatis Jr.",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2609,7 +2608,7 @@
       "resolvedMlbName": "Jackson Merrill",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2622,7 +2621,7 @@
       "resolvedMlbName": "Xander Bogaerts",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2635,7 +2634,7 @@
       "resolvedMlbName": "Gavin Sheets",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2648,7 +2647,7 @@
       "resolvedMlbName": "Jake Cronenworth",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2661,7 +2660,7 @@
       "resolvedMlbName": "Luis Campusano",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2674,7 +2673,7 @@
       "resolvedMlbName": "Miguel Andujar",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2687,7 +2686,7 @@
       "resolvedMlbName": "Jase Bowen",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2700,7 +2699,7 @@
       "resolvedMlbName": "Sung-Mun Song",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2713,7 +2712,7 @@
       "resolvedMlbName": "Ketel Marte",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2726,7 +2725,7 @@
       "resolvedMlbName": "Ildemaro Vargas",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2739,7 +2738,7 @@
       "resolvedMlbName": "Corbin Carroll",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2752,7 +2751,7 @@
       "resolvedMlbName": "Gabriel Moreno",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2765,7 +2764,7 @@
       "resolvedMlbName": "Max Kepler",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2778,7 +2777,7 @@
       "resolvedMlbName": "Lourdes Gurriel Jr.",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_suffix:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2791,7 +2790,7 @@
       "resolvedMlbName": "Nolan Arenado",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2804,7 +2803,7 @@
       "resolvedMlbName": "Pavin Smith",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2817,7 +2816,7 @@
       "resolvedMlbName": "Tommy Troy",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2830,7 +2829,7 @@
       "resolvedMlbName": "Heliot Ramos",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2843,7 +2842,7 @@
       "resolvedMlbName": "Luis Arraez",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2856,7 +2855,7 @@
       "resolvedMlbName": "Casey Schmitt",
       "resolvedCurrentTeam": null,
       "position": "LF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2869,7 +2868,7 @@
       "resolvedMlbName": "Rafael Devers",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2882,7 +2881,7 @@
       "resolvedMlbName": "Jung Hoo Lee",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2895,7 +2894,7 @@
       "resolvedMlbName": "Willy Adames",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2908,7 +2907,7 @@
       "resolvedMlbName": "Bryce Eldridge",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2935,7 +2934,7 @@
       "resolvedMlbName": "Drew Cavanaugh",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2948,7 +2947,7 @@
       "resolvedMlbName": "Jake McCarthy",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2961,7 +2960,7 @@
       "resolvedMlbName": "Hunter Goodman",
       "resolvedCurrentTeam": null,
       "position": "C",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2974,7 +2973,7 @@
       "resolvedMlbName": "Cole Carrigg",
       "resolvedCurrentTeam": null,
       "position": "CF",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -2987,7 +2986,7 @@
       "resolvedMlbName": "TJ Rumfield",
       "resolvedCurrentTeam": null,
       "position": "1B",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -3000,7 +2999,7 @@
       "resolvedMlbName": "Kyle Karros",
       "resolvedCurrentTeam": null,
       "position": "3B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -3013,7 +3012,7 @@
       "resolvedMlbName": "Tyler Freeman",
       "resolvedCurrentTeam": null,
       "position": "RF",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -3026,7 +3025,7 @@
       "resolvedMlbName": "Willi Castro",
       "resolvedCurrentTeam": null,
       "position": "2B",
-      "method": "direct_id",
+      "method": "last_first_initial:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -3039,7 +3038,7 @@
       "resolvedMlbName": "Ezequiel Tovar",
       "resolvedCurrentTeam": null,
       "position": "SS",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
@@ -3052,13 +3051,157 @@
       "resolvedMlbName": "Braxton Fulford",
       "resolvedCurrentTeam": null,
       "position": "DH",
-      "method": "direct_id",
+      "method": "last_name:unique",
       "suspicious": false,
       "trusted": true,
       "resolved": true
     }
   },
-  "suspicious": [],
+  "suspicious": [
+    {
+      "slateKey": "TB|Simpson",
+      "name": "Simpson",
+      "team": "TB",
+      "playerId": 802415,
+      "resolvedMlbName": "Chandler Simpson",
+      "resolvedCurrentTeam": null,
+      "position": "LF",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "TB|Williamson",
+      "name": "Williamson",
+      "team": "TB",
+      "playerId": 810938,
+      "resolvedMlbName": "Ben Williamson",
+      "resolvedCurrentTeam": null,
+      "position": "2B",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "NYY|Dom\u00ednguez",
+      "name": "Dom\u00ednguez",
+      "team": "NYY",
+      "playerId": 691176,
+      "resolvedMlbName": "Jasson Dom\u00ednguez",
+      "resolvedCurrentTeam": null,
+      "position": "RF",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "BAL|Henderson",
+      "name": "Henderson",
+      "team": "BAL",
+      "playerId": 683002,
+      "resolvedMlbName": "Gunnar Henderson",
+      "resolvedCurrentTeam": null,
+      "position": "SS",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "BAL|Alexander",
+      "name": "Alexander",
+      "team": "BAL",
+      "playerId": 677942,
+      "resolvedMlbName": "Blaze Alexander",
+      "resolvedCurrentTeam": null,
+      "position": "3B",
+      "method": "fuzzy:0.93",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "CLE|Watson",
+      "name": "Watson",
+      "team": "CLE",
+      "playerId": 696135,
+      "resolvedMlbName": "Kahlil Watson",
+      "resolvedCurrentTeam": null,
+      "position": "RF",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "CWS|Acu\u00f1a",
+      "name": "Acu\u00f1a",
+      "team": "CWS",
+      "playerId": 682668,
+      "resolvedMlbName": "Luisangel Acu\u00f1a",
+      "resolvedCurrentTeam": null,
+      "position": "SS",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "SEA|Crawford, J",
+      "name": "Crawford, J",
+      "team": "SEA",
+      "playerId": 641487,
+      "resolvedMlbName": "J.P. Crawford",
+      "resolvedCurrentTeam": null,
+      "position": "SS",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "PHI|Crawford",
+      "name": "Crawford",
+      "team": "PHI",
+      "playerId": 641487,
+      "resolvedMlbName": "J.P. Crawford",
+      "resolvedCurrentTeam": null,
+      "position": "SS",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "STL|Herrera",
+      "name": "Herrera",
+      "team": "STL",
+      "playerId": 671056,
+      "resolvedMlbName": "Iv\u00e1n Herrera",
+      "resolvedCurrentTeam": null,
+      "position": "DH",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    },
+    {
+      "slateKey": "MIL|Contreras, Wm",
+      "name": "Contreras, Wm",
+      "team": "MIL",
+      "playerId": 661388,
+      "resolvedMlbName": "William Contreras",
+      "resolvedCurrentTeam": null,
+      "position": "C",
+      "method": "last_name:unsafe_duplicate_first",
+      "suspicious": true,
+      "trusted": false,
+      "resolved": true
+    }
+  ],
   "unresolved": [
     {
       "slateKey": "ATL|Smith, D",
@@ -3069,18 +3212,6 @@
         "full": "smith d",
         "firstInitial": "d",
         "last": "smith",
-        "suffix": null
-      }
-    },
-    {
-      "slateKey": "MIN|Martin",
-      "name": "Martin",
-      "team": "MIN",
-      "method": "unresolved",
-      "parts": {
-        "full": "martin",
-        "firstInitial": null,
-        "last": "martin",
         "suffix": null
       }
     },

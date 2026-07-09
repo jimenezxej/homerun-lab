@@ -1,22 +1,16 @@
 {
   "version": "8.0",
-  "updatedAt": "2026-07-09T11:50:03.374353",
+  "updatedAt": "2026-07-09T11:59:17.562395",
   "totalHitters": 234,
-  "mappedHittersPAgt0": 227,
-  "missingSeasonStats": 7,
+  "mappedHittersPAgt0": 228,
+  "missingSeasonStats": 6,
   "zeroPAHitters": 0,
-  "suspiciousIdentityStats": 0,
+  "suspiciousIdentityStats": 11,
   "sampleStatsReady": true,
   "missing": [
     {
       "name": "Smith, D",
       "team": "ATL",
-      "resolved": null,
-      "reason": "identity_unresolved"
-    },
-    {
-      "name": "Martin",
-      "team": "MIN",
       "resolved": null,
       "reason": "identity_unresolved"
     },
@@ -52,7 +46,74 @@
     }
   ],
   "zeroPA": [],
-  "suspicious": [],
+  "suspicious": [
+    {
+      "name": "Simpson",
+      "team": "TB",
+      "resolved": "Chandler Simpson",
+      "playerId": 802415
+    },
+    {
+      "name": "Williamson",
+      "team": "TB",
+      "resolved": "Ben Williamson",
+      "playerId": 810938
+    },
+    {
+      "name": "Dom\u00ednguez",
+      "team": "NYY",
+      "resolved": "Jasson Dom\u00ednguez",
+      "playerId": 691176
+    },
+    {
+      "name": "Henderson",
+      "team": "BAL",
+      "resolved": "Gunnar Henderson",
+      "playerId": 683002
+    },
+    {
+      "name": "Alexander",
+      "team": "BAL",
+      "resolved": "Blaze Alexander",
+      "playerId": 677942
+    },
+    {
+      "name": "Watson",
+      "team": "CLE",
+      "resolved": "Kahlil Watson",
+      "playerId": 696135
+    },
+    {
+      "name": "Acu\u00f1a",
+      "team": "CWS",
+      "resolved": "Luisangel Acu\u00f1a",
+      "playerId": 682668
+    },
+    {
+      "name": "Crawford, J",
+      "team": "SEA",
+      "resolved": "J.P. Crawford",
+      "playerId": 641487
+    },
+    {
+      "name": "Crawford",
+      "team": "PHI",
+      "resolved": "J.P. Crawford",
+      "playerId": 641487
+    },
+    {
+      "name": "Herrera",
+      "team": "STL",
+      "resolved": "Iv\u00e1n Herrera",
+      "playerId": 671056
+    },
+    {
+      "name": "Contreras, Wm",
+      "team": "MIL",
+      "resolved": "William Contreras",
+      "playerId": 661388
+    }
+  ],
   "mappedPreview": [
     {
       "name": "Mangum",
@@ -421,7 +482,7 @@
       "pa": 339,
       "h": 86,
       "hr": 0,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Williamson",
@@ -430,7 +491,7 @@
       "pa": 211,
       "h": 44,
       "hr": 2,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Walls",
@@ -475,7 +536,7 @@
       "pa": 123,
       "h": 26,
       "hr": 4,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Bellinger",
@@ -556,7 +617,7 @@
       "pa": 422,
       "h": 84,
       "hr": 16,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Alonso",
@@ -601,7 +662,7 @@
       "pa": 234,
       "h": 65,
       "hr": 3,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Taveras, L",
@@ -694,6 +755,15 @@
       "trusted": true
     },
     {
+      "name": "Larnach",
+      "team": "MIN",
+      "resolved": "Trevor Larnach",
+      "pa": 275,
+      "h": 68,
+      "hr": 6,
+      "trusted": true
+    },
+    {
       "name": "Lee, B",
       "team": "MIN",
       "resolved": "Brooks Lee",
@@ -730,12 +800,12 @@
       "trusted": true
     },
     {
-      "name": "Jackson, A",
+      "name": "Roden",
       "team": "MIN",
-      "resolved": "Alex Jackson",
-      "pa": 53,
-      "h": 16,
-      "hr": 1,
+      "resolved": "Alan Roden",
+      "pa": 5,
+      "h": 2,
+      "hr": 0,
       "trusted": true
     },
     {
@@ -748,21 +818,21 @@
       "trusted": true
     },
     {
-      "name": "Roden",
+      "name": "Gray, T",
       "team": "MIN",
-      "resolved": "Alan Roden",
-      "pa": 5,
-      "h": 2,
-      "hr": 0,
+      "resolved": "Tristan Gray",
+      "pa": 173,
+      "h": 36,
+      "hr": 4,
       "trusted": true
     },
     {
-      "name": "Kreidler",
+      "name": "Jackson, A",
       "team": "MIN",
-      "resolved": "Ryan Kreidler",
-      "pa": 137,
-      "h": 31,
-      "hr": 5,
+      "resolved": "Alex Jackson",
+      "pa": 53,
+      "h": 16,
+      "hr": 1,
       "trusted": true
     },
     {
@@ -808,7 +878,7 @@
       "pa": 66,
       "h": 14,
       "hr": 1,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Arias, G",
@@ -916,7 +986,7 @@
       "pa": 156,
       "h": 33,
       "hr": 1,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Romo",
@@ -943,15 +1013,6 @@
       "pa": 349,
       "h": 93,
       "hr": 8,
-      "trusted": true
-    },
-    {
-      "name": "Abreu, W",
-      "team": "BOS",
-      "resolved": "Wilyer Abreu",
-      "pa": 383,
-      "h": 88,
-      "hr": 10,
       "trusted": true
     }
   ]

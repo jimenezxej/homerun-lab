@@ -1,9 +1,9 @@
 {
   "version": "8.0",
-  "updatedAt": "2026-07-09T11:50:02.677330",
-  "mappedCount": 227,
-  "missingCount": 7,
-  "suspiciousAttachedCount": 0,
+  "updatedAt": "2026-07-09T11:59:17.207638",
+  "mappedCount": 228,
+  "missingCount": 6,
+  "suspiciousAttachedCount": 11,
   "mapped": [
     {
       "name": "Mangum",
@@ -413,7 +413,7 @@
       "pa": 339,
       "h": 86,
       "hr": 0,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Williamson",
@@ -423,7 +423,7 @@
       "pa": 211,
       "h": 44,
       "hr": 2,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Walls",
@@ -473,7 +473,7 @@
       "pa": 123,
       "h": 26,
       "hr": 4,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Bellinger",
@@ -563,7 +563,7 @@
       "pa": 422,
       "h": 84,
       "hr": 16,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Alonso",
@@ -613,7 +613,7 @@
       "pa": 234,
       "h": 65,
       "hr": 3,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Taveras, L",
@@ -716,6 +716,16 @@
       "trusted": true
     },
     {
+      "name": "Larnach",
+      "team": "MIN",
+      "resolved": "Trevor Larnach",
+      "playerId": "663616",
+      "pa": 275,
+      "h": 68,
+      "hr": 6,
+      "trusted": true
+    },
+    {
       "name": "Lee, B",
       "team": "MIN",
       "resolved": "Brooks Lee",
@@ -756,13 +766,13 @@
       "trusted": true
     },
     {
-      "name": "Jackson, A",
+      "name": "Roden",
       "team": "MIN",
-      "resolved": "Alex Jackson",
-      "playerId": "656577",
-      "pa": 53,
-      "h": 16,
-      "hr": 1,
+      "resolved": "Alan Roden",
+      "playerId": "702176",
+      "pa": 5,
+      "h": 2,
+      "hr": 0,
       "trusted": true
     },
     {
@@ -776,23 +786,23 @@
       "trusted": true
     },
     {
-      "name": "Roden",
+      "name": "Gray, T",
       "team": "MIN",
-      "resolved": "Alan Roden",
-      "playerId": "702176",
-      "pa": 5,
-      "h": 2,
-      "hr": 0,
+      "resolved": "Tristan Gray",
+      "playerId": "656484",
+      "pa": 173,
+      "h": 36,
+      "hr": 4,
       "trusted": true
     },
     {
-      "name": "Kreidler",
+      "name": "Jackson, A",
       "team": "MIN",
-      "resolved": "Ryan Kreidler",
-      "playerId": "668952",
-      "pa": 137,
-      "h": 31,
-      "hr": 5,
+      "resolved": "Alex Jackson",
+      "playerId": "656577",
+      "pa": 53,
+      "h": 16,
+      "hr": 1,
       "trusted": true
     },
     {
@@ -843,7 +853,7 @@
       "pa": 66,
       "h": 14,
       "hr": 1,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Arias, G",
@@ -963,7 +973,7 @@
       "pa": 156,
       "h": 33,
       "hr": 1,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Romo",
@@ -1333,7 +1343,7 @@
       "pa": 317,
       "h": 57,
       "hr": 10,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Arozarena",
@@ -1573,7 +1583,7 @@
       "pa": 317,
       "h": 57,
       "hr": 10,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "March\u00e1n",
@@ -1613,7 +1623,7 @@
       "pa": 407,
       "h": 83,
       "hr": 11,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Church",
@@ -1703,7 +1713,7 @@
       "pa": 373,
       "h": 95,
       "hr": 9,
-      "trusted": true
+      "trusted": false
     },
     {
       "name": "Mitchell",
@@ -2283,11 +2293,6 @@
       "reason": "identity_unresolved"
     },
     {
-      "name": "Martin",
-      "team": "MIN",
-      "reason": "identity_unresolved"
-    },
-    {
       "name": "Rogers",
       "team": "DET",
       "reason": "identity_unresolved"
@@ -2313,5 +2318,116 @@
       "reason": "identity_unresolved"
     }
   ],
-  "suspiciousAttached": []
+  "suspiciousAttached": [
+    {
+      "name": "Simpson",
+      "team": "TB",
+      "resolved": "Chandler Simpson",
+      "playerId": "802415",
+      "pa": 339,
+      "h": 86,
+      "hr": 0,
+      "trusted": false
+    },
+    {
+      "name": "Williamson",
+      "team": "TB",
+      "resolved": "Ben Williamson",
+      "playerId": "810938",
+      "pa": 211,
+      "h": 44,
+      "hr": 2,
+      "trusted": false
+    },
+    {
+      "name": "Dom\u00ednguez",
+      "team": "NYY",
+      "resolved": "Jasson Dom\u00ednguez",
+      "playerId": "691176",
+      "pa": 123,
+      "h": 26,
+      "hr": 4,
+      "trusted": false
+    },
+    {
+      "name": "Henderson",
+      "team": "BAL",
+      "resolved": "Gunnar Henderson",
+      "playerId": "683002",
+      "pa": 422,
+      "h": 84,
+      "hr": 16,
+      "trusted": false
+    },
+    {
+      "name": "Alexander",
+      "team": "BAL",
+      "resolved": "Blaze Alexander",
+      "playerId": "677942",
+      "pa": 234,
+      "h": 65,
+      "hr": 3,
+      "trusted": false
+    },
+    {
+      "name": "Watson",
+      "team": "CLE",
+      "resolved": "Kahlil Watson",
+      "playerId": "696135",
+      "pa": 66,
+      "h": 14,
+      "hr": 1,
+      "trusted": false
+    },
+    {
+      "name": "Acu\u00f1a",
+      "team": "CWS",
+      "resolved": "Luisangel Acu\u00f1a",
+      "playerId": "682668",
+      "pa": 156,
+      "h": 33,
+      "hr": 1,
+      "trusted": false
+    },
+    {
+      "name": "Crawford, J",
+      "team": "SEA",
+      "resolved": "J.P. Crawford",
+      "playerId": "641487",
+      "pa": 317,
+      "h": 57,
+      "hr": 10,
+      "trusted": false
+    },
+    {
+      "name": "Crawford",
+      "team": "PHI",
+      "resolved": "J.P. Crawford",
+      "playerId": "641487",
+      "pa": 317,
+      "h": 57,
+      "hr": 10,
+      "trusted": false
+    },
+    {
+      "name": "Herrera",
+      "team": "STL",
+      "resolved": "Iv\u00e1n Herrera",
+      "playerId": "671056",
+      "pa": 407,
+      "h": 83,
+      "hr": 11,
+      "trusted": false
+    },
+    {
+      "name": "Contreras, Wm",
+      "team": "MIL",
+      "resolved": "William Contreras",
+      "playerId": "661388",
+      "pa": 373,
+      "h": 95,
+      "hr": 9,
+      "trusted": false
+    }
+  ]
 }

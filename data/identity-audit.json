@@ -1,21 +1,94 @@
 {
   "version": "8.0",
-  "updatedAt": "2026-07-09T11:50:02.921499",
+  "updatedAt": "2026-07-09T11:59:17.444879",
   "totalHitters": 234,
-  "identityReady": true,
-  "suspiciousCount": 0,
-  "unresolvedCount": 7,
-  "untrustedCount": 7,
-  "suspicious": [],
+  "identityReady": false,
+  "suspiciousCount": 11,
+  "unresolvedCount": 6,
+  "untrustedCount": 17,
+  "suspicious": [
+    {
+      "name": "Simpson",
+      "team": "TB",
+      "resolved": "Chandler Simpson",
+      "playerId": 802415,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Williamson",
+      "team": "TB",
+      "resolved": "Ben Williamson",
+      "playerId": 810938,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Dom\u00ednguez",
+      "team": "NYY",
+      "resolved": "Jasson Dom\u00ednguez",
+      "playerId": 691176,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Henderson",
+      "team": "BAL",
+      "resolved": "Gunnar Henderson",
+      "playerId": 683002,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Alexander",
+      "team": "BAL",
+      "resolved": "Blaze Alexander",
+      "playerId": 677942,
+      "method": "fuzzy:0.93"
+    },
+    {
+      "name": "Watson",
+      "team": "CLE",
+      "resolved": "Kahlil Watson",
+      "playerId": 696135,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Acu\u00f1a",
+      "team": "CWS",
+      "resolved": "Luisangel Acu\u00f1a",
+      "playerId": 682668,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Crawford, J",
+      "team": "SEA",
+      "resolved": "J.P. Crawford",
+      "playerId": 641487,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Crawford",
+      "team": "PHI",
+      "resolved": "J.P. Crawford",
+      "playerId": 641487,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Herrera",
+      "team": "STL",
+      "resolved": "Iv\u00e1n Herrera",
+      "playerId": 671056,
+      "method": "last_name:unsafe_duplicate_first"
+    },
+    {
+      "name": "Contreras, Wm",
+      "team": "MIL",
+      "resolved": "William Contreras",
+      "playerId": 661388,
+      "method": "last_name:unsafe_duplicate_first"
+    }
+  ],
   "unresolved": [
     {
       "name": "Smith, D",
       "team": "ATL",
-      "method": "identity_unresolved"
-    },
-    {
-      "name": "Martin",
-      "team": "MIN",
       "method": "identity_unresolved"
     },
     {

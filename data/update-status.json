@@ -1,10 +1,8 @@
 {
   "version": "5.2",
-  "updatedAt": "2026-07-09T11:52:01.596872",
+  "updatedAt": "2026-07-09T12:00:23.043708",
   "lastRefreshOk": true,
-  "changes": [
-    "lineup:MIN:projected (last game)->confirmed"
-  ],
+  "changes": [],
   "games": 13,
   "lineupsConfirmed": 12,
   "lineupsTotal": 26,
