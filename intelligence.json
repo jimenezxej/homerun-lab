@@ -1,0 +1,1800 @@
+{
+  "version": "7.0",
+  "updatedAt": "2026-07-09T11:45:52.780411",
+  "paperBoard": [
+    {
+      "rank": 1,
+      "name": "Schwarber",
+      "team": "PHI",
+      "score": 90.27,
+      "hrEdge": 72,
+      "pa": 397,
+      "hr": 32,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Clemens",
+      "team": "MIN",
+      "score": 83.29,
+      "hrEdge": 55,
+      "pa": 315,
+      "hr": 16,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Trout",
+      "team": "LAA",
+      "score": 82.15,
+      "hrEdge": 65,
+      "pa": 340,
+      "hr": 18,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Olson",
+      "team": "ATL",
+      "score": 81.76,
+      "hrEdge": 57,
+      "pa": 398,
+      "hr": 24,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Bell",
+      "team": "MIN",
+      "score": 79.46,
+      "hrEdge": 52,
+      "pa": 359,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Soto, J",
+      "team": "NYM",
+      "score": 77.54,
+      "hrEdge": 58,
+      "pa": 318,
+      "hr": 20,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Alonso",
+      "team": "BAL",
+      "score": 77.18,
+      "hrEdge": 55,
+      "pa": 402,
+      "hr": 20,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Rice",
+      "team": "NYY",
+      "score": 76.17,
+      "hrEdge": 49,
+      "pa": 372,
+      "hr": 26,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Devers",
+      "team": "SF",
+      "score": 75.89,
+      "hrEdge": 50,
+      "pa": 389,
+      "hr": 18,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Langeliers",
+      "team": "ATH",
+      "score": 75.64,
+      "hrEdge": 52,
+      "pa": 371,
+      "hr": 20,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Harper, B",
+      "team": "PHI",
+      "score": 74.93,
+      "hrEdge": 50,
+      "pa": 391,
+      "hr": 20,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Marte, K",
+      "team": "ARI",
+      "score": 74.66,
+      "hrEdge": 50,
+      "pa": 387,
+      "hr": 17,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Vargas, M",
+      "team": "CWS",
+      "score": 74.56,
+      "hrEdge": 50,
+      "pa": 392,
+      "hr": 20,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Ramos, H",
+      "team": "SF",
+      "score": 73.86,
+      "hrEdge": 51,
+      "pa": 218,
+      "hr": 8,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Caminero",
+      "team": "TB",
+      "score": 73.83,
+      "hrEdge": 50,
+      "pa": 393,
+      "hr": 26,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Crow-Armstrong",
+      "team": "CHC",
+      "score": 72.39,
+      "hrEdge": 47,
+      "pa": 400,
+      "hr": 21,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Neto",
+      "team": "LAA",
+      "score": 72.27,
+      "hrEdge": 43,
+      "pa": 405,
+      "hr": 19,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "Montgomery, C",
+      "team": "CWS",
+      "score": 71.51,
+      "hrEdge": 43,
+      "pa": 364,
+      "hr": 23,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "De La Cruz, E",
+      "team": "CIN",
+      "score": 71.29,
+      "hrEdge": 52,
+      "pa": 321,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Canzone",
+      "team": "SEA",
+      "score": 71.27,
+      "hrEdge": 48,
+      "pa": 241,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "Bauers",
+      "team": "MIL",
+      "score": 70.63,
+      "hrEdge": 49,
+      "pa": 329,
+      "hr": 16,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "Torkelson",
+      "team": "DET",
+      "score": 70.36,
+      "hrEdge": 46,
+      "pa": 356,
+      "hr": 15,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "Lowe, B",
+      "team": "PIT",
+      "score": 70.21,
+      "hrEdge": 44,
+      "pa": 385,
+      "hr": 21,
+      "reasons": [
+        "proven season HR power",
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "Mayo",
+      "team": "BAL",
+      "score": 70.07,
+      "hrEdge": 44,
+      "pa": 241,
+      "hr": 11,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "Witt Jr.",
+      "team": "KC",
+      "score": 69.98,
+      "hrEdge": 51,
+      "pa": 386,
+      "hr": 12,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 26,
+      "name": "Baldwin, D",
+      "team": "ATL",
+      "score": 69.96,
+      "hrEdge": 48,
+      "pa": 301,
+      "hr": 15,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 27,
+      "name": "Harris II",
+      "team": "ATL",
+      "score": 69.95,
+      "hrEdge": 47,
+      "pa": 334,
+      "hr": 16,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 28,
+      "name": "Caglianone",
+      "team": "KC",
+      "score": 69.91,
+      "hrEdge": 51,
+      "pa": 333,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 29,
+      "name": "Tatis Jr.",
+      "team": "SD",
+      "score": 69.39,
+      "hrEdge": 49,
+      "pa": 398,
+      "hr": 5,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 30,
+      "name": "Marsh",
+      "team": "PHI",
+      "score": 69.33,
+      "hrEdge": 41,
+      "pa": 347,
+      "hr": 15,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 31,
+      "name": "Carroll",
+      "team": "ARI",
+      "score": 69.06,
+      "hrEdge": 45,
+      "pa": 380,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 32,
+      "name": "Eldridge",
+      "team": "SF",
+      "score": 68.76,
+      "hrEdge": 49,
+      "pa": 200,
+      "hr": 7,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 33,
+      "name": "Basallo",
+      "team": "BAL",
+      "score": 68.45,
+      "hrEdge": 45,
+      "pa": 285,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 34,
+      "name": "Greene, R",
+      "team": "DET",
+      "score": 68.19,
+      "hrEdge": 48,
+      "pa": 384,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 35,
+      "name": "Mitchell",
+      "team": "MIL",
+      "score": 68.15,
+      "hrEdge": 51,
+      "pa": 293,
+      "hr": 8,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 36,
+      "name": "Valdez, Es",
+      "team": "PIT",
+      "score": 67.73,
+      "hrEdge": 43,
+      "pa": 87,
+      "hr": 6,
+      "reasons": [
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 37,
+      "name": "Stowers",
+      "team": "MIA",
+      "score": 67.7,
+      "hrEdge": 46,
+      "pa": 290,
+      "hr": 12,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 38,
+      "name": "Sheets",
+      "team": "SD",
+      "score": 67.37,
+      "hrEdge": 38,
+      "pa": 306,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 39,
+      "name": "Schmitt",
+      "team": "SF",
+      "score": 67.33,
+      "hrEdge": 41,
+      "pa": 352,
+      "hr": 17,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 40,
+      "name": "Foscue",
+      "team": "TEX",
+      "score": 67.05,
+      "hrEdge": 42,
+      "pa": 109,
+      "hr": 6,
+      "reasons": [
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 41,
+      "name": "Lewis, R",
+      "team": "MIN",
+      "score": 66.93,
+      "hrEdge": 40,
+      "pa": 241,
+      "hr": 8,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 42,
+      "name": "Hern\u00e1ndez, H",
+      "team": "MIA",
+      "score": 65.98,
+      "hrEdge": 43,
+      "pa": 212,
+      "hr": 12,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 43,
+      "name": "Grichuk",
+      "team": "CWS",
+      "score": 65.96,
+      "hrEdge": 39,
+      "pa": 138,
+      "hr": 9,
+      "reasons": [
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 44,
+      "name": "Chourio, J",
+      "team": "MIL",
+      "score": 65.44,
+      "hrEdge": 41,
+      "pa": 267,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 45,
+      "name": "Goodman",
+      "team": "COL",
+      "score": 65.08,
+      "hrEdge": 46,
+      "pa": 359,
+      "hr": 27,
+      "reasons": [
+        "proven season HR power",
+        "strong sample"
+      ]
+    },
+    {
+      "rank": 46,
+      "name": "Perez, S",
+      "team": "KC",
+      "score": 64.86,
+      "hrEdge": 38,
+      "pa": 359,
+      "hr": 11,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 47,
+      "name": "Raley, L",
+      "team": "SEA",
+      "score": 64.77,
+      "hrEdge": 42,
+      "pa": 249,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 48,
+      "name": "Merrill",
+      "team": "SD",
+      "score": 64.48,
+      "hrEdge": 36,
+      "pa": 374,
+      "hr": 10,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 49,
+      "name": "O'Hearn",
+      "team": "PIT",
+      "score": 64.38,
+      "hrEdge": 37,
+      "pa": 323,
+      "hr": 16,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 50,
+      "name": "Lee, B",
+      "team": "MIN",
+      "score": 64.14,
+      "hrEdge": 29,
+      "pa": 358,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "targetable pitcher",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 51,
+      "name": "Burleson",
+      "team": "STL",
+      "score": 64.08,
+      "hrEdge": 42,
+      "pa": 383,
+      "hr": 15,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 52,
+      "name": "Siri",
+      "team": "LAA",
+      "score": 64.07,
+      "hrEdge": 40,
+      "pa": 95,
+      "hr": 5,
+      "reasons": [
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 53,
+      "name": "Carpenter",
+      "team": "DET",
+      "score": 64.01,
+      "hrEdge": 38,
+      "pa": 224,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 54,
+      "name": "Soderstrom",
+      "team": "ATH",
+      "score": 63.9,
+      "hrEdge": 39,
+      "pa": 339,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 55,
+      "name": "Burger",
+      "team": "TEX",
+      "score": 63.51,
+      "hrEdge": 37,
+      "pa": 357,
+      "hr": 15,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 56,
+      "name": "Suzuki",
+      "team": "CHC",
+      "score": 63.11,
+      "hrEdge": 36,
+      "pa": 325,
+      "hr": 14,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 57,
+      "name": "Ewing",
+      "team": "NYM",
+      "score": 62.99,
+      "hrEdge": 38,
+      "pa": 205,
+      "hr": 7,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 58,
+      "name": "O'Neill",
+      "team": "BAL",
+      "score": 62.85,
+      "hrEdge": 38,
+      "pa": 166,
+      "hr": 5,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 59,
+      "name": "Adell",
+      "team": "LAA",
+      "score": 62.84,
+      "hrEdge": 36,
+      "pa": 385,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "weather carry boost",
+        "high confidence"
+      ]
+    },
+    {
+      "rank": 60,
+      "name": "Reynolds, B",
+      "team": "PIT",
+      "score": 62.61,
+      "hrEdge": 40,
+      "pa": 405,
+      "hr": 13,
+      "reasons": [
+        "strong sample",
+        "high confidence"
+      ]
+    }
+  ],
+  "longshotBoard": [
+    {
+      "rank": 1,
+      "name": "Eldridge",
+      "team": "SF",
+      "score": 71.24,
+      "paperRank": 32,
+      "hrEdge": 49,
+      "pa": 200,
+      "hr": 7,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Siri",
+      "team": "LAA",
+      "score": 70.73,
+      "paperRank": 52,
+      "hrEdge": 40,
+      "pa": 95,
+      "hr": 5,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Mayo",
+      "team": "BAL",
+      "score": 70.33,
+      "paperRank": 24,
+      "hrEdge": 44,
+      "pa": 241,
+      "hr": 11,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Basallo",
+      "team": "BAL",
+      "score": 68.06,
+      "paperRank": 33,
+      "hrEdge": 45,
+      "pa": 285,
+      "hr": 14,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Valdez, Es",
+      "team": "PIT",
+      "score": 67.18,
+      "paperRank": 36,
+      "hrEdge": 43,
+      "pa": 87,
+      "hr": 6,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "environment helps carry",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Caglianone",
+      "team": "KC",
+      "score": 67.13,
+      "paperRank": 28,
+      "hrEdge": 51,
+      "pa": 333,
+      "hr": 14,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Kreidler",
+      "team": "MIN",
+      "score": 66.96,
+      "paperRank": 64,
+      "hrEdge": 35,
+      "pa": 137,
+      "hr": 5,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Foscue",
+      "team": "TEX",
+      "score": 66.36,
+      "paperRank": 40,
+      "hrEdge": 42,
+      "pa": 109,
+      "hr": 6,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "environment helps carry",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "Hern\u00e1ndez, H",
+      "team": "MIA",
+      "score": 66.24,
+      "paperRank": 42,
+      "hrEdge": 43,
+      "pa": 212,
+      "hr": 12,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Lowe, J",
+      "team": "LAA",
+      "score": 65.58,
+      "paperRank": 70,
+      "hrEdge": 34,
+      "pa": 174,
+      "hr": 7,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Lewis, R",
+      "team": "MIN",
+      "score": 65.45,
+      "paperRank": 41,
+      "hrEdge": 40,
+      "pa": 241,
+      "hr": 8,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Mitchell",
+      "team": "MIL",
+      "score": 65.22,
+      "paperRank": 35,
+      "hrEdge": 51,
+      "pa": 293,
+      "hr": 8,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Carpenter",
+      "team": "DET",
+      "score": 64.86,
+      "paperRank": 53,
+      "hrEdge": 38,
+      "pa": 224,
+      "hr": 13,
+      "order": 8,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "O'Neill",
+      "team": "BAL",
+      "score": 64.73,
+      "paperRank": 58,
+      "hrEdge": 38,
+      "pa": 166,
+      "hr": 5,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Arias, G",
+      "team": "CLE",
+      "score": 64.1,
+      "paperRank": 85,
+      "hrEdge": 34,
+      "pa": 85,
+      "hr": 4,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Sosa, E",
+      "team": "PHI",
+      "score": 63.64,
+      "paperRank": 80,
+      "hrEdge": 37,
+      "pa": 158,
+      "hr": 5,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Troy",
+      "team": "ARI",
+      "score": 63.49,
+      "paperRank": 88,
+      "hrEdge": 34,
+      "pa": 128,
+      "hr": 4,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "McMahon",
+      "team": "NYY",
+      "score": 63.43,
+      "paperRank": 68,
+      "hrEdge": 39,
+      "pa": 213,
+      "hr": 8,
+      "order": 8,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "Greene, R",
+      "team": "DET",
+      "score": 63.18,
+      "paperRank": 34,
+      "hrEdge": 48,
+      "pa": 384,
+      "hr": 13,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "O'Hoppe",
+      "team": "LAA",
+      "score": 62.85,
+      "paperRank": 79,
+      "hrEdge": 36,
+      "pa": 221,
+      "hr": 4,
+      "order": 8,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "Raley, L",
+      "team": "SEA",
+      "score": 62.68,
+      "paperRank": 47,
+      "hrEdge": 42,
+      "pa": 249,
+      "hr": 14,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "Cronenworth",
+      "team": "SD",
+      "score": 62.12,
+      "paperRank": 78,
+      "hrEdge": 34,
+      "pa": 150,
+      "hr": 3,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "Keith",
+      "team": "DET",
+      "score": 62.05,
+      "paperRank": 65,
+      "hrEdge": 38,
+      "pa": 262,
+      "hr": 7,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot"
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "Vientos",
+      "team": "NYM",
+      "score": 61.8,
+      "paperRank": 73,
+      "hrEdge": 35,
+      "pa": 253,
+      "hr": 11,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "Baldwin, D",
+      "team": "ATL",
+      "score": 61.3,
+      "paperRank": 26,
+      "hrEdge": 48,
+      "pa": 301,
+      "hr": 15,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 26,
+      "name": "Torkelson",
+      "team": "DET",
+      "score": 61.11,
+      "paperRank": 22,
+      "hrEdge": 46,
+      "pa": 356,
+      "hr": 15,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 27,
+      "name": "Stowers",
+      "team": "MIA",
+      "score": 60.66,
+      "paperRank": 37,
+      "hrEdge": 46,
+      "pa": 290,
+      "hr": 12,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 28,
+      "name": "Adames",
+      "team": "SF",
+      "score": 60.61,
+      "paperRank": 63,
+      "hrEdge": 33,
+      "pa": 366,
+      "hr": 14,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 29,
+      "name": "O'Hearn",
+      "team": "PIT",
+      "score": 60.51,
+      "paperRank": 49,
+      "hrEdge": 37,
+      "pa": 323,
+      "hr": 16,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 30,
+      "name": "March\u00e1n",
+      "team": "PHI",
+      "score": 60.47,
+      "paperRank": 126,
+      "hrEdge": 29,
+      "pa": 85,
+      "hr": 2,
+      "order": 8,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 31,
+      "name": "Swanson",
+      "team": "CHC",
+      "score": 60.3,
+      "paperRank": 67,
+      "hrEdge": 33,
+      "pa": 341,
+      "hr": 16,
+      "order": 8,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 32,
+      "name": "Song",
+      "team": "SD",
+      "score": 60.28,
+      "paperRank": 132,
+      "hrEdge": 31,
+      "pa": 88,
+      "hr": 1,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 33,
+      "name": "Monasterio",
+      "team": "BOS",
+      "score": 59.9,
+      "paperRank": 100,
+      "hrEdge": 31,
+      "pa": 157,
+      "hr": 4,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot"
+      ]
+    },
+    {
+      "rank": 34,
+      "name": "Sheets",
+      "team": "SD",
+      "score": 59.87,
+      "paperRank": 38,
+      "hrEdge": 38,
+      "pa": 306,
+      "hr": 14,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "real HR pop",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 35,
+      "name": "Andujar",
+      "team": "SD",
+      "score": 59.77,
+      "paperRank": 94,
+      "hrEdge": 29,
+      "pa": 234,
+      "hr": 5,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 36,
+      "name": "Guzman, D",
+      "team": "LAA",
+      "score": 59.37,
+      "paperRank": 107,
+      "hrEdge": 32,
+      "pa": 103,
+      "hr": 3,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 37,
+      "name": "Campusano",
+      "team": "SD",
+      "score": 58.86,
+      "paperRank": 82,
+      "hrEdge": 43,
+      "pa": 72,
+      "hr": 4,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 38,
+      "name": "Smith, P",
+      "team": "ARI",
+      "score": 58.77,
+      "paperRank": 140,
+      "hrEdge": 30,
+      "pa": 89,
+      "hr": 1,
+      "order": 8,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 39,
+      "name": "Alvarez, F",
+      "team": "NYM",
+      "score": 58.7,
+      "paperRank": 69,
+      "hrEdge": 39,
+      "pa": 220,
+      "hr": 9,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 40,
+      "name": "Burleson",
+      "team": "STL",
+      "score": 58.55,
+      "paperRank": 51,
+      "hrEdge": 42,
+      "pa": 383,
+      "hr": 15,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 41,
+      "name": "Young, J",
+      "team": "NYM",
+      "score": 58.44,
+      "paperRank": 104,
+      "hrEdge": 33,
+      "pa": 148,
+      "hr": 6,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 42,
+      "name": "Romo",
+      "team": "CWS",
+      "score": 58.32,
+      "paperRank": 135,
+      "hrEdge": 27,
+      "pa": 115,
+      "hr": 5,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 43,
+      "name": "Montgomery, C",
+      "team": "CWS",
+      "score": 58.0,
+      "paperRank": 18,
+      "hrEdge": 43,
+      "pa": 364,
+      "hr": 23,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "real HR pop"
+      ]
+    },
+    {
+      "rank": 44,
+      "name": "Chisholm Jr.",
+      "team": "NYY",
+      "score": 57.98,
+      "paperRank": 86,
+      "hrEdge": 31,
+      "pa": 343,
+      "hr": 12,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 45,
+      "name": "Happ",
+      "team": "CHC",
+      "score": 57.8,
+      "paperRank": 71,
+      "hrEdge": 36,
+      "pa": 381,
+      "hr": 17,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 46,
+      "name": "Callihan, T",
+      "team": "PIT",
+      "score": 57.8,
+      "paperRank": 149,
+      "hrEdge": 29,
+      "pa": 80,
+      "hr": 3,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 47,
+      "name": "Riley, A",
+      "team": "ATL",
+      "score": 57.68,
+      "paperRank": 92,
+      "hrEdge": 34,
+      "pa": 368,
+      "hr": 9,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 48,
+      "name": "Arenado",
+      "team": "ARI",
+      "score": 57.63,
+      "paperRank": 101,
+      "hrEdge": 26,
+      "pa": 330,
+      "hr": 10,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 49,
+      "name": "Young",
+      "team": "SEA",
+      "score": 57.39,
+      "paperRank": 123,
+      "hrEdge": 29,
+      "pa": 148,
+      "hr": 6,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "smaller but usable sample"
+      ]
+    },
+    {
+      "rank": 50,
+      "name": "Keaschall",
+      "team": "MIN",
+      "score": 57.26,
+      "paperRank": 109,
+      "hrEdge": 26,
+      "pa": 342,
+      "hr": 4,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 51,
+      "name": "Bolte",
+      "team": "ATH",
+      "score": 57.25,
+      "paperRank": 121,
+      "hrEdge": 34,
+      "pa": 190,
+      "hr": 3,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot"
+      ]
+    },
+    {
+      "rank": 52,
+      "name": "Bohm",
+      "team": "PHI",
+      "score": 57.14,
+      "paperRank": 76,
+      "hrEdge": 30,
+      "pa": 357,
+      "hr": 11,
+      "order": 5,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 53,
+      "name": "Alexander",
+      "team": "BAL",
+      "score": 56.97,
+      "paperRank": 112,
+      "hrEdge": 35,
+      "pa": 234,
+      "hr": 3,
+      "order": 8,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 54,
+      "name": "Peraza, O",
+      "team": "LAA",
+      "score": 56.95,
+      "paperRank": 106,
+      "hrEdge": 28,
+      "pa": 270,
+      "hr": 7,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "environment helps carry"
+      ]
+    },
+    {
+      "rank": 55,
+      "name": "Schneemann",
+      "team": "CLE",
+      "score": 56.84,
+      "paperRank": 119,
+      "hrEdge": 29,
+      "pa": 254,
+      "hr": 6,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot"
+      ]
+    },
+    {
+      "rank": 56,
+      "name": "Emerson",
+      "team": "SEA",
+      "score": 56.56,
+      "paperRank": 145,
+      "hrEdge": 24,
+      "pa": 152,
+      "hr": 7,
+      "order": 9,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot"
+      ]
+    },
+    {
+      "rank": 57,
+      "name": "Crawford",
+      "team": "PHI",
+      "score": 56.39,
+      "paperRank": 113,
+      "hrEdge": 24,
+      "pa": 317,
+      "hr": 10,
+      "order": 7,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "real HR pop",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 58,
+      "name": "Gurriel Jr.",
+      "team": "ARI",
+      "score": 56.07,
+      "paperRank": 128,
+      "hrEdge": 26,
+      "pa": 172,
+      "hr": 2,
+      "order": 6,
+      "reasons": [
+        "not an obvious top-board play",
+        "lower lineup spot",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 59,
+      "name": "Moreno",
+      "team": "ARI",
+      "score": 56.01,
+      "paperRank": 66,
+      "hrEdge": 37,
+      "pa": 257,
+      "hr": 6,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "pitcher can give up damage"
+      ]
+    },
+    {
+      "rank": 60,
+      "name": "Soderstrom",
+      "team": "ATH",
+      "score": 55.93,
+      "paperRank": 54,
+      "hrEdge": 39,
+      "pa": 339,
+      "hr": 13,
+      "order": 4,
+      "reasons": [
+        "not an obvious top-board play",
+        "real HR pop"
+      ]
+    }
+  ],
+  "notes": [
+    "Home Run Lab uses paperScore: best overall HR profile.",
+    "Longshot Lab uses longshotScore: under-the-radar upside, penalizing obvious top paper plays.",
+    "These boards are intentionally different."
+  ]
+}

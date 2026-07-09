@@ -1,0 +1,6269 @@
+{
+  "version": "6.0.1",
+  "players": [
+    {
+      "name": "Roden",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 24.02,
+      "scorecard": {
+        "raw_edge": 75.66,
+        "sample_adjusted_edge": 56.25,
+        "confidence_adjusted_edge": 34.68,
+        "board_rank_score": 24.02,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "estimated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Clemens",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 23.09,
+      "scorecard": {
+        "raw_edge": 60.28,
+        "sample_adjusted_edge": 52.27,
+        "confidence_adjusted_edge": 32.23,
+        "board_rank_score": 23.09,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bell",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 23.04,
+      "scorecard": {
+        "raw_edge": 57.91,
+        "sample_adjusted_edge": 52.09,
+        "confidence_adjusted_edge": 32.12,
+        "board_rank_score": 23.04,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Trout",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.97,
+      "scorecard": {
+        "raw_edge": 70.57,
+        "sample_adjusted_edge": 51.85,
+        "confidence_adjusted_edge": 31.97,
+        "board_rank_score": 22.97,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Tatis Jr.",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.6,
+      "scorecard": {
+        "raw_edge": 56.55,
+        "sample_adjusted_edge": 51.12,
+        "confidence_adjusted_edge": 31.52,
+        "board_rank_score": 22.6,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lewis, R",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.55,
+      "scorecard": {
+        "raw_edge": 45.6,
+        "sample_adjusted_edge": 50.58,
+        "confidence_adjusted_edge": 31.19,
+        "board_rank_score": 22.55,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Marte, K",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.54,
+      "scorecard": {
+        "raw_edge": 55.05,
+        "sample_adjusted_edge": 51.18,
+        "confidence_adjusted_edge": 31.56,
+        "board_rank_score": 22.54,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Larnach",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.52,
+      "scorecard": {
+        "raw_edge": 41.16,
+        "sample_adjusted_edge": 50.5,
+        "confidence_adjusted_edge": 31.14,
+        "board_rank_score": 22.52,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Schwarber",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.3,
+      "scorecard": {
+        "raw_edge": 74.11,
+        "sample_adjusted_edge": 51.74,
+        "confidence_adjusted_edge": 31.9,
+        "board_rank_score": 22.3,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bowen",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.27,
+      "scorecard": {
+        "raw_edge": 53.81,
+        "sample_adjusted_edge": 49.81,
+        "confidence_adjusted_edge": 30.71,
+        "board_rank_score": 22.27,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Kepler",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.25,
+      "scorecard": {
+        "raw_edge": 59.7,
+        "sample_adjusted_edge": 50.19,
+        "confidence_adjusted_edge": 30.95,
+        "board_rank_score": 22.25,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Campusano",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.21,
+      "scorecard": {
+        "raw_edge": 53.22,
+        "sample_adjusted_edge": 49.98,
+        "confidence_adjusted_edge": 30.81,
+        "board_rank_score": 22.21,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Carroll",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.17,
+      "scorecard": {
+        "raw_edge": 48.1,
+        "sample_adjusted_edge": 49.81,
+        "confidence_adjusted_edge": 30.71,
+        "board_rank_score": 22.17,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Gray, T",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.07,
+      "scorecard": {
+        "raw_edge": 38.05,
+        "sample_adjusted_edge": 48.9,
+        "confidence_adjusted_edge": 30.15,
+        "board_rank_score": 22.07,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Sheets",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.96,
+      "scorecard": {
+        "raw_edge": 40.52,
+        "sample_adjusted_edge": 48.98,
+        "confidence_adjusted_edge": 30.2,
+        "board_rank_score": 21.96,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Langeliers",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.91,
+      "scorecard": {
+        "raw_edge": 60.93,
+        "sample_adjusted_edge": 48.54,
+        "confidence_adjusted_edge": 29.93,
+        "board_rank_score": 21.91,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lee, B",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.86,
+      "scorecard": {
+        "raw_edge": 28.28,
+        "sample_adjusted_edge": 48.07,
+        "confidence_adjusted_edge": 29.64,
+        "board_rank_score": 21.86,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Moreno",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.85,
+      "scorecard": {
+        "raw_edge": 40.42,
+        "sample_adjusted_edge": 48.9,
+        "confidence_adjusted_edge": 30.15,
+        "board_rank_score": 21.85,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Merrill",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.77,
+      "scorecard": {
+        "raw_edge": 40.31,
+        "sample_adjusted_edge": 48.11,
+        "confidence_adjusted_edge": 29.67,
+        "board_rank_score": 21.77,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Witt Jr.",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.72,
+      "scorecard": {
+        "raw_edge": 57.94,
+        "sample_adjusted_edge": 48.18,
+        "confidence_adjusted_edge": 29.7,
+        "board_rank_score": 21.72,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Jackson, A",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.7,
+      "scorecard": {
+        "raw_edge": 34.27,
+        "sample_adjusted_edge": 47.67,
+        "confidence_adjusted_edge": 29.39,
+        "board_rank_score": 21.7,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Siri",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.68,
+      "scorecard": {
+        "raw_edge": 49.82,
+        "sample_adjusted_edge": 47.3,
+        "confidence_adjusted_edge": 29.16,
+        "board_rank_score": 21.68,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bogaerts",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.68,
+      "scorecard": {
+        "raw_edge": 35.24,
+        "sample_adjusted_edge": 47.97,
+        "confidence_adjusted_edge": 29.58,
+        "board_rank_score": 21.68,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Keaschall",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.66,
+      "scorecard": {
+        "raw_edge": 26.67,
+        "sample_adjusted_edge": 47.7,
+        "confidence_adjusted_edge": 29.41,
+        "board_rank_score": 21.66,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Harper, B",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.65,
+      "scorecard": {
+        "raw_edge": 53.62,
+        "sample_adjusted_edge": 49.85,
+        "confidence_adjusted_edge": 30.73,
+        "board_rank_score": 21.65,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Neto",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.54,
+      "scorecard": {
+        "raw_edge": 46.15,
+        "sample_adjusted_edge": 46.55,
+        "confidence_adjusted_edge": 28.7,
+        "board_rank_score": 21.54,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Caglianone",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.53,
+      "scorecard": {
+        "raw_edge": 58.51,
+        "sample_adjusted_edge": 47.55,
+        "confidence_adjusted_edge": 29.32,
+        "board_rank_score": 21.53,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Troy",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.41,
+      "scorecard": {
+        "raw_edge": 35.44,
+        "sample_adjusted_edge": 47.27,
+        "confidence_adjusted_edge": 29.14,
+        "board_rank_score": 21.41,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Adell",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.39,
+      "scorecard": {
+        "raw_edge": 39.93,
+        "sample_adjusted_edge": 46.2,
+        "confidence_adjusted_edge": 28.49,
+        "board_rank_score": 21.39,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Cronenworth",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.38,
+      "scorecard": {
+        "raw_edge": 34.98,
+        "sample_adjusted_edge": 47.07,
+        "confidence_adjusted_edge": 29.02,
+        "board_rank_score": 21.38,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Baldwin, D",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.27,
+      "scorecard": {
+        "raw_edge": 55.71,
+        "sample_adjusted_edge": 48.28,
+        "confidence_adjusted_edge": 29.77,
+        "board_rank_score": 21.27,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "O'Hoppe",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.24,
+      "scorecard": {
+        "raw_edge": 42.82,
+        "sample_adjusted_edge": 45.64,
+        "confidence_adjusted_edge": 28.14,
+        "board_rank_score": 21.24,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Song",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.23,
+      "scorecard": {
+        "raw_edge": 28.19,
+        "sample_adjusted_edge": 46.51,
+        "confidence_adjusted_edge": 28.68,
+        "board_rank_score": 21.23,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Foscue",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.22,
+      "scorecard": {
+        "raw_edge": 51.02,
+        "sample_adjusted_edge": 45.98,
+        "confidence_adjusted_edge": 28.35,
+        "board_rank_score": 21.22,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Olson",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.22,
+      "scorecard": {
+        "raw_edge": 61.87,
+        "sample_adjusted_edge": 47.93,
+        "confidence_adjusted_edge": 29.55,
+        "board_rank_score": 21.22,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Soto, J",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.16,
+      "scorecard": {
+        "raw_edge": 60.95,
+        "sample_adjusted_edge": 46.73,
+        "confidence_adjusted_edge": 28.81,
+        "board_rank_score": 21.16,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Harris II",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.16,
+      "scorecard": {
+        "raw_edge": 53.12,
+        "sample_adjusted_edge": 47.89,
+        "confidence_adjusted_edge": 29.53,
+        "board_rank_score": 21.16,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Vargas, I",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.14,
+      "scorecard": {
+        "raw_edge": 28.23,
+        "sample_adjusted_edge": 46.2,
+        "confidence_adjusted_edge": 28.48,
+        "board_rank_score": 21.14,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Soderstrom",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.12,
+      "scorecard": {
+        "raw_edge": 43.9,
+        "sample_adjusted_edge": 45.86,
+        "confidence_adjusted_edge": 28.28,
+        "board_rank_score": 21.12,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Alonso",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.12,
+      "scorecard": {
+        "raw_edge": 61.12,
+        "sample_adjusted_edge": 47.73,
+        "confidence_adjusted_edge": 29.43,
+        "board_rank_score": 21.12,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Andujar",
+      "team": "SD",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.11,
+      "scorecard": {
+        "raw_edge": 28.18,
+        "sample_adjusted_edge": 46.18,
+        "confidence_adjusted_edge": 28.47,
+        "board_rank_score": 21.11,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Ramos, H",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.04,
+      "scorecard": {
+        "raw_edge": 61.79,
+        "sample_adjusted_edge": 47.54,
+        "confidence_adjusted_edge": 29.31,
+        "board_rank_score": 21.04,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Greene, R",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.03,
+      "scorecard": {
+        "raw_edge": 57.16,
+        "sample_adjusted_edge": 45.96,
+        "confidence_adjusted_edge": 28.34,
+        "board_rank_score": 21.03,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Grissom",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.97,
+      "scorecard": {
+        "raw_edge": 31.55,
+        "sample_adjusted_edge": 44.87,
+        "confidence_adjusted_edge": 27.67,
+        "board_rank_score": 20.97,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Torkelson",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.94,
+      "scorecard": {
+        "raw_edge": 54.09,
+        "sample_adjusted_edge": 45.19,
+        "confidence_adjusted_edge": 27.86,
+        "board_rank_score": 20.94,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Marsh",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.9,
+      "scorecard": {
+        "raw_edge": 44.09,
+        "sample_adjusted_edge": 46.87,
+        "confidence_adjusted_edge": 28.9,
+        "board_rank_score": 20.9,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Guzman, D",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.89,
+      "scorecard": {
+        "raw_edge": 32.26,
+        "sample_adjusted_edge": 44.67,
+        "confidence_adjusted_edge": 27.54,
+        "board_rank_score": 20.89,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Arenado",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.89,
+      "scorecard": {
+        "raw_edge": 25.79,
+        "sample_adjusted_edge": 45.51,
+        "confidence_adjusted_edge": 28.06,
+        "board_rank_score": 20.89,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lowe, J",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.86,
+      "scorecard": {
+        "raw_edge": 36.52,
+        "sample_adjusted_edge": 44.4,
+        "confidence_adjusted_edge": 27.37,
+        "board_rank_score": 20.86,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Eldridge",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.85,
+      "scorecard": {
+        "raw_edge": 60.22,
+        "sample_adjusted_edge": 47.21,
+        "confidence_adjusted_edge": 29.11,
+        "board_rank_score": 20.85,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Smith, P",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.77,
+      "scorecard": {
+        "raw_edge": 24.07,
+        "sample_adjusted_edge": 45.06,
+        "confidence_adjusted_edge": 27.78,
+        "board_rank_score": 20.77,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Sosa, E",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.76,
+      "scorecard": {
+        "raw_edge": 40.6,
+        "sample_adjusted_edge": 46.8,
+        "confidence_adjusted_edge": 28.85,
+        "board_rank_score": 20.76,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bolte",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.72,
+      "scorecard": {
+        "raw_edge": 42.09,
+        "sample_adjusted_edge": 44.58,
+        "confidence_adjusted_edge": 27.49,
+        "board_rank_score": 20.72,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Burger",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.71,
+      "scorecard": {
+        "raw_edge": 40.16,
+        "sample_adjusted_edge": 44.03,
+        "confidence_adjusted_edge": 27.15,
+        "board_rank_score": 20.71,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Peraza, O",
+      "team": "LAA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.69,
+      "scorecard": {
+        "raw_edge": 28.42,
+        "sample_adjusted_edge": 43.94,
+        "confidence_adjusted_edge": 27.09,
+        "board_rank_score": 20.69,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Gurriel Jr.",
+      "team": "ARI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.68,
+      "scorecard": {
+        "raw_edge": 22.74,
+        "sample_adjusted_edge": 44.76,
+        "confidence_adjusted_edge": 27.6,
+        "board_rank_score": 20.68,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Valdez, Es",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.68,
+      "scorecard": {
+        "raw_edge": 62.14,
+        "sample_adjusted_edge": 46.53,
+        "confidence_adjusted_edge": 28.69,
+        "board_rank_score": 20.68,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Devers",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.68,
+      "scorecard": {
+        "raw_edge": 55.35,
+        "sample_adjusted_edge": 46.22,
+        "confidence_adjusted_edge": 28.5,
+        "board_rank_score": 20.68,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Marte, S",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.66,
+      "scorecard": {
+        "raw_edge": 37.93,
+        "sample_adjusted_edge": 44.22,
+        "confidence_adjusted_edge": 27.26,
+        "board_rank_score": 20.66,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Perez, S",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.64,
+      "scorecard": {
+        "raw_edge": 42.73,
+        "sample_adjusted_edge": 43.92,
+        "confidence_adjusted_edge": 27.08,
+        "board_rank_score": 20.64,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Rincones Jr.",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.63,
+      "scorecard": {
+        "raw_edge": 43.84,
+        "sample_adjusted_edge": 45.92,
+        "confidence_adjusted_edge": 28.31,
+        "board_rank_score": 20.63,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Cortes",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.62,
+      "scorecard": {
+        "raw_edge": 33.36,
+        "sample_adjusted_edge": 44.56,
+        "confidence_adjusted_edge": 27.47,
+        "board_rank_score": 20.62,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Stott",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.62,
+      "scorecard": {
+        "raw_edge": 35.12,
+        "sample_adjusted_edge": 45.98,
+        "confidence_adjusted_edge": 28.35,
+        "board_rank_score": 20.62,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Schmitt",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.6,
+      "scorecard": {
+        "raw_edge": 45.31,
+        "sample_adjusted_edge": 46.23,
+        "confidence_adjusted_edge": 28.51,
+        "board_rank_score": 20.6,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Basallo",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.54,
+      "scorecard": {
+        "raw_edge": 51.1,
+        "sample_adjusted_edge": 45.88,
+        "confidence_adjusted_edge": 28.29,
+        "board_rank_score": 20.54,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Rice",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.53,
+      "scorecard": {
+        "raw_edge": 52.68,
+        "sample_adjusted_edge": 44.26,
+        "confidence_adjusted_edge": 27.29,
+        "board_rank_score": 20.53,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Keith",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.49,
+      "scorecard": {
+        "raw_edge": 46.48,
+        "sample_adjusted_edge": 43.95,
+        "confidence_adjusted_edge": 27.1,
+        "board_rank_score": 20.49,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Butler, L",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.48,
+      "scorecard": {
+        "raw_edge": 33.89,
+        "sample_adjusted_edge": 43.84,
+        "confidence_adjusted_edge": 27.03,
+        "board_rank_score": 20.48,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Thomas, L",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.46,
+      "scorecard": {
+        "raw_edge": 38.22,
+        "sample_adjusted_edge": 43.53,
+        "confidence_adjusted_edge": 26.84,
+        "board_rank_score": 20.46,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Canzone",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.44,
+      "scorecard": {
+        "raw_edge": 55.75,
+        "sample_adjusted_edge": 46.22,
+        "confidence_adjusted_edge": 28.5,
+        "board_rank_score": 20.44,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "McGonigle",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.43,
+      "scorecard": {
+        "raw_edge": 32.7,
+        "sample_adjusted_edge": 43.99,
+        "confidence_adjusted_edge": 27.12,
+        "board_rank_score": 20.43,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Crow-Armstrong",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.39,
+      "scorecard": {
+        "raw_edge": 50.66,
+        "sample_adjusted_edge": 45.42,
+        "confidence_adjusted_edge": 28.0,
+        "board_rank_score": 20.39,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Caminero",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.36,
+      "scorecard": {
+        "raw_edge": 55.1,
+        "sample_adjusted_edge": 43.76,
+        "confidence_adjusted_edge": 26.98,
+        "board_rank_score": 20.36,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Carpenter",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.35,
+      "scorecard": {
+        "raw_edge": 44.01,
+        "sample_adjusted_edge": 43.47,
+        "confidence_adjusted_edge": 26.8,
+        "board_rank_score": 20.35,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Maile",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.32,
+      "scorecard": {
+        "raw_edge": 43.98,
+        "sample_adjusted_edge": 43.2,
+        "confidence_adjusted_edge": 26.64,
+        "board_rank_score": 20.32,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Mayo",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.31,
+      "scorecard": {
+        "raw_edge": 51.86,
+        "sample_adjusted_edge": 44.71,
+        "confidence_adjusted_edge": 27.57,
+        "board_rank_score": 20.31,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Flores Jr.",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.3,
+      "scorecard": {
+        "raw_edge": 58.31,
+        "sample_adjusted_edge": 46.16,
+        "confidence_adjusted_edge": 28.46,
+        "board_rank_score": 20.3,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Alvarez, F",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.26,
+      "scorecard": {
+        "raw_edge": 45.93,
+        "sample_adjusted_edge": 43.44,
+        "confidence_adjusted_edge": 26.78,
+        "board_rank_score": 20.26,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Gelof",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.25,
+      "scorecard": {
+        "raw_edge": 27.19,
+        "sample_adjusted_edge": 42.76,
+        "confidence_adjusted_edge": 26.36,
+        "board_rank_score": 20.25,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "D\u00edaz, E",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.25,
+      "scorecard": {
+        "raw_edge": 32.62,
+        "sample_adjusted_edge": 42.71,
+        "confidence_adjusted_edge": 26.34,
+        "board_rank_score": 20.25,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Higashioka",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.18,
+      "scorecard": {
+        "raw_edge": 29.6,
+        "sample_adjusted_edge": 42.22,
+        "confidence_adjusted_edge": 26.03,
+        "board_rank_score": 20.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Riley, A",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.18,
+      "scorecard": {
+        "raw_edge": 39.0,
+        "sample_adjusted_edge": 44.43,
+        "confidence_adjusted_edge": 27.4,
+        "board_rank_score": 20.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Abreu, W",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.18,
+      "scorecard": {
+        "raw_edge": 39.24,
+        "sample_adjusted_edge": 44.81,
+        "confidence_adjusted_edge": 27.63,
+        "board_rank_score": 20.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Duran, E",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.12,
+      "scorecard": {
+        "raw_edge": 27.94,
+        "sample_adjusted_edge": 42.34,
+        "confidence_adjusted_edge": 26.11,
+        "board_rank_score": 20.12,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Collins",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.12,
+      "scorecard": {
+        "raw_edge": 29.12,
+        "sample_adjusted_edge": 42.7,
+        "confidence_adjusted_edge": 26.32,
+        "board_rank_score": 20.12,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bohm",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.1,
+      "scorecard": {
+        "raw_edge": 30.54,
+        "sample_adjusted_edge": 44.34,
+        "confidence_adjusted_edge": 27.34,
+        "board_rank_score": 20.1,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Alexander",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.09,
+      "scorecard": {
+        "raw_edge": 39.33,
+        "sample_adjusted_edge": 44.5,
+        "confidence_adjusted_edge": 27.43,
+        "board_rank_score": 20.09,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Kuroda-Grauer",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.07,
+      "scorecard": {
+        "raw_edge": 28.43,
+        "sample_adjusted_edge": 42.46,
+        "confidence_adjusted_edge": 26.18,
+        "board_rank_score": 20.07,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Loftin",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.06,
+      "scorecard": {
+        "raw_edge": 24.25,
+        "sample_adjusted_edge": 42.58,
+        "confidence_adjusted_edge": 26.25,
+        "board_rank_score": 20.06,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Rutschman",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.05,
+      "scorecard": {
+        "raw_edge": 33.76,
+        "sample_adjusted_edge": 44.17,
+        "confidence_adjusted_edge": 27.23,
+        "board_rank_score": 20.05,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "O'Neill",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.02,
+      "scorecard": {
+        "raw_edge": 45.93,
+        "sample_adjusted_edge": 43.85,
+        "confidence_adjusted_edge": 27.03,
+        "board_rank_score": 20.02,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Raley, L",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.02,
+      "scorecard": {
+        "raw_edge": 47.9,
+        "sample_adjusted_edge": 44.9,
+        "confidence_adjusted_edge": 27.69,
+        "board_rank_score": 20.02,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Ewing",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.0,
+      "scorecard": {
+        "raw_edge": 43.56,
+        "sample_adjusted_edge": 42.39,
+        "confidence_adjusted_edge": 26.14,
+        "board_rank_score": 20.0,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Grisham",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.0,
+      "scorecard": {
+        "raw_edge": 39.3,
+        "sample_adjusted_edge": 42.44,
+        "confidence_adjusted_edge": 26.17,
+        "board_rank_score": 20.0,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "McNeil",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.97,
+      "scorecard": {
+        "raw_edge": 19.15,
+        "sample_adjusted_edge": 41.89,
+        "confidence_adjusted_edge": 25.83,
+        "board_rank_score": 19.97,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Ward, T",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.93,
+      "scorecard": {
+        "raw_edge": 32.86,
+        "sample_adjusted_edge": 43.76,
+        "confidence_adjusted_edge": 26.98,
+        "board_rank_score": 19.93,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Carter",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.92,
+      "scorecard": {
+        "raw_edge": 26.41,
+        "sample_adjusted_edge": 41.57,
+        "confidence_adjusted_edge": 25.63,
+        "board_rank_score": 19.92,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Henderson",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.92,
+      "scorecard": {
+        "raw_edge": 33.26,
+        "sample_adjusted_edge": 43.51,
+        "confidence_adjusted_edge": 26.82,
+        "board_rank_score": 19.92,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Smith",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.9,
+      "scorecard": {
+        "raw_edge": 22.18,
+        "sample_adjusted_edge": 41.28,
+        "confidence_adjusted_edge": 25.45,
+        "board_rank_score": 19.9,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Young, J",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.89,
+      "scorecard": {
+        "raw_edge": 38.17,
+        "sample_adjusted_edge": 42.16,
+        "confidence_adjusted_edge": 26.0,
+        "board_rank_score": 19.89,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Schuemann",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.89,
+      "scorecard": {
+        "raw_edge": 44.6,
+        "sample_adjusted_edge": 42.12,
+        "confidence_adjusted_edge": 25.97,
+        "board_rank_score": 19.89,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Walker, J",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.89,
+      "scorecard": {
+        "raw_edge": 62.31,
+        "sample_adjusted_edge": 44.42,
+        "confidence_adjusted_edge": 27.39,
+        "board_rank_score": 19.89,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Cauley",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.88,
+      "scorecard": {
+        "raw_edge": 27.08,
+        "sample_adjusted_edge": 41.4,
+        "confidence_adjusted_edge": 25.53,
+        "board_rank_score": 19.88,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "McMahon",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.86,
+      "scorecard": {
+        "raw_edge": 46.78,
+        "sample_adjusted_edge": 41.81,
+        "confidence_adjusted_edge": 25.78,
+        "board_rank_score": 19.86,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Suzuki",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.86,
+      "scorecard": {
+        "raw_edge": 39.35,
+        "sample_adjusted_edge": 43.45,
+        "confidence_adjusted_edge": 26.79,
+        "board_rank_score": 19.86,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bichette",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.84,
+      "scorecard": {
+        "raw_edge": 34.24,
+        "sample_adjusted_edge": 41.85,
+        "confidence_adjusted_edge": 25.8,
+        "board_rank_score": 19.84,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Vargas, M",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.84,
+      "scorecard": {
+        "raw_edge": 60.22,
+        "sample_adjusted_edge": 44.92,
+        "confidence_adjusted_edge": 27.69,
+        "board_rank_score": 19.84,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Tolbert",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.83,
+      "scorecard": {
+        "raw_edge": 20.57,
+        "sample_adjusted_edge": 41.84,
+        "confidence_adjusted_edge": 25.8,
+        "board_rank_score": 19.83,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Happ",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.82,
+      "scorecard": {
+        "raw_edge": 39.22,
+        "sample_adjusted_edge": 43.59,
+        "confidence_adjusted_edge": 26.87,
+        "board_rank_score": 19.82,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Rogers",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.8,
+      "scorecard": {
+        "raw_edge": 25.6,
+        "sample_adjusted_edge": 41.34,
+        "confidence_adjusted_edge": 25.49,
+        "board_rank_score": 19.8,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "March\u00e1n",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.78,
+      "scorecard": {
+        "raw_edge": 22.8,
+        "sample_adjusted_edge": 43.22,
+        "confidence_adjusted_edge": 26.65,
+        "board_rank_score": 19.78,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Benge",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.77,
+      "scorecard": {
+        "raw_edge": 32.56,
+        "sample_adjusted_edge": 41.77,
+        "confidence_adjusted_edge": 25.76,
+        "board_rank_score": 19.77,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Busch",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.77,
+      "scorecard": {
+        "raw_edge": 36.97,
+        "sample_adjusted_edge": 43.57,
+        "confidence_adjusted_edge": 26.86,
+        "board_rank_score": 19.77,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Crawford",
+      "team": "PHI",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.77,
+      "scorecard": {
+        "raw_edge": 22.97,
+        "sample_adjusted_edge": 43.22,
+        "confidence_adjusted_edge": 26.65,
+        "board_rank_score": 19.77,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Wilson, J",
+      "team": "ATH",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.74,
+      "scorecard": {
+        "raw_edge": 18.04,
+        "sample_adjusted_edge": 41.28,
+        "confidence_adjusted_edge": 25.45,
+        "board_rank_score": 19.74,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Smith, D",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.72,
+      "scorecard": {
+        "raw_edge": 26.36,
+        "sample_adjusted_edge": 43.08,
+        "confidence_adjusted_edge": 26.56,
+        "board_rank_score": 19.72,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Adames",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.71,
+      "scorecard": {
+        "raw_edge": 35.05,
+        "sample_adjusted_edge": 43.11,
+        "confidence_adjusted_edge": 26.58,
+        "board_rank_score": 19.71,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Osuna, A",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.7,
+      "scorecard": {
+        "raw_edge": 20.05,
+        "sample_adjusted_edge": 40.98,
+        "confidence_adjusted_edge": 25.27,
+        "board_rank_score": 19.7,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Vientos",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.68,
+      "scorecard": {
+        "raw_edge": 39.37,
+        "sample_adjusted_edge": 41.35,
+        "confidence_adjusted_edge": 25.49,
+        "board_rank_score": 19.68,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Vierling",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.66,
+      "scorecard": {
+        "raw_edge": 21.73,
+        "sample_adjusted_edge": 41.02,
+        "confidence_adjusted_edge": 25.29,
+        "board_rank_score": 19.66,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lowe, B",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.66,
+      "scorecard": {
+        "raw_edge": 47.67,
+        "sample_adjusted_edge": 43.02,
+        "confidence_adjusted_edge": 26.53,
+        "board_rank_score": 19.66,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Reynolds, B",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.63,
+      "scorecard": {
+        "raw_edge": 44.77,
+        "sample_adjusted_edge": 43.1,
+        "confidence_adjusted_edge": 26.57,
+        "board_rank_score": 19.63,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Aranda",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.61,
+      "scorecard": {
+        "raw_edge": 35.67,
+        "sample_adjusted_edge": 41.36,
+        "confidence_adjusted_edge": 25.5,
+        "board_rank_score": 19.61,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "D\u00edaz, Y",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.59,
+      "scorecard": {
+        "raw_edge": 35.98,
+        "sample_adjusted_edge": 41.29,
+        "confidence_adjusted_edge": 25.46,
+        "board_rank_score": 19.59,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Dub\u00f3n",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.58,
+      "scorecard": {
+        "raw_edge": 22.81,
+        "sample_adjusted_edge": 42.68,
+        "confidence_adjusted_edge": 26.32,
+        "board_rank_score": 19.58,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Baty",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.56,
+      "scorecard": {
+        "raw_edge": 34.39,
+        "sample_adjusted_edge": 40.95,
+        "confidence_adjusted_edge": 25.25,
+        "board_rank_score": 19.56,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Gonzalez, R",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.55,
+      "scorecard": {
+        "raw_edge": 31.66,
+        "sample_adjusted_edge": 42.72,
+        "confidence_adjusted_edge": 26.34,
+        "board_rank_score": 19.55,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Arozarena",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.53,
+      "scorecard": {
+        "raw_edge": 36.45,
+        "sample_adjusted_edge": 43.11,
+        "confidence_adjusted_edge": 26.58,
+        "board_rank_score": 19.53,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Outman",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.52,
+      "scorecard": {
+        "raw_edge": 21.44,
+        "sample_adjusted_edge": 40.64,
+        "confidence_adjusted_edge": 25.06,
+        "board_rank_score": 19.52,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Albies",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.51,
+      "scorecard": {
+        "raw_edge": 20.36,
+        "sample_adjusted_edge": 42.06,
+        "confidence_adjusted_edge": 25.93,
+        "board_rank_score": 19.51,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Raleigh",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.51,
+      "scorecard": {
+        "raw_edge": 38.53,
+        "sample_adjusted_edge": 42.62,
+        "confidence_adjusted_edge": 26.28,
+        "board_rank_score": 19.51,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bellinger",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.49,
+      "scorecard": {
+        "raw_edge": 26.21,
+        "sample_adjusted_edge": 40.81,
+        "confidence_adjusted_edge": 25.16,
+        "board_rank_score": 19.49,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Yastrzemski",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.49,
+      "scorecard": {
+        "raw_edge": 27.19,
+        "sample_adjusted_edge": 42.17,
+        "confidence_adjusted_edge": 26.0,
+        "board_rank_score": 19.49,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Kelly, C",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.49,
+      "scorecard": {
+        "raw_edge": 34.11,
+        "sample_adjusted_edge": 42.23,
+        "confidence_adjusted_edge": 26.04,
+        "board_rank_score": 19.49,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Harris, B",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.43,
+      "scorecard": {
+        "raw_edge": 41.98,
+        "sample_adjusted_edge": 42.12,
+        "confidence_adjusted_edge": 25.97,
+        "board_rank_score": 19.43,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Chisholm Jr.",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.4,
+      "scorecard": {
+        "raw_edge": 34.27,
+        "sample_adjusted_edge": 40.28,
+        "confidence_adjusted_edge": 24.83,
+        "board_rank_score": 19.4,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Grichuk",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.39,
+      "scorecard": {
+        "raw_edge": 48.63,
+        "sample_adjusted_edge": 43.44,
+        "confidence_adjusted_edge": 26.78,
+        "board_rank_score": 19.39,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Jarvis",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.37,
+      "scorecard": {
+        "raw_edge": 26.18,
+        "sample_adjusted_edge": 41.7,
+        "confidence_adjusted_edge": 25.71,
+        "board_rank_score": 19.37,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Seigler",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.37,
+      "scorecard": {
+        "raw_edge": 27.91,
+        "sample_adjusted_edge": 42.08,
+        "confidence_adjusted_edge": 25.94,
+        "board_rank_score": 19.37,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Monasterio",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.37,
+      "scorecard": {
+        "raw_edge": 34.3,
+        "sample_adjusted_edge": 41.98,
+        "confidence_adjusted_edge": 25.89,
+        "board_rank_score": 19.37,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Montgomery, C",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.35,
+      "scorecard": {
+        "raw_edge": 50.06,
+        "sample_adjusted_edge": 42.98,
+        "confidence_adjusted_edge": 26.5,
+        "board_rank_score": 19.35,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Taveras, L",
+      "team": "BAL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.35,
+      "scorecard": {
+        "raw_edge": 22.22,
+        "sample_adjusted_edge": 41.74,
+        "confidence_adjusted_edge": 25.74,
+        "board_rank_score": 19.35,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Arraez",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.35,
+      "scorecard": {
+        "raw_edge": 19.39,
+        "sample_adjusted_edge": 41.91,
+        "confidence_adjusted_edge": 25.84,
+        "board_rank_score": 19.35,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Swanson",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.34,
+      "scorecard": {
+        "raw_edge": 34.42,
+        "sample_adjusted_edge": 41.84,
+        "confidence_adjusted_edge": 25.79,
+        "board_rank_score": 19.34,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Amaya",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.28,
+      "scorecard": {
+        "raw_edge": 28.9,
+        "sample_adjusted_edge": 41.67,
+        "confidence_adjusted_edge": 25.69,
+        "board_rank_score": 19.28,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "McKinstry",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.27,
+      "scorecard": {
+        "raw_edge": 16.47,
+        "sample_adjusted_edge": 39.84,
+        "confidence_adjusted_edge": 24.56,
+        "board_rank_score": 19.27,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lee, J",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.27,
+      "scorecard": {
+        "raw_edge": 20.73,
+        "sample_adjusted_edge": 41.89,
+        "confidence_adjusted_edge": 25.83,
+        "board_rank_score": 19.27,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Eaton",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.25,
+      "scorecard": {
+        "raw_edge": 26.26,
+        "sample_adjusted_edge": 41.79,
+        "confidence_adjusted_edge": 25.76,
+        "board_rank_score": 19.25,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Gilbert",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.24,
+      "scorecard": {
+        "raw_edge": 22.18,
+        "sample_adjusted_edge": 41.67,
+        "confidence_adjusted_edge": 25.69,
+        "board_rank_score": 19.24,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Wong",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.22,
+      "scorecard": {
+        "raw_edge": 24.67,
+        "sample_adjusted_edge": 41.82,
+        "confidence_adjusted_edge": 25.79,
+        "board_rank_score": 19.22,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Rafaela",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.19,
+      "scorecard": {
+        "raw_edge": 21.83,
+        "sample_adjusted_edge": 41.31,
+        "confidence_adjusted_edge": 25.47,
+        "board_rank_score": 19.19,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Dom\u00ednguez",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.18,
+      "scorecard": {
+        "raw_edge": 25.97,
+        "sample_adjusted_edge": 39.33,
+        "confidence_adjusted_edge": 24.25,
+        "board_rank_score": 19.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bregman",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.18,
+      "scorecard": {
+        "raw_edge": 24.28,
+        "sample_adjusted_edge": 41.23,
+        "confidence_adjusted_edge": 25.42,
+        "board_rank_score": 19.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "DeLauter",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.15,
+      "scorecard": {
+        "raw_edge": 35.54,
+        "sample_adjusted_edge": 41.78,
+        "confidence_adjusted_edge": 25.76,
+        "board_rank_score": 19.15,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Cavanaugh",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.14,
+      "scorecard": {
+        "raw_edge": 19.1,
+        "sample_adjusted_edge": 41.29,
+        "confidence_adjusted_edge": 25.46,
+        "board_rank_score": 19.14,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Mitchell",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.11,
+      "scorecard": {
+        "raw_edge": 59.69,
+        "sample_adjusted_edge": 42.16,
+        "confidence_adjusted_edge": 26.0,
+        "board_rank_score": 19.11,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Burleson",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.1,
+      "scorecard": {
+        "raw_edge": 45.16,
+        "sample_adjusted_edge": 42.2,
+        "confidence_adjusted_edge": 26.02,
+        "board_rank_score": 19.1,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bauers",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.08,
+      "scorecard": {
+        "raw_edge": 54.89,
+        "sample_adjusted_edge": 41.87,
+        "confidence_adjusted_edge": 25.81,
+        "board_rank_score": 19.08,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "De La Cruz, E",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.06,
+      "scorecard": {
+        "raw_edge": 60.04,
+        "sample_adjusted_edge": 41.63,
+        "confidence_adjusted_edge": 25.67,
+        "board_rank_score": 19.06,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Wells, A",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.02,
+      "scorecard": {
+        "raw_edge": 25.09,
+        "sample_adjusted_edge": 39.04,
+        "confidence_adjusted_edge": 24.07,
+        "board_rank_score": 19.02,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Manzardo",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.01,
+      "scorecard": {
+        "raw_edge": 32.0,
+        "sample_adjusted_edge": 41.17,
+        "confidence_adjusted_edge": 25.39,
+        "board_rank_score": 19.01,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Young",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.0,
+      "scorecard": {
+        "raw_edge": 29.08,
+        "sample_adjusted_edge": 41.48,
+        "confidence_adjusted_edge": 25.57,
+        "board_rank_score": 19.0,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Mesa Jr.",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.99,
+      "scorecard": {
+        "raw_edge": 24.83,
+        "sample_adjusted_edge": 38.96,
+        "confidence_adjusted_edge": 24.02,
+        "board_rank_score": 18.99,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Crawford, J",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.97,
+      "scorecard": {
+        "raw_edge": 25.07,
+        "sample_adjusted_edge": 41.15,
+        "confidence_adjusted_edge": 25.37,
+        "board_rank_score": 18.97,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Vilade",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.95,
+      "scorecard": {
+        "raw_edge": 28.88,
+        "sample_adjusted_edge": 39.04,
+        "confidence_adjusted_edge": 24.07,
+        "board_rank_score": 18.95,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "O'Hearn",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.95,
+      "scorecard": {
+        "raw_edge": 39.39,
+        "sample_adjusted_edge": 40.81,
+        "confidence_adjusted_edge": 25.16,
+        "board_rank_score": 18.95,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Arias, G",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.93,
+      "scorecard": {
+        "raw_edge": 44.09,
+        "sample_adjusted_edge": 40.85,
+        "confidence_adjusted_edge": 25.19,
+        "board_rank_score": 18.93,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Goodman",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.88,
+      "scorecard": {
+        "raw_edge": 57.89,
+        "sample_adjusted_edge": 41.0,
+        "confidence_adjusted_edge": 25.28,
+        "board_rank_score": 18.88,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Nootbaar",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.87,
+      "scorecard": {
+        "raw_edge": 39.26,
+        "sample_adjusted_edge": 41.31,
+        "confidence_adjusted_edge": 25.47,
+        "board_rank_score": 18.87,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Durbin",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.84,
+      "scorecard": {
+        "raw_edge": 18.02,
+        "sample_adjusted_edge": 40.33,
+        "confidence_adjusted_edge": 24.87,
+        "board_rank_score": 18.84,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Hoerner",
+      "team": "CHC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.83,
+      "scorecard": {
+        "raw_edge": 18.16,
+        "sample_adjusted_edge": 40.35,
+        "confidence_adjusted_edge": 24.88,
+        "board_rank_score": 18.83,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Caballero",
+      "team": "NYY",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.82,
+      "scorecard": {
+        "raw_edge": 20.98,
+        "sample_adjusted_edge": 38.36,
+        "confidence_adjusted_edge": 23.65,
+        "board_rank_score": 18.82,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Naylor, J",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.79,
+      "scorecard": {
+        "raw_edge": 24.75,
+        "sample_adjusted_edge": 40.73,
+        "confidence_adjusted_edge": 25.11,
+        "board_rank_score": 18.79,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Torrens",
+      "team": "NYM",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.77,
+      "scorecard": {
+        "raw_edge": 17.74,
+        "sample_adjusted_edge": 38.29,
+        "confidence_adjusted_edge": 23.61,
+        "board_rank_score": 18.77,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Chourio, J",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.72,
+      "scorecard": {
+        "raw_edge": 45.71,
+        "sample_adjusted_edge": 40.62,
+        "confidence_adjusted_edge": 25.04,
+        "board_rank_score": 18.72,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Herrera",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.7,
+      "scorecard": {
+        "raw_edge": 29.96,
+        "sample_adjusted_edge": 40.63,
+        "confidence_adjusted_edge": 25.05,
+        "board_rank_score": 18.7,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Callihan, T",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.63,
+      "scorecard": {
+        "raw_edge": 25.37,
+        "sample_adjusted_edge": 39.68,
+        "confidence_adjusted_edge": 24.47,
+        "board_rank_score": 18.63,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bazzana",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.59,
+      "scorecard": {
+        "raw_edge": 23.87,
+        "sample_adjusted_edge": 39.75,
+        "confidence_adjusted_edge": 24.51,
+        "board_rank_score": 18.59,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Schneemann",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.58,
+      "scorecard": {
+        "raw_edge": 32.44,
+        "sample_adjusted_edge": 39.79,
+        "confidence_adjusted_edge": 24.53,
+        "board_rank_score": 18.58,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Stowers",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.53,
+      "scorecard": {
+        "raw_edge": 52.09,
+        "sample_adjusted_edge": 39.88,
+        "confidence_adjusted_edge": 24.59,
+        "board_rank_score": 18.53,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Conine",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.52,
+      "scorecard": {
+        "raw_edge": 42.58,
+        "sample_adjusted_edge": 40.53,
+        "confidence_adjusted_edge": 24.99,
+        "board_rank_score": 18.52,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Emerson",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.44,
+      "scorecard": {
+        "raw_edge": 18.44,
+        "sample_adjusted_edge": 39.37,
+        "confidence_adjusted_edge": 24.27,
+        "board_rank_score": 18.44,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Hern\u00e1ndez, H",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.42,
+      "scorecard": {
+        "raw_edge": 49.57,
+        "sample_adjusted_edge": 39.96,
+        "confidence_adjusted_edge": 24.64,
+        "board_rank_score": 18.42,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Antonacci",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.41,
+      "scorecard": {
+        "raw_edge": 28.68,
+        "sample_adjusted_edge": 40.66,
+        "confidence_adjusted_edge": 25.07,
+        "board_rank_score": 18.41,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Stewart, S",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.41,
+      "scorecard": {
+        "raw_edge": 41.13,
+        "sample_adjusted_edge": 39.6,
+        "confidence_adjusted_edge": 24.41,
+        "board_rank_score": 18.41,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Gonzales, N",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.4,
+      "scorecard": {
+        "raw_edge": 21.92,
+        "sample_adjusted_edge": 39.11,
+        "confidence_adjusted_edge": 24.11,
+        "board_rank_score": 18.4,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Perez, J",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.39,
+      "scorecard": {
+        "raw_edge": 39.82,
+        "sample_adjusted_edge": 39.91,
+        "confidence_adjusted_edge": 24.61,
+        "board_rank_score": 18.39,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Williamson",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.38,
+      "scorecard": {
+        "raw_edge": 18.14,
+        "sample_adjusted_edge": 37.09,
+        "confidence_adjusted_edge": 22.87,
+        "board_rank_score": 18.38,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Fortes",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.38,
+      "scorecard": {
+        "raw_edge": 19.14,
+        "sample_adjusted_edge": 37.03,
+        "confidence_adjusted_edge": 22.83,
+        "board_rank_score": 18.38,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Watson",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.35,
+      "scorecard": {
+        "raw_edge": 23.16,
+        "sample_adjusted_edge": 39.07,
+        "confidence_adjusted_edge": 24.09,
+        "board_rank_score": 18.35,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Robles",
+      "team": "SEA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.34,
+      "scorecard": {
+        "raw_edge": 16.99,
+        "sample_adjusted_edge": 39.02,
+        "confidence_adjusted_edge": 24.06,
+        "board_rank_score": 18.34,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Rocchio",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.33,
+      "scorecard": {
+        "raw_edge": 18.6,
+        "sample_adjusted_edge": 38.91,
+        "confidence_adjusted_edge": 23.99,
+        "board_rank_score": 18.33,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Walls",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.26,
+      "scorecard": {
+        "raw_edge": 13.76,
+        "sample_adjusted_edge": 36.65,
+        "confidence_adjusted_edge": 22.6,
+        "board_rank_score": 18.26,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Simpson",
+      "team": "TB",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.25,
+      "scorecard": {
+        "raw_edge": 12.95,
+        "sample_adjusted_edge": 36.61,
+        "confidence_adjusted_edge": 22.57,
+        "board_rank_score": 18.25,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bailey",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.25,
+      "scorecard": {
+        "raw_edge": 22.98,
+        "sample_adjusted_edge": 38.72,
+        "confidence_adjusted_edge": 23.87,
+        "board_rank_score": 18.25,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Bleday",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.21,
+      "scorecard": {
+        "raw_edge": 33.32,
+        "sample_adjusted_edge": 39.05,
+        "confidence_adjusted_edge": 24.08,
+        "board_rank_score": 18.21,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Contreras, Wm",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.21,
+      "scorecard": {
+        "raw_edge": 31.56,
+        "sample_adjusted_edge": 39.03,
+        "confidence_adjusted_edge": 24.07,
+        "board_rank_score": 18.21,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Church",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.2,
+      "scorecard": {
+        "raw_edge": 21.5,
+        "sample_adjusted_edge": 38.56,
+        "confidence_adjusted_edge": 23.77,
+        "board_rank_score": 18.2,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Mangum",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.18,
+      "scorecard": {
+        "raw_edge": 14.37,
+        "sample_adjusted_edge": 37.93,
+        "confidence_adjusted_edge": 23.39,
+        "board_rank_score": 18.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Romo",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.14,
+      "scorecard": {
+        "raw_edge": 27.23,
+        "sample_adjusted_edge": 39.22,
+        "confidence_adjusted_edge": 24.18,
+        "board_rank_score": 18.14,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Triolo",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.09,
+      "scorecard": {
+        "raw_edge": 17.69,
+        "sample_adjusted_edge": 37.82,
+        "confidence_adjusted_edge": 23.32,
+        "board_rank_score": 18.09,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Kwan",
+      "team": "CLE",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.09,
+      "scorecard": {
+        "raw_edge": 15.56,
+        "sample_adjusted_edge": 38.38,
+        "confidence_adjusted_edge": 23.66,
+        "board_rank_score": 18.09,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lopez, O",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.04,
+      "scorecard": {
+        "raw_edge": 33.47,
+        "sample_adjusted_edge": 38.45,
+        "confidence_adjusted_edge": 23.71,
+        "board_rank_score": 18.04,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Jordan",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.98,
+      "scorecard": {
+        "raw_edge": 22.88,
+        "sample_adjusted_edge": 38.01,
+        "confidence_adjusted_edge": 23.44,
+        "board_rank_score": 17.98,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Acu\u00f1a",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.97,
+      "scorecard": {
+        "raw_edge": 28.25,
+        "sample_adjusted_edge": 38.65,
+        "confidence_adjusted_edge": 23.83,
+        "board_rank_score": 17.97,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Winn",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.93,
+      "scorecard": {
+        "raw_edge": 17.9,
+        "sample_adjusted_edge": 37.75,
+        "confidence_adjusted_edge": 23.28,
+        "board_rank_score": 17.93,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Karros, K",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.91,
+      "scorecard": {
+        "raw_edge": 40.28,
+        "sample_adjusted_edge": 38.44,
+        "confidence_adjusted_edge": 23.7,
+        "board_rank_score": 17.91,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Meidroth",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.91,
+      "scorecard": {
+        "raw_edge": 20.17,
+        "sample_adjusted_edge": 38.31,
+        "confidence_adjusted_edge": 23.62,
+        "board_rank_score": 17.91,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Montgomery, B",
+      "team": "CWS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.9,
+      "scorecard": {
+        "raw_edge": 23.49,
+        "sample_adjusted_edge": 38.64,
+        "confidence_adjusted_edge": 23.82,
+        "board_rank_score": 17.9,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Steer",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.9,
+      "scorecard": {
+        "raw_edge": 32.79,
+        "sample_adjusted_edge": 38.09,
+        "confidence_adjusted_edge": 23.48,
+        "board_rank_score": 17.9,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Carrigg",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.88,
+      "scorecard": {
+        "raw_edge": 29.89,
+        "sample_adjusted_edge": 38.24,
+        "confidence_adjusted_edge": 23.58,
+        "board_rank_score": 17.88,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Yelich",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.88,
+      "scorecard": {
+        "raw_edge": 29.77,
+        "sample_adjusted_edge": 37.6,
+        "confidence_adjusted_edge": 23.18,
+        "board_rank_score": 17.88,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lara",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.82,
+      "scorecard": {
+        "raw_edge": 21.74,
+        "sample_adjusted_edge": 38.33,
+        "confidence_adjusted_edge": 23.64,
+        "board_rank_score": 17.82,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Pag\u00e9s, P",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.81,
+      "scorecard": {
+        "raw_edge": 18.39,
+        "sample_adjusted_edge": 37.46,
+        "confidence_adjusted_edge": 23.1,
+        "board_rank_score": 17.81,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Pratt",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.81,
+      "scorecard": {
+        "raw_edge": 25.83,
+        "sample_adjusted_edge": 38.16,
+        "confidence_adjusted_edge": 23.53,
+        "board_rank_score": 17.81,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Ferm\u00edn",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.63,
+      "scorecard": {
+        "raw_edge": 15.25,
+        "sample_adjusted_edge": 36.87,
+        "confidence_adjusted_edge": 22.73,
+        "board_rank_score": 17.63,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Vaughn",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.63,
+      "scorecard": {
+        "raw_edge": 22.79,
+        "sample_adjusted_edge": 37.4,
+        "confidence_adjusted_edge": 23.06,
+        "board_rank_score": 17.63,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Castro, W",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.59,
+      "scorecard": {
+        "raw_edge": 30.94,
+        "sample_adjusted_edge": 37.27,
+        "confidence_adjusted_edge": 22.98,
+        "board_rank_score": 17.59,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "McCarthy",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.5,
+      "scorecard": {
+        "raw_edge": 26.53,
+        "sample_adjusted_edge": 36.83,
+        "confidence_adjusted_edge": 22.71,
+        "board_rank_score": 17.5,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Rumfield",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.5,
+      "scorecard": {
+        "raw_edge": 23.11,
+        "sample_adjusted_edge": 36.93,
+        "confidence_adjusted_edge": 22.77,
+        "board_rank_score": 17.5,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Mack",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.46,
+      "scorecard": {
+        "raw_edge": 23.45,
+        "sample_adjusted_edge": 36.6,
+        "confidence_adjusted_edge": 22.57,
+        "board_rank_score": 17.46,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Edwards, X",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.38,
+      "scorecard": {
+        "raw_edge": 15.92,
+        "sample_adjusted_edge": 36.27,
+        "confidence_adjusted_edge": 22.36,
+        "board_rank_score": 17.38,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Su\u00e1rez, E",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.37,
+      "scorecard": {
+        "raw_edge": 18.79,
+        "sample_adjusted_edge": 35.82,
+        "confidence_adjusted_edge": 22.09,
+        "board_rank_score": 17.37,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Marte, N",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.33,
+      "scorecard": {
+        "raw_edge": 22.42,
+        "sample_adjusted_edge": 35.88,
+        "confidence_adjusted_edge": 22.12,
+        "board_rank_score": 17.33,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Tovar",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.31,
+      "scorecard": {
+        "raw_edge": 24.11,
+        "sample_adjusted_edge": 36.31,
+        "confidence_adjusted_edge": 22.39,
+        "board_rank_score": 17.31,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Fulford",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.31,
+      "scorecard": {
+        "raw_edge": 23.74,
+        "sample_adjusted_edge": 36.34,
+        "confidence_adjusted_edge": 22.41,
+        "board_rank_score": 17.31,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Freeman, T",
+      "team": "COL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.18,
+      "scorecard": {
+        "raw_edge": 22.64,
+        "sample_adjusted_edge": 36.18,
+        "confidence_adjusted_edge": 22.31,
+        "board_rank_score": 17.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Hicks, L",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.17,
+      "scorecard": {
+        "raw_edge": 13.55,
+        "sample_adjusted_edge": 35.47,
+        "confidence_adjusted_edge": 21.87,
+        "board_rank_score": 17.17,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Marsee",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.17,
+      "scorecard": {
+        "raw_edge": 17.92,
+        "sample_adjusted_edge": 35.61,
+        "confidence_adjusted_edge": 21.96,
+        "board_rank_score": 17.17,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Frelick",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 17.05,
+      "scorecard": {
+        "raw_edge": 12.21,
+        "sample_adjusted_edge": 35.12,
+        "confidence_adjusted_edge": 21.66,
+        "board_rank_score": 17.05,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Sanoja",
+      "team": "MIA",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 16.87,
+      "scorecard": {
+        "raw_edge": 12.59,
+        "sample_adjusted_edge": 34.54,
+        "confidence_adjusted_edge": 21.29,
+        "board_rank_score": 16.87,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Arroyo",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 16.85,
+      "scorecard": {
+        "raw_edge": 11.17,
+        "sample_adjusted_edge": 34.43,
+        "confidence_adjusted_edge": 21.23,
+        "board_rank_score": 16.85,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Trevino",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 16.75,
+      "scorecard": {
+        "raw_edge": 10.61,
+        "sample_adjusted_edge": 34.01,
+        "confidence_adjusted_edge": 20.97,
+        "board_rank_score": 16.75,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Friedl",
+      "team": "CIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 16.75,
+      "scorecard": {
+        "raw_edge": 10.6,
+        "sample_adjusted_edge": 34.01,
+        "confidence_adjusted_edge": 20.97,
+        "board_rank_score": 16.75,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": null,
+        "season_hr": null
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    }
+  ]
+}

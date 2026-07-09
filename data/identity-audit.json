@@ -1,0 +1,48 @@
+{
+  "version": "8.0",
+  "updatedAt": "2026-07-09T11:50:02.921499",
+  "totalHitters": 234,
+  "identityReady": true,
+  "suspiciousCount": 0,
+  "unresolvedCount": 7,
+  "untrustedCount": 7,
+  "suspicious": [],
+  "unresolved": [
+    {
+      "name": "Smith, D",
+      "team": "ATL",
+      "method": "identity_unresolved"
+    },
+    {
+      "name": "Martin",
+      "team": "MIN",
+      "method": "identity_unresolved"
+    },
+    {
+      "name": "Rogers",
+      "team": "DET",
+      "method": "identity_unresolved"
+    },
+    {
+      "name": "Walker, J",
+      "team": "STL",
+      "method": "identity_unresolved"
+    },
+    {
+      "name": "Ferm\u00edn",
+      "team": "STL",
+      "method": "identity_unresolved"
+    },
+    {
+      "name": "D\u00edaz, E",
+      "team": "TEX",
+      "method": "identity_unresolved"
+    },
+    {
+      "name": "Gilbert",
+      "team": "SF",
+      "method": "identity_unresolved"
+    }
+  ],
+  "rule": "Do not publish if obvious wrong player identities remain."
+}

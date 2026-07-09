@@ -1,0 +1,6269 @@
+{
+  "version": "6.0.1",
+  "players": [
+    {
+      "name": "Schwarber",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 79.68,
+      "scorecard": {
+        "raw_edge": 79.74,
+        "sample_adjusted_edge": 72.92,
+        "confidence_adjusted_edge": 71.69,
+        "board_rank_score": 79.68,
+        "sample_reliability": 94,
+        "sample_size": 397,
+        "board_tier": "Main Board",
+        "season_hits": 85,
+        "season_hr": 32
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 397
+    },
+    {
+      "name": "Trout",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 73.96,
+      "scorecard": {
+        "raw_edge": 73.29,
+        "sample_adjusted_edge": 66.59,
+        "confidence_adjusted_edge": 64.73,
+        "board_rank_score": 73.96,
+        "sample_reliability": 90,
+        "sample_size": 340,
+        "board_tier": "Main Board",
+        "season_hits": 63,
+        "season_hr": 18
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 340
+    },
+    {
+      "name": "Soto, J",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 68.45,
+      "scorecard": {
+        "raw_edge": 65.81,
+        "sample_adjusted_edge": 59.92,
+        "confidence_adjusted_edge": 58.08,
+        "board_rank_score": 68.45,
+        "sample_reliability": 89,
+        "sample_size": 318,
+        "board_tier": "Main Board",
+        "season_hits": 78,
+        "season_hr": 20
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 318
+    },
+    {
+      "name": "Olson",
+      "team": "ATL",
+      "boardTier": "Main Board",
+      "boardRankScore": 67.34,
+      "scorecard": {
+        "raw_edge": 62.71,
+        "sample_adjusted_edge": 57.59,
+        "confidence_adjusted_edge": 56.63,
+        "board_rank_score": 67.34,
+        "sample_reliability": 94,
+        "sample_size": 398,
+        "board_tier": "Main Board",
+        "season_hits": 96,
+        "season_hr": 24
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 398
+    },
+    {
+      "name": "Alonso",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 65.7,
+      "scorecard": {
+        "raw_edge": 60.47,
+        "sample_adjusted_edge": 55.55,
+        "confidence_adjusted_edge": 54.62,
+        "board_rank_score": 65.7,
+        "sample_reliability": 94,
+        "sample_size": 402,
+        "board_tier": "Main Board",
+        "season_hits": 87,
+        "season_hr": 20
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 402
+    },
+    {
+      "name": "Clemens",
+      "team": "MIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 65.37,
+      "scorecard": {
+        "raw_edge": 61.77,
+        "sample_adjusted_edge": 56.88,
+        "confidence_adjusted_edge": 55.13,
+        "board_rank_score": 65.37,
+        "sample_reliability": 89,
+        "sample_size": 315,
+        "board_tier": "Main Board",
+        "season_hits": 73,
+        "season_hr": 16
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 315
+    },
+    {
+      "name": "De La Cruz, E",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 63.78,
+      "scorecard": {
+        "raw_edge": 59.0,
+        "sample_adjusted_edge": 53.14,
+        "confidence_adjusted_edge": 51.5,
+        "board_rank_score": 63.78,
+        "sample_reliability": 89,
+        "sample_size": 321,
+        "board_tier": "Main Board",
+        "season_hits": 78,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 321
+    },
+    {
+      "name": "Bell",
+      "team": "MIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 63.3,
+      "scorecard": {
+        "raw_edge": 57.2,
+        "sample_adjusted_edge": 52.95,
+        "confidence_adjusted_edge": 51.76,
+        "board_rank_score": 63.3,
+        "sample_reliability": 92,
+        "sample_size": 359,
+        "board_tier": "Main Board",
+        "season_hits": 82,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 359
+    },
+    {
+      "name": "Langeliers",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 63.09,
+      "scorecard": {
+        "raw_edge": 57.77,
+        "sample_adjusted_edge": 52.95,
+        "confidence_adjusted_edge": 51.76,
+        "board_rank_score": 63.09,
+        "sample_reliability": 92,
+        "sample_size": 371,
+        "board_tier": "Main Board",
+        "season_hits": 88,
+        "season_hr": 20
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 371
+    },
+    {
+      "name": "Caminero",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 62.63,
+      "scorecard": {
+        "raw_edge": 55.44,
+        "sample_adjusted_edge": 50.9,
+        "confidence_adjusted_edge": 49.9,
+        "board_rank_score": 62.63,
+        "sample_reliability": 93,
+        "sample_size": 393,
+        "board_tier": "Main Board",
+        "season_hits": 95,
+        "season_hr": 26
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 393
+    },
+    {
+      "name": "Caglianone",
+      "team": "KC",
+      "boardTier": "Main Board",
+      "boardRankScore": 62.46,
+      "scorecard": {
+        "raw_edge": 57.41,
+        "sample_adjusted_edge": 52.59,
+        "confidence_adjusted_edge": 51.11,
+        "board_rank_score": 62.46,
+        "sample_reliability": 90,
+        "sample_size": 333,
+        "board_tier": "Main Board",
+        "season_hits": 78,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 333
+    },
+    {
+      "name": "Mitchell",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 62.45,
+      "scorecard": {
+        "raw_edge": 59.02,
+        "sample_adjusted_edge": 52.99,
+        "confidence_adjusted_edge": 51.06,
+        "board_rank_score": 62.45,
+        "sample_reliability": 87,
+        "sample_size": 293,
+        "board_tier": "Main Board",
+        "season_hits": 70,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 293
+    },
+    {
+      "name": "Witt Jr.",
+      "team": "KC",
+      "boardTier": "Main Board",
+      "boardRankScore": 62.1,
+      "scorecard": {
+        "raw_edge": 55.94,
+        "sample_adjusted_edge": 51.51,
+        "confidence_adjusted_edge": 50.5,
+        "board_rank_score": 62.1,
+        "sample_reliability": 93,
+        "sample_size": 386,
+        "board_tier": "Main Board",
+        "season_hits": 99,
+        "season_hr": 12
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 386
+    },
+    {
+      "name": "Bauers",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 62.04,
+      "scorecard": {
+        "raw_edge": 55.71,
+        "sample_adjusted_edge": 50.75,
+        "confidence_adjusted_edge": 49.33,
+        "board_rank_score": 62.04,
+        "sample_reliability": 90,
+        "sample_size": 329,
+        "board_tier": "Main Board",
+        "season_hits": 75,
+        "season_hr": 16
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 329
+    },
+    {
+      "name": "Devers",
+      "team": "SF",
+      "boardTier": "Main Board",
+      "boardRankScore": 61.49,
+      "scorecard": {
+        "raw_edge": 55.63,
+        "sample_adjusted_edge": 51.25,
+        "confidence_adjusted_edge": 50.24,
+        "board_rank_score": 61.49,
+        "sample_reliability": 93,
+        "sample_size": 389,
+        "board_tier": "Main Board",
+        "season_hits": 86,
+        "season_hr": 18
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 389
+    },
+    {
+      "name": "Vargas, M",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 61.29,
+      "scorecard": {
+        "raw_edge": 59.18,
+        "sample_adjusted_edge": 51.48,
+        "confidence_adjusted_edge": 50.47,
+        "board_rank_score": 61.29,
+        "sample_reliability": 93,
+        "sample_size": 392,
+        "board_tier": "Main Board",
+        "season_hits": 79,
+        "season_hr": 20
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 392
+    },
+    {
+      "name": "Rice",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 61.29,
+      "scorecard": {
+        "raw_edge": 54.81,
+        "sample_adjusted_edge": 50.45,
+        "confidence_adjusted_edge": 49.32,
+        "board_rank_score": 61.29,
+        "sample_reliability": 92,
+        "sample_size": 372,
+        "board_tier": "Main Board",
+        "season_hits": 88,
+        "season_hr": 26
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 372
+    },
+    {
+      "name": "Ramos, H",
+      "team": "SF",
+      "boardTier": "Main Board",
+      "boardRankScore": 60.54,
+      "scorecard": {
+        "raw_edge": 61.04,
+        "sample_adjusted_edge": 54.39,
+        "confidence_adjusted_edge": 51.04,
+        "board_rank_score": 60.54,
+        "sample_reliability": 78,
+        "sample_size": 218,
+        "board_tier": "Main Board",
+        "season_hits": 57,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 218
+    },
+    {
+      "name": "Marte, K",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 60.02,
+      "scorecard": {
+        "raw_edge": 54.43,
+        "sample_adjusted_edge": 50.52,
+        "confidence_adjusted_edge": 49.53,
+        "board_rank_score": 60.02,
+        "sample_reliability": 93,
+        "sample_size": 387,
+        "board_tier": "Main Board",
+        "season_hits": 94,
+        "season_hr": 17
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 387
+    },
+    {
+      "name": "Tatis Jr.",
+      "team": "SD",
+      "boardTier": "Main Board",
+      "boardRankScore": 59.92,
+      "scorecard": {
+        "raw_edge": 53.49,
+        "sample_adjusted_edge": 49.57,
+        "confidence_adjusted_edge": 48.74,
+        "board_rank_score": 59.92,
+        "sample_reliability": 94,
+        "sample_size": 398,
+        "board_tier": "Main Board",
+        "season_hits": 101,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 398
+    },
+    {
+      "name": "Greene, R",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 59.77,
+      "scorecard": {
+        "raw_edge": 53.68,
+        "sample_adjusted_edge": 49.3,
+        "confidence_adjusted_edge": 48.33,
+        "board_rank_score": 59.77,
+        "sample_reliability": 93,
+        "sample_size": 384,
+        "board_tier": "Main Board",
+        "season_hits": 97,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 384
+    },
+    {
+      "name": "Harper, B",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 59.6,
+      "scorecard": {
+        "raw_edge": 54.86,
+        "sample_adjusted_edge": 50.91,
+        "confidence_adjusted_edge": 49.91,
+        "board_rank_score": 59.6,
+        "sample_reliability": 93,
+        "sample_size": 391,
+        "board_tier": "Main Board",
+        "season_hits": 86,
+        "season_hr": 20
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 391
+    },
+    {
+      "name": "Baldwin, D",
+      "team": "ATL",
+      "boardTier": "Main Board",
+      "boardRankScore": 58.47,
+      "scorecard": {
+        "raw_edge": 53.91,
+        "sample_adjusted_edge": 49.58,
+        "confidence_adjusted_edge": 47.78,
+        "board_rank_score": 58.47,
+        "sample_reliability": 87,
+        "sample_size": 301,
+        "board_tier": "Main Board",
+        "season_hits": 67,
+        "season_hr": 15
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 301
+    },
+    {
+      "name": "Eldridge",
+      "team": "SF",
+      "boardTier": "Main Board",
+      "boardRankScore": 58.42,
+      "scorecard": {
+        "raw_edge": 59.18,
+        "sample_adjusted_edge": 52.66,
+        "confidence_adjusted_edge": 48.97,
+        "board_rank_score": 58.42,
+        "sample_reliability": 75,
+        "sample_size": 200,
+        "board_tier": "Main Board",
+        "season_hits": 47,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 200
+    },
+    {
+      "name": "Torkelson",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 58.1,
+      "scorecard": {
+        "raw_edge": 51.37,
+        "sample_adjusted_edge": 47.21,
+        "confidence_adjusted_edge": 46.02,
+        "board_rank_score": 58.1,
+        "sample_reliability": 91,
+        "sample_size": 356,
+        "board_tier": "Main Board",
+        "season_hits": 66,
+        "season_hr": 15
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 356
+    },
+    {
+      "name": "Canzone",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 57.96,
+      "scorecard": {
+        "raw_edge": 56.06,
+        "sample_adjusted_edge": 50.91,
+        "confidence_adjusted_edge": 48.2,
+        "board_rank_score": 57.96,
+        "sample_reliability": 81,
+        "sample_size": 241,
+        "board_tier": "Main Board",
+        "season_hits": 57,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 241
+    },
+    {
+      "name": "Crow-Armstrong",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 57.79,
+      "scorecard": {
+        "raw_edge": 51.29,
+        "sample_adjusted_edge": 47.49,
+        "confidence_adjusted_edge": 46.69,
+        "board_rank_score": 57.79,
+        "sample_reliability": 94,
+        "sample_size": 400,
+        "board_tier": "Main Board",
+        "season_hits": 102,
+        "season_hr": 21
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 400
+    },
+    {
+      "name": "Stowers",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 57.27,
+      "scorecard": {
+        "raw_edge": 52.56,
+        "sample_adjusted_edge": 47.52,
+        "confidence_adjusted_edge": 45.66,
+        "board_rank_score": 57.27,
+        "sample_reliability": 86,
+        "sample_size": 290,
+        "board_tier": "Main Board",
+        "season_hits": 62,
+        "season_hr": 12
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 290
+    },
+    {
+      "name": "Harris II",
+      "team": "ATL",
+      "boardTier": "Main Board",
+      "boardRankScore": 57.06,
+      "scorecard": {
+        "raw_edge": 51.83,
+        "sample_adjusted_edge": 47.96,
+        "confidence_adjusted_edge": 46.62,
+        "board_rank_score": 57.06,
+        "sample_reliability": 90,
+        "sample_size": 334,
+        "board_tier": "Main Board",
+        "season_hits": 97,
+        "season_hr": 16
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 334
+    },
+    {
+      "name": "Neto",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 56.08,
+      "scorecard": {
+        "raw_edge": 46.74,
+        "sample_adjusted_edge": 43.6,
+        "confidence_adjusted_edge": 42.87,
+        "board_rank_score": 56.08,
+        "sample_reliability": 94,
+        "sample_size": 405,
+        "board_tier": "Main Board",
+        "season_hits": 83,
+        "season_hr": 19
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 405
+    },
+    {
+      "name": "Carroll",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 56.02,
+      "scorecard": {
+        "raw_edge": 48.58,
+        "sample_adjusted_edge": 45.46,
+        "confidence_adjusted_edge": 44.57,
+        "board_rank_score": 56.02,
+        "sample_reliability": 93,
+        "sample_size": 380,
+        "board_tier": "Main Board",
+        "season_hits": 86,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 380
+    },
+    {
+      "name": "Lowe, B",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 55.65,
+      "scorecard": {
+        "raw_edge": 48.43,
+        "sample_adjusted_edge": 44.84,
+        "confidence_adjusted_edge": 43.97,
+        "board_rank_score": 55.65,
+        "sample_reliability": 93,
+        "sample_size": 385,
+        "board_tier": "Main Board",
+        "season_hits": 84,
+        "season_hr": 21
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 385
+    },
+    {
+      "name": "Mayo",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 55.58,
+      "scorecard": {
+        "raw_edge": 50.78,
+        "sample_adjusted_edge": 46.46,
+        "confidence_adjusted_edge": 43.99,
+        "board_rank_score": 55.58,
+        "sample_reliability": 81,
+        "sample_size": 241,
+        "board_tier": "Main Board",
+        "season_hits": 42,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 241
+    },
+    {
+      "name": "Basallo",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 55.48,
+      "scorecard": {
+        "raw_edge": 50.48,
+        "sample_adjusted_edge": 46.63,
+        "confidence_adjusted_edge": 44.8,
+        "board_rank_score": 55.48,
+        "sample_reliability": 86,
+        "sample_size": 285,
+        "board_tier": "Main Board",
+        "season_hits": 65,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 285
+    },
+    {
+      "name": "Burleson",
+      "team": "STL",
+      "boardTier": "Main Board",
+      "boardRankScore": 54.06,
+      "scorecard": {
+        "raw_edge": 46.46,
+        "sample_adjusted_edge": 43.14,
+        "confidence_adjusted_edge": 42.29,
+        "board_rank_score": 54.06,
+        "sample_reliability": 93,
+        "sample_size": 383,
+        "board_tier": "Main Board",
+        "season_hits": 96,
+        "season_hr": 15
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 383
+    },
+    {
+      "name": "Montgomery, C",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 53.83,
+      "scorecard": {
+        "raw_edge": 49.51,
+        "sample_adjusted_edge": 43.48,
+        "confidence_adjusted_edge": 42.5,
+        "board_rank_score": 53.83,
+        "sample_reliability": 92,
+        "sample_size": 364,
+        "board_tier": "Main Board",
+        "season_hits": 71,
+        "season_hr": 23
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 364
+    },
+    {
+      "name": "Hern\u00e1ndez, H",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 53.72,
+      "scorecard": {
+        "raw_edge": 50.78,
+        "sample_adjusted_edge": 45.63,
+        "confidence_adjusted_edge": 42.69,
+        "board_rank_score": 53.72,
+        "sample_reliability": 77,
+        "sample_size": 212,
+        "board_tier": "Main Board",
+        "season_hits": 45,
+        "season_hr": 12
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 212
+    },
+    {
+      "name": "Marsh",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 53.24,
+      "scorecard": {
+        "raw_edge": 45.01,
+        "sample_adjusted_edge": 42.33,
+        "confidence_adjusted_edge": 41.26,
+        "board_rank_score": 53.24,
+        "sample_reliability": 91,
+        "sample_size": 347,
+        "board_tier": "Main Board",
+        "season_hits": 99,
+        "season_hr": 15
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 347
+    },
+    {
+      "name": "Schmitt",
+      "team": "SF",
+      "boardTier": "Main Board",
+      "boardRankScore": 52.96,
+      "scorecard": {
+        "raw_edge": 45.13,
+        "sample_adjusted_edge": 42.28,
+        "confidence_adjusted_edge": 41.22,
+        "board_rank_score": 52.96,
+        "sample_reliability": 91,
+        "sample_size": 352,
+        "board_tier": "Main Board",
+        "season_hits": 92,
+        "season_hr": 17
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 352
+    },
+    {
+      "name": "Reynolds, B",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 52.93,
+      "scorecard": {
+        "raw_edge": 44.15,
+        "sample_adjusted_edge": 41.07,
+        "confidence_adjusted_edge": 40.38,
+        "board_rank_score": 52.93,
+        "sample_reliability": 94,
+        "sample_size": 405,
+        "board_tier": "Main Board",
+        "season_hits": 95,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 405
+    },
+    {
+      "name": "Chourio, J",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 52.48,
+      "scorecard": {
+        "raw_edge": 46.69,
+        "sample_adjusted_edge": 43.03,
+        "confidence_adjusted_edge": 41.11,
+        "board_rank_score": 52.48,
+        "sample_reliability": 84,
+        "sample_size": 267,
+        "board_tier": "Main Board",
+        "season_hits": 69,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 267
+    },
+    {
+      "name": "Perez, S",
+      "team": "KC",
+      "boardTier": "Main Board",
+      "boardRankScore": 52.09,
+      "scorecard": {
+        "raw_edge": 41.27,
+        "sample_adjusted_edge": 38.67,
+        "confidence_adjusted_edge": 37.8,
+        "board_rank_score": 52.09,
+        "sample_reliability": 92,
+        "sample_size": 359,
+        "board_tier": "Main Board",
+        "season_hits": 71,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 359
+    },
+    {
+      "name": "Raley, L",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 52.02,
+      "scorecard": {
+        "raw_edge": 47.23,
+        "sample_adjusted_edge": 43.93,
+        "confidence_adjusted_edge": 41.72,
+        "board_rank_score": 52.02,
+        "sample_reliability": 82,
+        "sample_size": 249,
+        "board_tier": "Main Board",
+        "season_hits": 52,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 249
+    },
+    {
+      "name": "Lewis, R",
+      "team": "MIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 51.92,
+      "scorecard": {
+        "raw_edge": 44.08,
+        "sample_adjusted_edge": 42.59,
+        "confidence_adjusted_edge": 40.33,
+        "board_rank_score": 51.92,
+        "sample_reliability": 81,
+        "sample_size": 241,
+        "board_tier": "Main Board",
+        "season_hits": 45,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 241
+    },
+    {
+      "name": "Ewing",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 51.26,
+      "scorecard": {
+        "raw_edge": 43.68,
+        "sample_adjusted_edge": 41.03,
+        "confidence_adjusted_edge": 38.27,
+        "board_rank_score": 51.26,
+        "sample_reliability": 76,
+        "sample_size": 205,
+        "board_tier": "Main Board",
+        "season_hits": 50,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 205
+    },
+    {
+      "name": "McMahon",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 51.15,
+      "scorecard": {
+        "raw_edge": 45.04,
+        "sample_adjusted_edge": 41.45,
+        "confidence_adjusted_edge": 38.78,
+        "board_rank_score": 51.15,
+        "sample_reliability": 77,
+        "sample_size": 213,
+        "board_tier": "Main Board",
+        "season_hits": 41,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 213
+    },
+    {
+      "name": "Keith",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 51.04,
+      "scorecard": {
+        "raw_edge": 42.74,
+        "sample_adjusted_edge": 39.83,
+        "confidence_adjusted_edge": 38.04,
+        "board_rank_score": 51.04,
+        "sample_reliability": 84,
+        "sample_size": 262,
+        "board_tier": "Main Board",
+        "season_hits": 61,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 262
+    },
+    {
+      "name": "Stewart, S",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.95,
+      "scorecard": {
+        "raw_edge": 41.73,
+        "sample_adjusted_edge": 38.84,
+        "confidence_adjusted_edge": 38.07,
+        "board_rank_score": 50.95,
+        "sample_reliability": 93,
+        "sample_size": 396,
+        "board_tier": "Main Board",
+        "season_hits": 89,
+        "season_hr": 19
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 396
+    },
+    {
+      "name": "Sheets",
+      "team": "SD",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.84,
+      "scorecard": {
+        "raw_edge": 41.29,
+        "sample_adjusted_edge": 39.74,
+        "confidence_adjusted_edge": 38.41,
+        "board_rank_score": 50.84,
+        "sample_reliability": 88,
+        "sample_size": 306,
+        "board_tier": "Main Board",
+        "season_hits": 62,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 306
+    },
+    {
+      "name": "Soderstrom",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.84,
+      "scorecard": {
+        "raw_edge": 42.21,
+        "sample_adjusted_edge": 39.71,
+        "confidence_adjusted_edge": 38.6,
+        "board_rank_score": 50.84,
+        "sample_reliability": 90,
+        "sample_size": 339,
+        "board_tier": "Main Board",
+        "season_hits": 71,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 339
+    },
+    {
+      "name": "Burger",
+      "team": "TEX",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.68,
+      "scorecard": {
+        "raw_edge": 39.69,
+        "sample_adjusted_edge": 37.48,
+        "confidence_adjusted_edge": 36.54,
+        "board_rank_score": 50.68,
+        "sample_reliability": 91,
+        "sample_size": 357,
+        "board_tier": "Main Board",
+        "season_hits": 79,
+        "season_hr": 15
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 357
+    },
+    {
+      "name": "O'Hearn",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.65,
+      "scorecard": {
+        "raw_edge": 40.4,
+        "sample_adjusted_edge": 37.97,
+        "confidence_adjusted_edge": 36.8,
+        "board_rank_score": 50.65,
+        "sample_reliability": 89,
+        "sample_size": 323,
+        "board_tier": "Main Board",
+        "season_hits": 86,
+        "season_hr": 16
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 323
+    },
+    {
+      "name": "Alvarez, F",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.6,
+      "scorecard": {
+        "raw_edge": 44.06,
+        "sample_adjusted_edge": 41.12,
+        "confidence_adjusted_edge": 38.59,
+        "board_rank_score": 50.6,
+        "sample_reliability": 78,
+        "sample_size": 220,
+        "board_tier": "Main Board",
+        "season_hits": 50,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 220
+    },
+    {
+      "name": "Valdez, Es",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.4,
+      "scorecard": {
+        "raw_edge": 61.79,
+        "sample_adjusted_edge": 50.9,
+        "confidence_adjusted_edge": 43.07,
+        "board_rank_score": 50.4,
+        "sample_reliability": 45,
+        "sample_size": 87,
+        "board_tier": "Main Board",
+        "season_hits": 23,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 87
+    },
+    {
+      "name": "Foscue",
+      "team": "TEX",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.3,
+      "scorecard": {
+        "raw_edge": 52.31,
+        "sample_adjusted_edge": 47.81,
+        "confidence_adjusted_edge": 41.52,
+        "board_rank_score": 50.3,
+        "sample_reliability": 53,
+        "sample_size": 109,
+        "board_tier": "Main Board",
+        "season_hits": 27,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 109
+    },
+    {
+      "name": "Adell",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.27,
+      "scorecard": {
+        "raw_edge": 38.81,
+        "sample_adjusted_edge": 36.7,
+        "confidence_adjusted_edge": 35.98,
+        "board_rank_score": 50.27,
+        "sample_reliability": 93,
+        "sample_size": 385,
+        "board_tier": "Main Board",
+        "season_hits": 90,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 385
+    },
+    {
+      "name": "Merrill",
+      "team": "SD",
+      "boardTier": "Main Board",
+      "boardRankScore": 50.13,
+      "scorecard": {
+        "raw_edge": 39.18,
+        "sample_adjusted_edge": 37.27,
+        "confidence_adjusted_edge": 36.44,
+        "board_rank_score": 50.13,
+        "sample_reliability": 92,
+        "sample_size": 374,
+        "board_tier": "Main Board",
+        "season_hits": 76,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 374
+    },
+    {
+      "name": "Thomas, L",
+      "team": "KC",
+      "boardTier": "Main Board",
+      "boardRankScore": 49.69,
+      "scorecard": {
+        "raw_edge": 38.28,
+        "sample_adjusted_edge": 36.97,
+        "confidence_adjusted_edge": 35.21,
+        "board_rank_score": 49.69,
+        "sample_reliability": 83,
+        "sample_size": 253,
+        "board_tier": "Main Board",
+        "season_hits": 50,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 253
+    },
+    {
+      "name": "O'Neill",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 49.65,
+      "scorecard": {
+        "raw_edge": 44.68,
+        "sample_adjusted_edge": 41.92,
+        "confidence_adjusted_edge": 38.16,
+        "board_rank_score": 49.65,
+        "sample_reliability": 68,
+        "sample_size": 166,
+        "board_tier": "Main Board",
+        "season_hits": 28,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 166
+    },
+    {
+      "name": "Carpenter",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 49.52,
+      "scorecard": {
+        "raw_edge": 43.36,
+        "sample_adjusted_edge": 40.79,
+        "confidence_adjusted_edge": 38.39,
+        "board_rank_score": 49.52,
+        "sample_reliability": 79,
+        "sample_size": 224,
+        "board_tier": "Main Board",
+        "season_hits": 45,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 224
+    },
+    {
+      "name": "O'Hoppe",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 49.41,
+      "scorecard": {
+        "raw_edge": 40.24,
+        "sample_adjusted_edge": 38.77,
+        "confidence_adjusted_edge": 36.38,
+        "board_rank_score": 49.41,
+        "sample_reliability": 78,
+        "sample_size": 221,
+        "board_tier": "Main Board",
+        "season_hits": 45,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 221
+    },
+    {
+      "name": "Happ",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 49.03,
+      "scorecard": {
+        "raw_edge": 38.99,
+        "sample_adjusted_edge": 36.71,
+        "confidence_adjusted_edge": 35.99,
+        "board_rank_score": 49.03,
+        "sample_reliability": 93,
+        "sample_size": 381,
+        "board_tier": "Main Board",
+        "season_hits": 71,
+        "season_hr": 17
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 381
+    },
+    {
+      "name": "Moreno",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 48.97,
+      "scorecard": {
+        "raw_edge": 39.42,
+        "sample_adjusted_edge": 38.64,
+        "confidence_adjusted_edge": 36.8,
+        "board_rank_score": 48.97,
+        "sample_reliability": 83,
+        "sample_size": 257,
+        "board_tier": "Main Board",
+        "season_hits": 65,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 257
+    },
+    {
+      "name": "Grisham",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 48.95,
+      "scorecard": {
+        "raw_edge": 38.88,
+        "sample_adjusted_edge": 36.97,
+        "confidence_adjusted_edge": 35.52,
+        "board_rank_score": 48.95,
+        "sample_reliability": 86,
+        "sample_size": 285,
+        "board_tier": "Main Board",
+        "season_hits": 56,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 285
+    },
+    {
+      "name": "Vientos",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 48.87,
+      "scorecard": {
+        "raw_edge": 39.13,
+        "sample_adjusted_edge": 37.18,
+        "confidence_adjusted_edge": 35.41,
+        "board_rank_score": 48.87,
+        "sample_reliability": 83,
+        "sample_size": 253,
+        "board_tier": "Main Board",
+        "season_hits": 50,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 253
+    },
+    {
+      "name": "Suzuki",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 48.87,
+      "scorecard": {
+        "raw_edge": 38.97,
+        "sample_adjusted_edge": 36.97,
+        "confidence_adjusted_edge": 35.84,
+        "board_rank_score": 48.87,
+        "sample_reliability": 89,
+        "sample_size": 325,
+        "board_tier": "Main Board",
+        "season_hits": 74,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 325
+    },
+    {
+      "name": "Siri",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 48.31,
+      "scorecard": {
+        "raw_edge": 49.23,
+        "sample_adjusted_edge": 46.31,
+        "confidence_adjusted_edge": 39.57,
+        "board_rank_score": 48.31,
+        "sample_reliability": 48,
+        "sample_size": 95,
+        "board_tier": "Main Board",
+        "season_hits": 22,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 95
+    },
+    {
+      "name": "D\u00edaz, Y",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 47.75,
+      "scorecard": {
+        "raw_edge": 35.76,
+        "sample_adjusted_edge": 33.77,
+        "confidence_adjusted_edge": 33.11,
+        "board_rank_score": 47.75,
+        "sample_reliability": 93,
+        "sample_size": 376,
+        "board_tier": "Main Board",
+        "season_hits": 107,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 376
+    },
+    {
+      "name": "Riley, A",
+      "team": "ATL",
+      "boardTier": "Main Board",
+      "boardRankScore": 47.6,
+      "scorecard": {
+        "raw_edge": 36.5,
+        "sample_adjusted_edge": 34.59,
+        "confidence_adjusted_edge": 33.81,
+        "board_rank_score": 47.6,
+        "sample_reliability": 92,
+        "sample_size": 368,
+        "board_tier": "Main Board",
+        "season_hits": 69,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 368
+    },
+    {
+      "name": "Abreu, W",
+      "team": "BOS",
+      "boardTier": "Main Board",
+      "boardRankScore": 47.34,
+      "scorecard": {
+        "raw_edge": 36.64,
+        "sample_adjusted_edge": 34.63,
+        "confidence_adjusted_edge": 33.95,
+        "board_rank_score": 47.34,
+        "sample_reliability": 93,
+        "sample_size": 383,
+        "board_tier": "Main Board",
+        "season_hits": 88,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 383
+    },
+    {
+      "name": "Aranda",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 47.3,
+      "scorecard": {
+        "raw_edge": 35.01,
+        "sample_adjusted_edge": 33.1,
+        "confidence_adjusted_edge": 32.45,
+        "board_rank_score": 47.3,
+        "sample_reliability": 93,
+        "sample_size": 388,
+        "board_tier": "Main Board",
+        "season_hits": 92,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 388
+    },
+    {
+      "name": "Adames",
+      "team": "SF",
+      "boardTier": "Main Board",
+      "boardRankScore": 47.11,
+      "scorecard": {
+        "raw_edge": 35.68,
+        "sample_adjusted_edge": 33.99,
+        "confidence_adjusted_edge": 33.23,
+        "board_rank_score": 47.11,
+        "sample_reliability": 92,
+        "sample_size": 366,
+        "board_tier": "Main Board",
+        "season_hits": 78,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 366
+    },
+    {
+      "name": "Busch",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 47.02,
+      "scorecard": {
+        "raw_edge": 35.61,
+        "sample_adjusted_edge": 33.64,
+        "confidence_adjusted_edge": 33.08,
+        "board_rank_score": 47.02,
+        "sample_reliability": 94,
+        "sample_size": 408,
+        "board_tier": "Main Board",
+        "season_hits": 77,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 408
+    },
+    {
+      "name": "Grichuk",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.9,
+      "scorecard": {
+        "raw_edge": 48.96,
+        "sample_adjusted_edge": 43.29,
+        "confidence_adjusted_edge": 38.57,
+        "board_rank_score": 46.9,
+        "sample_reliability": 61,
+        "sample_size": 138,
+        "board_tier": "Main Board",
+        "season_hits": 33,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 138
+    },
+    {
+      "name": "Alexander",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.83,
+      "scorecard": {
+        "raw_edge": 37.67,
+        "sample_adjusted_edge": 36.67,
+        "confidence_adjusted_edge": 34.62,
+        "board_rank_score": 46.83,
+        "sample_reliability": 80,
+        "sample_size": 234,
+        "board_tier": "Main Board",
+        "season_hits": 65,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 234
+    },
+    {
+      "name": "Chisholm Jr.",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.78,
+      "scorecard": {
+        "raw_edge": 33.81,
+        "sample_adjusted_edge": 32.19,
+        "confidence_adjusted_edge": 31.38,
+        "board_rank_score": 46.78,
+        "sample_reliability": 91,
+        "sample_size": 343,
+        "board_tier": "Main Board",
+        "season_hits": 68,
+        "season_hr": 12
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 343
+    },
+    {
+      "name": "Swanson",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.78,
+      "scorecard": {
+        "raw_edge": 35.4,
+        "sample_adjusted_edge": 33.88,
+        "confidence_adjusted_edge": 32.93,
+        "board_rank_score": 46.78,
+        "sample_reliability": 90,
+        "sample_size": 341,
+        "board_tier": "Main Board",
+        "season_hits": 63,
+        "season_hr": 16
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 341
+    },
+    {
+      "name": "Arozarena",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.77,
+      "scorecard": {
+        "raw_edge": 35.79,
+        "sample_adjusted_edge": 34.0,
+        "confidence_adjusted_edge": 33.24,
+        "board_rank_score": 46.77,
+        "sample_reliability": 92,
+        "sample_size": 361,
+        "board_tier": "Main Board",
+        "season_hits": 89,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 361
+    },
+    {
+      "name": "Sosa, E",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.74,
+      "scorecard": {
+        "raw_edge": 40.31,
+        "sample_adjusted_edge": 40.71,
+        "confidence_adjusted_edge": 36.83,
+        "board_rank_score": 46.74,
+        "sample_reliability": 66,
+        "sample_size": 158,
+        "board_tier": "Main Board",
+        "season_hits": 32,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 158
+    },
+    {
+      "name": "Raleigh",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.55,
+      "scorecard": {
+        "raw_edge": 36.43,
+        "sample_adjusted_edge": 35.01,
+        "confidence_adjusted_edge": 33.44,
+        "board_rank_score": 46.55,
+        "sample_reliability": 84,
+        "sample_size": 263,
+        "board_tier": "Main Board",
+        "season_hits": 39,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 263
+    },
+    {
+      "name": "Bogaerts",
+      "team": "SD",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.53,
+      "scorecard": {
+        "raw_edge": 33.93,
+        "sample_adjusted_edge": 32.95,
+        "confidence_adjusted_edge": 32.12,
+        "board_rank_score": 46.53,
+        "sample_reliability": 91,
+        "sample_size": 345,
+        "board_tier": "Main Board",
+        "season_hits": 69,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 345
+    },
+    {
+      "name": "Stott",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.53,
+      "scorecard": {
+        "raw_edge": 34.9,
+        "sample_adjusted_edge": 33.8,
+        "confidence_adjusted_edge": 32.86,
+        "board_rank_score": 46.53,
+        "sample_reliability": 90,
+        "sample_size": 337,
+        "board_tier": "Main Board",
+        "season_hits": 75,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 337
+    },
+    {
+      "name": "Lowe, J",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 46.4,
+      "scorecard": {
+        "raw_edge": 36.08,
+        "sample_adjusted_edge": 36.82,
+        "confidence_adjusted_edge": 33.72,
+        "board_rank_score": 46.4,
+        "sample_reliability": 70,
+        "sample_size": 174,
+        "board_tier": "Main Board",
+        "season_hits": 35,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 174
+    },
+    {
+      "name": "Bichette",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.94,
+      "scorecard": {
+        "raw_edge": 32.49,
+        "sample_adjusted_edge": 30.8,
+        "confidence_adjusted_edge": 30.28,
+        "board_rank_score": 45.94,
+        "sample_reliability": 94,
+        "sample_size": 407,
+        "board_tier": "Main Board",
+        "season_hits": 97,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 407
+    },
+    {
+      "name": "Bolte",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.69,
+      "scorecard": {
+        "raw_edge": 38.15,
+        "sample_adjusted_edge": 37.03,
+        "confidence_adjusted_edge": 34.23,
+        "board_rank_score": 45.69,
+        "sample_reliability": 73,
+        "sample_size": 190,
+        "board_tier": "Main Board",
+        "season_hits": 46,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 190
+    },
+    {
+      "name": "Henderson",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.65,
+      "scorecard": {
+        "raw_edge": 33.22,
+        "sample_adjusted_edge": 31.49,
+        "confidence_adjusted_edge": 31.05,
+        "board_rank_score": 45.65,
+        "sample_reliability": 95,
+        "sample_size": 422,
+        "board_tier": "Main Board",
+        "season_hits": 84,
+        "season_hr": 16
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 422
+    },
+    {
+      "name": "DeLauter",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.64,
+      "scorecard": {
+        "raw_edge": 34.49,
+        "sample_adjusted_edge": 33.04,
+        "confidence_adjusted_edge": 32.02,
+        "board_rank_score": 45.64,
+        "sample_reliability": 89,
+        "sample_size": 315,
+        "board_tier": "Main Board",
+        "season_hits": 79,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 315
+    },
+    {
+      "name": "Baty",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.57,
+      "scorecard": {
+        "raw_edge": 32.61,
+        "sample_adjusted_edge": 31.43,
+        "confidence_adjusted_edge": 30.37,
+        "board_rank_score": 45.57,
+        "sample_reliability": 88,
+        "sample_size": 312,
+        "board_tier": "Main Board",
+        "season_hits": 60,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 312
+    },
+    {
+      "name": "Kreidler",
+      "team": "MIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.54,
+      "scorecard": {
+        "raw_edge": 34.98,
+        "sample_adjusted_edge": 39.51,
+        "confidence_adjusted_edge": 35.2,
+        "board_rank_score": 45.54,
+        "sample_reliability": 61,
+        "sample_size": 137,
+        "board_tier": "Main Board",
+        "season_hits": 31,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 137
+    },
+    {
+      "name": "Benge",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.47,
+      "scorecard": {
+        "raw_edge": 32.11,
+        "sample_adjusted_edge": 30.78,
+        "confidence_adjusted_edge": 30.09,
+        "board_rank_score": 45.47,
+        "sample_reliability": 92,
+        "sample_size": 370,
+        "board_tier": "Main Board",
+        "season_hits": 90,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 370
+    },
+    {
+      "name": "Lopez, O",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.34,
+      "scorecard": {
+        "raw_edge": 33.36,
+        "sample_adjusted_edge": 31.51,
+        "confidence_adjusted_edge": 30.89,
+        "board_rank_score": 45.34,
+        "sample_reliability": 93,
+        "sample_size": 392,
+        "board_tier": "Main Board",
+        "season_hits": 126,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 392
+    },
+    {
+      "name": "Rutschman",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.31,
+      "scorecard": {
+        "raw_edge": 34.23,
+        "sample_adjusted_edge": 33.92,
+        "confidence_adjusted_edge": 32.4,
+        "board_rank_score": 45.31,
+        "sample_reliability": 84,
+        "sample_size": 263,
+        "board_tier": "Main Board",
+        "season_hits": 60,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 263
+    },
+    {
+      "name": "Bleday",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 45.13,
+      "scorecard": {
+        "raw_edge": 35.0,
+        "sample_adjusted_edge": 33.83,
+        "confidence_adjusted_edge": 32.32,
+        "board_rank_score": 45.13,
+        "sample_reliability": 84,
+        "sample_size": 268,
+        "board_tier": "Main Board",
+        "season_hits": 54,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 268
+    },
+    {
+      "name": "Ward, T",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.93,
+      "scorecard": {
+        "raw_edge": 31.95,
+        "sample_adjusted_edge": 30.36,
+        "confidence_adjusted_edge": 29.93,
+        "board_rank_score": 44.93,
+        "sample_reliability": 95,
+        "sample_size": 422,
+        "board_tier": "Main Board",
+        "season_hits": 88,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 422
+    },
+    {
+      "name": "Cronenworth",
+      "team": "SD",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.86,
+      "scorecard": {
+        "raw_edge": 34.15,
+        "sample_adjusted_edge": 37.26,
+        "confidence_adjusted_edge": 33.5,
+        "board_rank_score": 44.86,
+        "sample_reliability": 64,
+        "sample_size": 150,
+        "board_tier": "Main Board",
+        "season_hits": 24,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 150
+    },
+    {
+      "name": "Steer",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.7,
+      "scorecard": {
+        "raw_edge": 32.94,
+        "sample_adjusted_edge": 31.38,
+        "confidence_adjusted_edge": 30.5,
+        "board_rank_score": 44.7,
+        "sample_reliability": 90,
+        "sample_size": 341,
+        "board_tier": "Main Board",
+        "season_hits": 73,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 341
+    },
+    {
+      "name": "Young, J",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.63,
+      "scorecard": {
+        "raw_edge": 36.82,
+        "sample_adjusted_edge": 36.79,
+        "confidence_adjusted_edge": 33.08,
+        "board_rank_score": 44.63,
+        "sample_reliability": 64,
+        "sample_size": 148,
+        "board_tier": "Main Board",
+        "season_hits": 30,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 148
+    },
+    {
+      "name": "Kelly, C",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.44,
+      "scorecard": {
+        "raw_edge": 33.08,
+        "sample_adjusted_edge": 32.95,
+        "confidence_adjusted_edge": 31.1,
+        "board_rank_score": 44.44,
+        "sample_reliability": 80,
+        "sample_size": 235,
+        "board_tier": "Main Board",
+        "season_hits": 58,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 235
+    },
+    {
+      "name": "Bohm",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.35,
+      "scorecard": {
+        "raw_edge": 31.39,
+        "sample_adjusted_edge": 30.64,
+        "confidence_adjusted_edge": 29.87,
+        "board_rank_score": 44.35,
+        "sample_reliability": 91,
+        "sample_size": 357,
+        "board_tier": "Main Board",
+        "season_hits": 72,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 357
+    },
+    {
+      "name": "Grissom",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.22,
+      "scorecard": {
+        "raw_edge": 31.32,
+        "sample_adjusted_edge": 33.34,
+        "confidence_adjusted_edge": 30.91,
+        "board_rank_score": 44.22,
+        "sample_reliability": 74,
+        "sample_size": 197,
+        "board_tier": "Main Board",
+        "season_hits": 43,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 197
+    },
+    {
+      "name": "Marte, S",
+      "team": "KC",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.21,
+      "scorecard": {
+        "raw_edge": 36.12,
+        "sample_adjusted_edge": 37.7,
+        "confidence_adjusted_edge": 33.16,
+        "board_rank_score": 44.21,
+        "sample_reliability": 57,
+        "sample_size": 122,
+        "board_tier": "Main Board",
+        "season_hits": 29,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 122
+    },
+    {
+      "name": "Troy",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 44.18,
+      "scorecard": {
+        "raw_edge": 34.27,
+        "sample_adjusted_edge": 38.06,
+        "confidence_adjusted_edge": 33.69,
+        "board_rank_score": 44.18,
+        "sample_reliability": 59,
+        "sample_size": 128,
+        "board_tier": "Main Board",
+        "season_hits": 26,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 128
+    },
+    {
+      "name": "Lee, B",
+      "team": "MIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 43.91,
+      "scorecard": {
+        "raw_edge": 29.51,
+        "sample_adjusted_edge": 29.21,
+        "confidence_adjusted_edge": 28.56,
+        "board_rank_score": 43.91,
+        "sample_reliability": 92,
+        "sample_size": 358,
+        "board_tier": "Main Board",
+        "season_hits": 83,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 358
+    },
+    {
+      "name": "Contreras, Wm",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 43.73,
+      "scorecard": {
+        "raw_edge": 31.05,
+        "sample_adjusted_edge": 29.65,
+        "confidence_adjusted_edge": 28.99,
+        "board_rank_score": 43.73,
+        "sample_reliability": 92,
+        "sample_size": 373,
+        "board_tier": "Main Board",
+        "season_hits": 95,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 373
+    },
+    {
+      "name": "Herrera",
+      "team": "STL",
+      "boardTier": "Main Board",
+      "boardRankScore": 43.65,
+      "scorecard": {
+        "raw_edge": 30.68,
+        "sample_adjusted_edge": 29.28,
+        "confidence_adjusted_edge": 28.79,
+        "board_rank_score": 43.65,
+        "sample_reliability": 94,
+        "sample_size": 407,
+        "board_tier": "Main Board",
+        "season_hits": 83,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 407
+    },
+    {
+      "name": "Monasterio",
+      "team": "BOS",
+      "boardTier": "Main Board",
+      "boardRankScore": 43.45,
+      "scorecard": {
+        "raw_edge": 33.15,
+        "sample_adjusted_edge": 34.4,
+        "confidence_adjusted_edge": 31.13,
+        "board_rank_score": 43.45,
+        "sample_reliability": 66,
+        "sample_size": 157,
+        "board_tier": "Main Board",
+        "season_hits": 33,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 157
+    },
+    {
+      "name": "Schneemann",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 43.36,
+      "scorecard": {
+        "raw_edge": 31.33,
+        "sample_adjusted_edge": 30.83,
+        "confidence_adjusted_edge": 29.36,
+        "board_rank_score": 43.36,
+        "sample_reliability": 83,
+        "sample_size": 254,
+        "board_tier": "Main Board",
+        "season_hits": 49,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 254
+    },
+    {
+      "name": "Manzardo",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 43.15,
+      "scorecard": {
+        "raw_edge": 30.77,
+        "sample_adjusted_edge": 30.14,
+        "confidence_adjusted_edge": 29.05,
+        "board_rank_score": 43.15,
+        "sample_reliability": 87,
+        "sample_size": 293,
+        "board_tier": "Main Board",
+        "season_hits": 56,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 293
+    },
+    {
+      "name": "Andujar",
+      "team": "SD",
+      "boardTier": "Main Board",
+      "boardRankScore": 43.13,
+      "scorecard": {
+        "raw_edge": 29.0,
+        "sample_adjusted_edge": 31.11,
+        "confidence_adjusted_edge": 29.37,
+        "board_rank_score": 43.13,
+        "sample_reliability": 80,
+        "sample_size": 234,
+        "board_tier": "Main Board",
+        "season_hits": 59,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 234
+    },
+    {
+      "name": "Nootbaar",
+      "team": "STL",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.87,
+      "scorecard": {
+        "raw_edge": 39.2,
+        "sample_adjusted_edge": 38.87,
+        "confidence_adjusted_edge": 33.75,
+        "board_rank_score": 42.87,
+        "sample_reliability": 53,
+        "sample_size": 109,
+        "board_tier": "Main Board",
+        "season_hits": 25,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 109
+    },
+    {
+      "name": "Collins",
+      "team": "KC",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.87,
+      "scorecard": {
+        "raw_edge": 28.29,
+        "sample_adjusted_edge": 28.24,
+        "confidence_adjusted_edge": 27.29,
+        "board_rank_score": 42.87,
+        "sample_reliability": 88,
+        "sample_size": 302,
+        "board_tier": "Main Board",
+        "season_hits": 61,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 302
+    },
+    {
+      "name": "Yelich",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.86,
+      "scorecard": {
+        "raw_edge": 30.21,
+        "sample_adjusted_edge": 29.73,
+        "confidence_adjusted_edge": 28.4,
+        "board_rank_score": 42.86,
+        "sample_reliability": 84,
+        "sample_size": 262,
+        "board_tier": "Main Board",
+        "season_hits": 56,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 262
+    },
+    {
+      "name": "Peraza, O",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.77,
+      "scorecard": {
+        "raw_edge": 27.86,
+        "sample_adjusted_edge": 28.83,
+        "confidence_adjusted_edge": 27.54,
+        "board_rank_score": 42.77,
+        "sample_reliability": 84,
+        "sample_size": 270,
+        "board_tier": "Main Board",
+        "season_hits": 61,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 270
+    },
+    {
+      "name": "Arias, G",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.73,
+      "scorecard": {
+        "raw_edge": 43.67,
+        "sample_adjusted_edge": 40.52,
+        "confidence_adjusted_edge": 34.17,
+        "board_rank_score": 42.73,
+        "sample_reliability": 44,
+        "sample_size": 85,
+        "board_tier": "Main Board",
+        "season_hits": 17,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 85
+    },
+    {
+      "name": "Vargas, I",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.68,
+      "scorecard": {
+        "raw_edge": 28.17,
+        "sample_adjusted_edge": 29.09,
+        "confidence_adjusted_edge": 27.95,
+        "board_rank_score": 42.68,
+        "sample_reliability": 86,
+        "sample_size": 289,
+        "board_tier": "Main Board",
+        "season_hits": 69,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 289
+    },
+    {
+      "name": "McGonigle",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.66,
+      "scorecard": {
+        "raw_edge": 29.67,
+        "sample_adjusted_edge": 28.54,
+        "confidence_adjusted_edge": 27.99,
+        "board_rank_score": 42.66,
+        "sample_reliability": 93,
+        "sample_size": 396,
+        "board_tier": "Main Board",
+        "season_hits": 96,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 396
+    },
+    {
+      "name": "Higashioka",
+      "team": "TEX",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.47,
+      "scorecard": {
+        "raw_edge": 29.27,
+        "sample_adjusted_edge": 32.15,
+        "confidence_adjusted_edge": 29.27,
+        "board_rank_score": 42.47,
+        "sample_reliability": 68,
+        "sample_size": 166,
+        "board_tier": "Main Board",
+        "season_hits": 33,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 166
+    },
+    {
+      "name": "Butler, L",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.46,
+      "scorecard": {
+        "raw_edge": 30.32,
+        "sample_adjusted_edge": 30.38,
+        "confidence_adjusted_edge": 28.94,
+        "board_rank_score": 42.46,
+        "sample_reliability": 83,
+        "sample_size": 259,
+        "board_tier": "Main Board",
+        "season_hits": 46,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 259
+    },
+    {
+      "name": "Cortes",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.43,
+      "scorecard": {
+        "raw_edge": 30.89,
+        "sample_adjusted_edge": 31.69,
+        "confidence_adjusted_edge": 29.82,
+        "board_rank_score": 42.43,
+        "sample_reliability": 79,
+        "sample_size": 225,
+        "board_tier": "Main Board",
+        "season_hits": 56,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 225
+    },
+    {
+      "name": "Duran, E",
+      "team": "TEX",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.36,
+      "scorecard": {
+        "raw_edge": 27.31,
+        "sample_adjusted_edge": 27.42,
+        "confidence_adjusted_edge": 26.5,
+        "board_rank_score": 42.36,
+        "sample_reliability": 88,
+        "sample_size": 309,
+        "board_tier": "Main Board",
+        "season_hits": 76,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 309
+    },
+    {
+      "name": "Guzman, D",
+      "team": "LAA",
+      "boardTier": "Main Board",
+      "boardRankScore": 42.22,
+      "scorecard": {
+        "raw_edge": 31.18,
+        "sample_adjusted_edge": 36.6,
+        "confidence_adjusted_edge": 31.58,
+        "board_rank_score": 42.22,
+        "sample_reliability": 51,
+        "sample_size": 103,
+        "board_tier": "Main Board",
+        "season_hits": 25,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 103
+    },
+    {
+      "name": "Keaschall",
+      "team": "MIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 41.97,
+      "scorecard": {
+        "raw_edge": 26.6,
+        "sample_adjusted_edge": 26.86,
+        "confidence_adjusted_edge": 26.19,
+        "board_rank_score": 41.97,
+        "sample_reliability": 91,
+        "sample_size": 342,
+        "board_tier": "Main Board",
+        "season_hits": 76,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 342
+    },
+    {
+      "name": "Bellinger",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 41.86,
+      "scorecard": {
+        "raw_edge": 26.73,
+        "sample_adjusted_edge": 26.02,
+        "confidence_adjusted_edge": 25.51,
+        "board_rank_score": 41.86,
+        "sample_reliability": 93,
+        "sample_size": 386,
+        "board_tier": "Main Board",
+        "season_hits": 81,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 386
+    },
+    {
+      "name": "Carter",
+      "team": "TEX",
+      "boardTier": "Main Board",
+      "boardRankScore": 41.71,
+      "scorecard": {
+        "raw_edge": 26.4,
+        "sample_adjusted_edge": 27.56,
+        "confidence_adjusted_edge": 26.25,
+        "board_rank_score": 41.71,
+        "sample_reliability": 83,
+        "sample_size": 254,
+        "board_tier": "Main Board",
+        "season_hits": 39,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 254
+    },
+    {
+      "name": "Vilade",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 41.66,
+      "scorecard": {
+        "raw_edge": 29.79,
+        "sample_adjusted_edge": 32.13,
+        "confidence_adjusted_edge": 28.98,
+        "board_rank_score": 41.66,
+        "sample_reliability": 65,
+        "sample_size": 151,
+        "board_tier": "Main Board",
+        "season_hits": 35,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 151
+    },
+    {
+      "name": "Arenado",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 41.53,
+      "scorecard": {
+        "raw_edge": 26.19,
+        "sample_adjusted_edge": 26.57,
+        "confidence_adjusted_edge": 25.83,
+        "board_rank_score": 41.53,
+        "sample_reliability": 90,
+        "sample_size": 330,
+        "board_tier": "Main Board",
+        "season_hits": 72,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 330
+    },
+    {
+      "name": "Yastrzemski",
+      "team": "ATL",
+      "boardTier": "Main Board",
+      "boardRankScore": 40.95,
+      "scorecard": {
+        "raw_edge": 26.87,
+        "sample_adjusted_edge": 27.97,
+        "confidence_adjusted_edge": 26.64,
+        "board_rank_score": 40.95,
+        "sample_reliability": 83,
+        "sample_size": 254,
+        "board_tier": "Main Board",
+        "season_hits": 51,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 254
+    },
+    {
+      "name": "Song",
+      "team": "SD",
+      "boardTier": "Main Board",
+      "boardRankScore": 40.8,
+      "scorecard": {
+        "raw_edge": 27.07,
+        "sample_adjusted_edge": 36.97,
+        "confidence_adjusted_edge": 31.28,
+        "board_rank_score": 40.8,
+        "sample_reliability": 45,
+        "sample_size": 88,
+        "board_tier": "Main Board",
+        "season_hits": 17,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 88
+    },
+    {
+      "name": "Conine",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 40.68,
+      "scorecard": {
+        "raw_edge": 41.37,
+        "sample_adjusted_edge": 39.1,
+        "confidence_adjusted_edge": 32.75,
+        "board_rank_score": 40.68,
+        "sample_reliability": 42,
+        "sample_size": 80,
+        "board_tier": "Main Board",
+        "season_hits": 16,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 80
+    },
+    {
+      "name": "Gelof",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 40.62,
+      "scorecard": {
+        "raw_edge": 26.8,
+        "sample_adjusted_edge": 28.16,
+        "confidence_adjusted_edge": 26.74,
+        "board_rank_score": 40.62,
+        "sample_reliability": 82,
+        "sample_size": 246,
+        "board_tier": "Main Board",
+        "season_hits": 62,
+        "season_hr": 11
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 246
+    },
+    {
+      "name": "Young",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 40.61,
+      "scorecard": {
+        "raw_edge": 29.37,
+        "sample_adjusted_edge": 32.74,
+        "confidence_adjusted_edge": 29.44,
+        "board_rank_score": 40.61,
+        "sample_reliability": 64,
+        "sample_size": 148,
+        "board_tier": "Main Board",
+        "season_hits": 30,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 148
+    },
+    {
+      "name": "Loftin",
+      "team": "KC",
+      "boardTier": "Main Board",
+      "boardRankScore": 40.59,
+      "scorecard": {
+        "raw_edge": 25.11,
+        "sample_adjusted_edge": 28.78,
+        "confidence_adjusted_edge": 26.68,
+        "board_rank_score": 40.59,
+        "sample_reliability": 74,
+        "sample_size": 195,
+        "board_tier": "Main Board",
+        "season_hits": 41,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 195
+    },
+    {
+      "name": "Amaya",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.92,
+      "scorecard": {
+        "raw_edge": 27.46,
+        "sample_adjusted_edge": 31.0,
+        "confidence_adjusted_edge": 27.96,
+        "board_rank_score": 39.92,
+        "sample_reliability": 65,
+        "sample_size": 151,
+        "board_tier": "Main Board",
+        "season_hits": 29,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 151
+    },
+    {
+      "name": "Dom\u00ednguez",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.89,
+      "scorecard": {
+        "raw_edge": 26.54,
+        "sample_adjusted_edge": 31.5,
+        "confidence_adjusted_edge": 27.71,
+        "board_rank_score": 39.89,
+        "sample_reliability": 57,
+        "sample_size": 123,
+        "board_tier": "Main Board",
+        "season_hits": 26,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 123
+    },
+    {
+      "name": "Smith, P",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.59,
+      "scorecard": {
+        "raw_edge": 23.73,
+        "sample_adjusted_edge": 34.96,
+        "confidence_adjusted_edge": 29.67,
+        "board_rank_score": 39.59,
+        "sample_reliability": 46,
+        "sample_size": 89,
+        "board_tier": "Main Board",
+        "season_hits": 11,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 89
+    },
+    {
+      "name": "Crawford, J",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.59,
+      "scorecard": {
+        "raw_edge": 24.91,
+        "sample_adjusted_edge": 25.19,
+        "confidence_adjusted_edge": 24.41,
+        "board_rank_score": 39.59,
+        "sample_reliability": 89,
+        "sample_size": 317,
+        "board_tier": "Main Board",
+        "season_hits": 57,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 317
+    },
+    {
+      "name": "Crawford",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.54,
+      "scorecard": {
+        "raw_edge": 24.13,
+        "sample_adjusted_edge": 24.92,
+        "confidence_adjusted_edge": 24.15,
+        "board_rank_score": 39.54,
+        "sample_reliability": 89,
+        "sample_size": 317,
+        "board_tier": "Main Board",
+        "season_hits": 57,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 317
+    },
+    {
+      "name": "Wells, A",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.53,
+      "scorecard": {
+        "raw_edge": 24.16,
+        "sample_adjusted_edge": 26.42,
+        "confidence_adjusted_edge": 24.65,
+        "board_rank_score": 39.53,
+        "sample_reliability": 76,
+        "sample_size": 207,
+        "board_tier": "Main Board",
+        "season_hits": 27,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 207
+    },
+    {
+      "name": "Gurriel Jr.",
+      "team": "ARI",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.47,
+      "scorecard": {
+        "raw_edge": 22.71,
+        "sample_adjusted_edge": 28.79,
+        "confidence_adjusted_edge": 26.29,
+        "board_rank_score": 39.47,
+        "sample_reliability": 69,
+        "sample_size": 172,
+        "board_tier": "Main Board",
+        "season_hits": 35,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 172
+    },
+    {
+      "name": "Bregman",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.23,
+      "scorecard": {
+        "raw_edge": 23.66,
+        "sample_adjusted_edge": 23.15,
+        "confidence_adjusted_edge": 22.76,
+        "board_rank_score": 39.23,
+        "sample_reliability": 94,
+        "sample_size": 413,
+        "board_tier": "Main Board",
+        "season_hits": 85,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 413
+    },
+    {
+      "name": "Naylor, J",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 39.02,
+      "scorecard": {
+        "raw_edge": 23.98,
+        "sample_adjusted_edge": 23.76,
+        "confidence_adjusted_edge": 23.23,
+        "board_rank_score": 39.02,
+        "sample_reliability": 92,
+        "sample_size": 372,
+        "board_tier": "Main Board",
+        "season_hits": 85,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 372
+    },
+    {
+      "name": "Bazzana",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.87,
+      "scorecard": {
+        "raw_edge": 23.88,
+        "sample_adjusted_edge": 25.12,
+        "confidence_adjusted_edge": 24.0,
+        "board_rank_score": 38.87,
+        "sample_reliability": 84,
+        "sample_size": 263,
+        "board_tier": "Main Board",
+        "season_hits": 56,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 263
+    },
+    {
+      "name": "Dub\u00f3n",
+      "team": "ATL",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.82,
+      "scorecard": {
+        "raw_edge": 23.23,
+        "sample_adjusted_edge": 23.59,
+        "confidence_adjusted_edge": 22.99,
+        "board_rank_score": 38.82,
+        "sample_reliability": 91,
+        "sample_size": 354,
+        "board_tier": "Main Board",
+        "season_hits": 89,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 354
+    },
+    {
+      "name": "Smith",
+      "team": "TEX",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.8,
+      "scorecard": {
+        "raw_edge": 21.76,
+        "sample_adjusted_edge": 28.71,
+        "confidence_adjusted_edge": 25.58,
+        "board_rank_score": 38.8,
+        "sample_reliability": 61,
+        "sample_size": 138,
+        "board_tier": "Main Board",
+        "season_hits": 28,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 138
+    },
+    {
+      "name": "Caballero",
+      "team": "NYY",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.78,
+      "scorecard": {
+        "raw_edge": 21.62,
+        "sample_adjusted_edge": 22.84,
+        "confidence_adjusted_edge": 21.94,
+        "board_rank_score": 38.78,
+        "sample_reliability": 86,
+        "sample_size": 284,
+        "board_tier": "Main Board",
+        "season_hits": 64,
+        "season_hr": 10
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 284
+    },
+    {
+      "name": "March\u00e1n",
+      "team": "PHI",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.7,
+      "scorecard": {
+        "raw_edge": 23.45,
+        "sample_adjusted_edge": 34.77,
+        "confidence_adjusted_edge": 29.31,
+        "board_rank_score": 38.7,
+        "sample_reliability": 44,
+        "sample_size": 85,
+        "board_tier": "Main Board",
+        "season_hits": 9,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 85
+    },
+    {
+      "name": "Vaughn",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.55,
+      "scorecard": {
+        "raw_edge": 25.15,
+        "sample_adjusted_edge": 28.78,
+        "confidence_adjusted_edge": 26.2,
+        "board_rank_score": 38.55,
+        "sample_reliability": 68,
+        "sample_size": 163,
+        "board_tier": "Main Board",
+        "season_hits": 46,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 163
+    },
+    {
+      "name": "Mesa Jr.",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.3,
+      "scorecard": {
+        "raw_edge": 24.82,
+        "sample_adjusted_edge": 31.75,
+        "confidence_adjusted_edge": 27.13,
+        "board_rank_score": 38.3,
+        "sample_reliability": 48,
+        "sample_size": 94,
+        "board_tier": "Main Board",
+        "season_hits": 15,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 94
+    },
+    {
+      "name": "Antonacci",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.19,
+      "scorecard": {
+        "raw_edge": 26.9,
+        "sample_adjusted_edge": 25.95,
+        "confidence_adjusted_edge": 24.94,
+        "board_rank_score": 38.19,
+        "sample_reliability": 86,
+        "sample_size": 290,
+        "board_tier": "Main Board",
+        "season_hits": 73,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 290
+    },
+    {
+      "name": "Church",
+      "team": "STL",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.11,
+      "scorecard": {
+        "raw_edge": 22.44,
+        "sample_adjusted_edge": 24.36,
+        "confidence_adjusted_edge": 23.13,
+        "board_rank_score": 38.11,
+        "sample_reliability": 82,
+        "sample_size": 245,
+        "board_tier": "Main Board",
+        "season_hits": 56,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 245
+    },
+    {
+      "name": "Osuna, A",
+      "team": "TEX",
+      "boardTier": "Main Board",
+      "boardRankScore": 38.03,
+      "scorecard": {
+        "raw_edge": 20.2,
+        "sample_adjusted_edge": 25.34,
+        "confidence_adjusted_edge": 23.35,
+        "board_rank_score": 38.03,
+        "sample_reliability": 72,
+        "sample_size": 186,
+        "board_tier": "Main Board",
+        "season_hits": 41,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 186
+    },
+    {
+      "name": "Callihan, T",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.89,
+      "scorecard": {
+        "raw_edge": 26.51,
+        "sample_adjusted_edge": 34.38,
+        "confidence_adjusted_edge": 28.79,
+        "board_rank_score": 37.89,
+        "sample_reliability": 42,
+        "sample_size": 80,
+        "board_tier": "Main Board",
+        "season_hits": 18,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 80
+    },
+    {
+      "name": "Albies",
+      "team": "ATL",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.81,
+      "scorecard": {
+        "raw_edge": 21.55,
+        "sample_adjusted_edge": 21.7,
+        "confidence_adjusted_edge": 21.27,
+        "board_rank_score": 37.81,
+        "sample_reliability": 93,
+        "sample_size": 392,
+        "board_tier": "Main Board",
+        "season_hits": 96,
+        "season_hr": 14
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 392
+    },
+    {
+      "name": "Gonzales, N",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.65,
+      "scorecard": {
+        "raw_edge": 21.63,
+        "sample_adjusted_edge": 21.85,
+        "confidence_adjusted_edge": 21.3,
+        "board_rank_score": 37.65,
+        "sample_reliability": 91,
+        "sample_size": 356,
+        "board_tier": "Main Board",
+        "season_hits": 101,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 356
+    },
+    {
+      "name": "Taveras, L",
+      "team": "BAL",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.59,
+      "scorecard": {
+        "raw_edge": 21.24,
+        "sample_adjusted_edge": 22.83,
+        "confidence_adjusted_edge": 21.94,
+        "board_rank_score": 37.59,
+        "sample_reliability": 86,
+        "sample_size": 280,
+        "board_tier": "Main Board",
+        "season_hits": 58,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 280
+    },
+    {
+      "name": "Wong",
+      "team": "BOS",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.55,
+      "scorecard": {
+        "raw_edge": 23.21,
+        "sample_adjusted_edge": 30.13,
+        "confidence_adjusted_edge": 26.5,
+        "board_rank_score": 37.55,
+        "sample_reliability": 57,
+        "sample_size": 122,
+        "board_tier": "Main Board",
+        "season_hits": 30,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 122
+    },
+    {
+      "name": "Bailey",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.54,
+      "scorecard": {
+        "raw_edge": 22.44,
+        "sample_adjusted_edge": 26.16,
+        "confidence_adjusted_edge": 24.03,
+        "board_rank_score": 37.54,
+        "sample_reliability": 71,
+        "sample_size": 182,
+        "board_tier": "Main Board",
+        "season_hits": 30,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 182
+    },
+    {
+      "name": "Mack",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.53,
+      "scorecard": {
+        "raw_edge": 23.94,
+        "sample_adjusted_edge": 27.2,
+        "confidence_adjusted_edge": 24.76,
+        "board_rank_score": 37.53,
+        "sample_reliability": 68,
+        "sample_size": 163,
+        "board_tier": "Main Board",
+        "season_hits": 36,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 163
+    },
+    {
+      "name": "Rafaela",
+      "team": "BOS",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.39,
+      "scorecard": {
+        "raw_edge": 21.2,
+        "sample_adjusted_edge": 21.66,
+        "confidence_adjusted_edge": 21.12,
+        "board_rank_score": 37.39,
+        "sample_reliability": 91,
+        "sample_size": 349,
+        "board_tier": "Main Board",
+        "season_hits": 93,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 349
+    },
+    {
+      "name": "Lee, J",
+      "team": "SF",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.39,
+      "scorecard": {
+        "raw_edge": 21.04,
+        "sample_adjusted_edge": 21.91,
+        "confidence_adjusted_edge": 21.29,
+        "board_rank_score": 37.39,
+        "sample_reliability": 90,
+        "sample_size": 338,
+        "board_tier": "Main Board",
+        "season_hits": 98,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 338
+    },
+    {
+      "name": "Pratt",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.25,
+      "scorecard": {
+        "raw_edge": 26.98,
+        "sample_adjusted_edge": 33.87,
+        "confidence_adjusted_edge": 28.27,
+        "board_rank_score": 37.25,
+        "sample_reliability": 41,
+        "sample_size": 77,
+        "board_tier": "Main Board",
+        "season_hits": 15,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 77
+    },
+    {
+      "name": "Acu\u00f1a",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 37.23,
+      "scorecard": {
+        "raw_edge": 26.54,
+        "sample_adjusted_edge": 28.31,
+        "confidence_adjusted_edge": 25.62,
+        "board_rank_score": 37.23,
+        "sample_reliability": 66,
+        "sample_size": 156,
+        "board_tier": "Main Board",
+        "season_hits": 33,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 156
+    },
+    {
+      "name": "Fortes",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.93,
+      "scorecard": {
+        "raw_edge": 19.12,
+        "sample_adjusted_edge": 22.41,
+        "confidence_adjusted_edge": 20.97,
+        "board_rank_score": 36.93,
+        "sample_reliability": 77,
+        "sample_size": 214,
+        "board_tier": "Main Board",
+        "season_hits": 51,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 214
+    },
+    {
+      "name": "Marte, N",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.9,
+      "scorecard": {
+        "raw_edge": 23.53,
+        "sample_adjusted_edge": 28.48,
+        "confidence_adjusted_edge": 25.13,
+        "board_rank_score": 36.9,
+        "sample_reliability": 58,
+        "sample_size": 125,
+        "board_tier": "Main Board",
+        "season_hits": 24,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 125
+    },
+    {
+      "name": "Emerson",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.79,
+      "scorecard": {
+        "raw_edge": 20.38,
+        "sample_adjusted_edge": 27.05,
+        "confidence_adjusted_edge": 24.4,
+        "board_rank_score": 36.79,
+        "sample_reliability": 65,
+        "sample_size": 152,
+        "board_tier": "Main Board",
+        "season_hits": 28,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 152
+    },
+    {
+      "name": "Romo",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.78,
+      "scorecard": {
+        "raw_edge": 26.65,
+        "sample_adjusted_edge": 30.66,
+        "confidence_adjusted_edge": 26.79,
+        "board_rank_score": 36.78,
+        "sample_reliability": 55,
+        "sample_size": 115,
+        "board_tier": "Main Board",
+        "season_hits": 14,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 115
+    },
+    {
+      "name": "Arraez",
+      "team": "SF",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.57,
+      "scorecard": {
+        "raw_edge": 19.81,
+        "sample_adjusted_edge": 20.15,
+        "confidence_adjusted_edge": 19.75,
+        "board_rank_score": 36.57,
+        "sample_reliability": 93,
+        "sample_size": 384,
+        "board_tier": "Main Board",
+        "season_hits": 112,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 384
+    },
+    {
+      "name": "Vierling",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.44,
+      "scorecard": {
+        "raw_edge": 19.86,
+        "sample_adjusted_edge": 22.38,
+        "confidence_adjusted_edge": 21.25,
+        "board_rank_score": 36.44,
+        "sample_reliability": 82,
+        "sample_size": 249,
+        "board_tier": "Main Board",
+        "season_hits": 45,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 249
+    },
+    {
+      "name": "Williamson",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.42,
+      "scorecard": {
+        "raw_edge": 18.29,
+        "sample_adjusted_edge": 21.87,
+        "confidence_adjusted_edge": 20.47,
+        "board_rank_score": 36.42,
+        "sample_reliability": 77,
+        "sample_size": 211,
+        "board_tier": "Main Board",
+        "season_hits": 44,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 211
+    },
+    {
+      "name": "Jordan",
+      "team": "STL",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.35,
+      "scorecard": {
+        "raw_edge": 23.3,
+        "sample_adjusted_edge": 32.11,
+        "confidence_adjusted_edge": 26.81,
+        "board_rank_score": 36.35,
+        "sample_reliability": 41,
+        "sample_size": 77,
+        "board_tier": "Main Board",
+        "season_hits": 16,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 77
+    },
+    {
+      "name": "Torrens",
+      "team": "NYM",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.3,
+      "scorecard": {
+        "raw_edge": 17.86,
+        "sample_adjusted_edge": 23.7,
+        "confidence_adjusted_edge": 21.64,
+        "board_rank_score": 36.3,
+        "sample_reliability": 69,
+        "sample_size": 171,
+        "board_tier": "Main Board",
+        "season_hits": 34,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 171
+    },
+    {
+      "name": "Winn",
+      "team": "STL",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.28,
+      "scorecard": {
+        "raw_edge": 19.24,
+        "sample_adjusted_edge": 19.86,
+        "confidence_adjusted_edge": 19.36,
+        "board_rank_score": 36.28,
+        "sample_reliability": 91,
+        "sample_size": 343,
+        "board_tier": "Main Board",
+        "season_hits": 76,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 343
+    },
+    {
+      "name": "Pag\u00e9s, P",
+      "team": "STL",
+      "boardTier": "Main Board",
+      "boardRankScore": 36.09,
+      "scorecard": {
+        "raw_edge": 19.36,
+        "sample_adjusted_edge": 25.07,
+        "confidence_adjusted_edge": 22.76,
+        "board_rank_score": 36.09,
+        "sample_reliability": 67,
+        "sample_size": 159,
+        "board_tier": "Main Board",
+        "season_hits": 31,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 159
+    },
+    {
+      "name": "Su\u00e1rez, E",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 35.88,
+      "scorecard": {
+        "raw_edge": 19.15,
+        "sample_adjusted_edge": 21.26,
+        "confidence_adjusted_edge": 20.19,
+        "board_rank_score": 35.88,
+        "sample_reliability": 82,
+        "sample_size": 251,
+        "board_tier": "Main Board",
+        "season_hits": 46,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 251
+    },
+    {
+      "name": "Rocchio",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 35.78,
+      "scorecard": {
+        "raw_edge": 18.65,
+        "sample_adjusted_edge": 19.59,
+        "confidence_adjusted_edge": 19.04,
+        "board_rank_score": 35.78,
+        "sample_reliability": 90,
+        "sample_size": 341,
+        "board_tier": "Main Board",
+        "season_hits": 82,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 341
+    },
+    {
+      "name": "Outman",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 35.58,
+      "scorecard": {
+        "raw_edge": 18.98,
+        "sample_adjusted_edge": 26.81,
+        "confidence_adjusted_edge": 23.66,
+        "board_rank_score": 35.58,
+        "sample_reliability": 58,
+        "sample_size": 126,
+        "board_tier": "Main Board",
+        "season_hits": 18,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 126
+    },
+    {
+      "name": "Durbin",
+      "team": "BOS",
+      "boardTier": "Main Board",
+      "boardRankScore": 35.43,
+      "scorecard": {
+        "raw_edge": 18.1,
+        "sample_adjusted_edge": 20.01,
+        "confidence_adjusted_edge": 19.28,
+        "board_rank_score": 35.43,
+        "sample_reliability": 87,
+        "sample_size": 300,
+        "board_tier": "Main Board",
+        "season_hits": 61,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 300
+    },
+    {
+      "name": "Hoerner",
+      "team": "CHC",
+      "boardTier": "Main Board",
+      "boardRankScore": 35.4,
+      "scorecard": {
+        "raw_edge": 18.08,
+        "sample_adjusted_edge": 18.26,
+        "confidence_adjusted_edge": 17.95,
+        "board_rank_score": 35.4,
+        "sample_reliability": 94,
+        "sample_size": 405,
+        "board_tier": "Main Board",
+        "season_hits": 86,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 405
+    },
+    {
+      "name": "Triolo",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 35.16,
+      "scorecard": {
+        "raw_edge": 17.54,
+        "sample_adjusted_edge": 21.91,
+        "confidence_adjusted_edge": 20.37,
+        "board_rank_score": 35.16,
+        "sample_reliability": 75,
+        "sample_size": 199,
+        "board_tier": "Main Board",
+        "season_hits": 42,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 199
+    },
+    {
+      "name": "Montgomery, B",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 35.14,
+      "scorecard": {
+        "raw_edge": 23.18,
+        "sample_adjusted_edge": 29.81,
+        "confidence_adjusted_edge": 25.64,
+        "board_rank_score": 35.14,
+        "sample_reliability": 50,
+        "sample_size": 100,
+        "board_tier": "Main Board",
+        "season_hits": 20,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 100
+    },
+    {
+      "name": "Robles",
+      "team": "SEA",
+      "boardTier": "Main Board",
+      "boardRankScore": 34.96,
+      "scorecard": {
+        "raw_edge": 16.96,
+        "sample_adjusted_edge": 28.48,
+        "confidence_adjusted_edge": 24.33,
+        "board_rank_score": 34.96,
+        "sample_reliability": 48,
+        "sample_size": 94,
+        "board_tier": "Main Board",
+        "season_hits": 20,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 94
+    },
+    {
+      "name": "McNeil",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 34.93,
+      "scorecard": {
+        "raw_edge": 17.16,
+        "sample_adjusted_edge": 19.48,
+        "confidence_adjusted_edge": 18.71,
+        "board_rank_score": 34.93,
+        "sample_reliability": 86,
+        "sample_size": 288,
+        "board_tier": "Main Board",
+        "season_hits": 59,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 288
+    },
+    {
+      "name": "Marsee",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 34.81,
+      "scorecard": {
+        "raw_edge": 17.54,
+        "sample_adjusted_edge": 17.88,
+        "confidence_adjusted_edge": 17.48,
+        "board_rank_score": 34.81,
+        "sample_reliability": 92,
+        "sample_size": 375,
+        "board_tier": "Main Board",
+        "season_hits": 61,
+        "season_hr": 5
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 375
+    },
+    {
+      "name": "Wilson, J",
+      "team": "ATH",
+      "boardTier": "Main Board",
+      "boardRankScore": 34.45,
+      "scorecard": {
+        "raw_edge": 16.04,
+        "sample_adjusted_edge": 20.57,
+        "confidence_adjusted_edge": 19.3,
+        "board_rank_score": 34.45,
+        "sample_reliability": 78,
+        "sample_size": 222,
+        "board_tier": "Main Board",
+        "season_hits": 56,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 222
+    },
+    {
+      "name": "Walls",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.92,
+      "scorecard": {
+        "raw_edge": 13.91,
+        "sample_adjusted_edge": 17.18,
+        "confidence_adjusted_edge": 16.36,
+        "board_rank_score": 33.92,
+        "sample_reliability": 83,
+        "sample_size": 255,
+        "board_tier": "Main Board",
+        "season_hits": 48,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 255
+    },
+    {
+      "name": "Kwan",
+      "team": "CLE",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.76,
+      "scorecard": {
+        "raw_edge": 15.63,
+        "sample_adjusted_edge": 17.03,
+        "confidence_adjusted_edge": 16.55,
+        "board_rank_score": 33.76,
+        "sample_reliability": 90,
+        "sample_size": 339,
+        "board_tier": "Main Board",
+        "season_hits": 63,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 339
+    },
+    {
+      "name": "Edwards, X",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.58,
+      "scorecard": {
+        "raw_edge": 15.83,
+        "sample_adjusted_edge": 16.28,
+        "confidence_adjusted_edge": 15.96,
+        "board_rank_score": 33.58,
+        "sample_reliability": 93,
+        "sample_size": 392,
+        "board_tier": "Main Board",
+        "season_hits": 102,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 392
+    },
+    {
+      "name": "Meidroth",
+      "team": "CWS",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.57,
+      "scorecard": {
+        "raw_edge": 18.81,
+        "sample_adjusted_edge": 18.07,
+        "confidence_adjusted_edge": 17.72,
+        "board_rank_score": 33.57,
+        "sample_reliability": 93,
+        "sample_size": 376,
+        "board_tier": "Main Board",
+        "season_hits": 88,
+        "season_hr": 7
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 376
+    },
+    {
+      "name": "Mangum",
+      "team": "PIT",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.47,
+      "scorecard": {
+        "raw_edge": 14.22,
+        "sample_adjusted_edge": 18.12,
+        "confidence_adjusted_edge": 17.15,
+        "board_rank_score": 33.47,
+        "sample_reliability": 81,
+        "sample_size": 239,
+        "board_tier": "Main Board",
+        "season_hits": 65,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 239
+    },
+    {
+      "name": "McKinstry",
+      "team": "DET",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.4,
+      "scorecard": {
+        "raw_edge": 14.48,
+        "sample_adjusted_edge": 18.6,
+        "confidence_adjusted_edge": 17.56,
+        "board_rank_score": 33.4,
+        "sample_reliability": 80,
+        "sample_size": 233,
+        "board_tier": "Main Board",
+        "season_hits": 41,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 233
+    },
+    {
+      "name": "Hicks, L",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.33,
+      "scorecard": {
+        "raw_edge": 15.13,
+        "sample_adjusted_edge": 16.44,
+        "confidence_adjusted_edge": 15.98,
+        "board_rank_score": 33.33,
+        "sample_reliability": 90,
+        "sample_size": 328,
+        "board_tier": "Main Board",
+        "season_hits": 82,
+        "season_hr": 13
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 328
+    },
+    {
+      "name": "Simpson",
+      "team": "TB",
+      "boardTier": "Main Board",
+      "boardRankScore": 33.26,
+      "scorecard": {
+        "raw_edge": 13.1,
+        "sample_adjusted_edge": 14.74,
+        "confidence_adjusted_edge": 14.33,
+        "board_rank_score": 33.26,
+        "sample_reliability": 90,
+        "sample_size": 339,
+        "board_tier": "Main Board",
+        "season_hits": 86,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 339
+    },
+    {
+      "name": "Frelick",
+      "team": "MIL",
+      "boardTier": "Main Board",
+      "boardRankScore": 32.68,
+      "scorecard": {
+        "raw_edge": 13.65,
+        "sample_adjusted_edge": 15.92,
+        "confidence_adjusted_edge": 15.34,
+        "board_rank_score": 32.68,
+        "sample_reliability": 87,
+        "sample_size": 300,
+        "board_tier": "Main Board",
+        "season_hits": 62,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 300
+    },
+    {
+      "name": "Sanoja",
+      "team": "MIA",
+      "boardTier": "Main Board",
+      "boardRankScore": 32.34,
+      "scorecard": {
+        "raw_edge": 13.27,
+        "sample_adjusted_edge": 17.12,
+        "confidence_adjusted_edge": 16.16,
+        "board_rank_score": 32.34,
+        "sample_reliability": 80,
+        "sample_size": 232,
+        "board_tier": "Main Board",
+        "season_hits": 60,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 232
+    },
+    {
+      "name": "Arroyo",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 32.18,
+      "scorecard": {
+        "raw_edge": 11.82,
+        "sample_adjusted_edge": 24.39,
+        "confidence_adjusted_edge": 20.77,
+        "board_rank_score": 32.18,
+        "sample_reliability": 47,
+        "sample_size": 93,
+        "board_tier": "Main Board",
+        "season_hits": 21,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 93
+    },
+    {
+      "name": "Friedl",
+      "team": "CIN",
+      "boardTier": "Main Board",
+      "boardRankScore": 31.38,
+      "scorecard": {
+        "raw_edge": 11.25,
+        "sample_adjusted_edge": 16.55,
+        "confidence_adjusted_edge": 15.44,
+        "board_rank_score": 31.38,
+        "sample_reliability": 76,
+        "sample_size": 207,
+        "board_tier": "Main Board",
+        "season_hits": 31,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 207
+    },
+    {
+      "name": "Goodman",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 54.56,
+      "scorecard": {
+        "raw_edge": 58.37,
+        "sample_adjusted_edge": 47.32,
+        "confidence_adjusted_edge": 46.26,
+        "board_rank_score": 54.56,
+        "sample_reliability": 92,
+        "sample_size": 359,
+        "board_tier": "Watchlist",
+        "season_hits": 81,
+        "season_hr": 27
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 359
+    },
+    {
+      "name": "Campusano",
+      "team": "SD",
+      "boardTier": "Watchlist",
+      "boardRankScore": 44.43,
+      "scorecard": {
+        "raw_edge": 55.92,
+        "sample_adjusted_edge": 52.09,
+        "confidence_adjusted_edge": 43.19,
+        "board_rank_score": 44.43,
+        "sample_reliability": 39,
+        "sample_size": 72,
+        "board_tier": "Watchlist",
+        "season_hits": 20,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 72
+    },
+    {
+      "name": "Karros, K",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 41.03,
+      "scorecard": {
+        "raw_edge": 40.18,
+        "sample_adjusted_edge": 33.63,
+        "confidence_adjusted_edge": 32.5,
+        "board_rank_score": 41.03,
+        "sample_reliability": 88,
+        "sample_size": 306,
+        "board_tier": "Watchlist",
+        "season_hits": 69,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 306
+    },
+    {
+      "name": "Bowen",
+      "team": "SD",
+      "boardTier": "Watchlist",
+      "boardRankScore": 39.07,
+      "scorecard": {
+        "raw_edge": 49.99,
+        "sample_adjusted_edge": 46.6,
+        "confidence_adjusted_edge": 36.81,
+        "board_rank_score": 39.07,
+        "sample_reliability": 25,
+        "sample_size": 42,
+        "board_tier": "Watchlist",
+        "season_hits": 5,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 42
+    },
+    {
+      "name": "Rincones Jr.",
+      "team": "PHI",
+      "boardTier": "Watchlist",
+      "boardRankScore": 38.64,
+      "scorecard": {
+        "raw_edge": 43.3,
+        "sample_adjusted_edge": 43.91,
+        "confidence_adjusted_edge": 35.8,
+        "board_rank_score": 38.64,
+        "sample_reliability": 34,
+        "sample_size": 60,
+        "board_tier": "Watchlist",
+        "season_hits": 12,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 60
+    },
+    {
+      "name": "Jackson, A",
+      "team": "MIN",
+      "boardTier": "Watchlist",
+      "boardRankScore": 38.31,
+      "scorecard": {
+        "raw_edge": 34.35,
+        "sample_adjusted_edge": 43.4,
+        "confidence_adjusted_edge": 35.01,
+        "board_rank_score": 38.31,
+        "sample_reliability": 31,
+        "sample_size": 53,
+        "board_tier": "Watchlist",
+        "season_hits": 16,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 53
+    },
+    {
+      "name": "Schuemann",
+      "team": "NYY",
+      "boardTier": "Watchlist",
+      "boardRankScore": 38.26,
+      "scorecard": {
+        "raw_edge": 45.31,
+        "sample_adjusted_edge": 42.52,
+        "confidence_adjusted_edge": 34.55,
+        "board_rank_score": 38.26,
+        "sample_reliability": 33,
+        "sample_size": 59,
+        "board_tier": "Watchlist",
+        "season_hits": 10,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 59
+    },
+    {
+      "name": "Carrigg",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 35.07,
+      "scorecard": {
+        "raw_edge": 32.57,
+        "sample_adjusted_edge": 33.53,
+        "confidence_adjusted_edge": 29.02,
+        "board_rank_score": 35.07,
+        "sample_reliability": 52,
+        "sample_size": 105,
+        "board_tier": "Watchlist",
+        "season_hits": 27,
+        "season_hr": 4
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 105
+    },
+    {
+      "name": "Seigler",
+      "team": "BOS",
+      "boardTier": "Watchlist",
+      "boardRankScore": 34.41,
+      "scorecard": {
+        "raw_edge": 27.79,
+        "sample_adjusted_edge": 36.45,
+        "confidence_adjusted_edge": 30.02,
+        "board_rank_score": 34.41,
+        "sample_reliability": 37,
+        "sample_size": 66,
+        "board_tier": "Watchlist",
+        "season_hits": 17,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 66
+    },
+    {
+      "name": "Castro, W",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 34.32,
+      "scorecard": {
+        "raw_edge": 29.16,
+        "sample_adjusted_edge": 25.44,
+        "confidence_adjusted_edge": 24.58,
+        "board_rank_score": 34.32,
+        "sample_reliability": 88,
+        "sample_size": 311,
+        "board_tier": "Watchlist",
+        "season_hits": 74,
+        "season_hr": 6
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 311
+    },
+    {
+      "name": "McCarthy",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 34.3,
+      "scorecard": {
+        "raw_edge": 28.53,
+        "sample_adjusted_edge": 25.59,
+        "confidence_adjusted_edge": 24.58,
+        "board_rank_score": 34.3,
+        "sample_reliability": 86,
+        "sample_size": 290,
+        "board_tier": "Watchlist",
+        "season_hits": 80,
+        "season_hr": 9
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 290
+    },
+    {
+      "name": "Tolbert",
+      "team": "KC",
+      "boardTier": "Watchlist",
+      "boardRankScore": 34.06,
+      "scorecard": {
+        "raw_edge": 21.22,
+        "sample_adjusted_edge": 35.7,
+        "confidence_adjusted_edge": 29.0,
+        "board_rank_score": 34.06,
+        "sample_reliability": 33,
+        "sample_size": 57,
+        "board_tier": "Watchlist",
+        "season_hits": 19,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 57
+    },
+    {
+      "name": "Watson",
+      "team": "CLE",
+      "boardTier": "Watchlist",
+      "boardRankScore": 32.1,
+      "scorecard": {
+        "raw_edge": 22.19,
+        "sample_adjusted_edge": 32.31,
+        "confidence_adjusted_edge": 26.61,
+        "board_rank_score": 32.1,
+        "sample_reliability": 37,
+        "sample_size": 66,
+        "board_tier": "Watchlist",
+        "season_hits": 14,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 66
+    },
+    {
+      "name": "Kepler",
+      "team": "ARI",
+      "boardTier": "Watchlist",
+      "boardRankScore": 31.88,
+      "scorecard": {
+        "raw_edge": 58.72,
+        "sample_adjusted_edge": 50.08,
+        "confidence_adjusted_edge": 35.5,
+        "board_rank_score": 31.88,
+        "sample_reliability": 18,
+        "sample_size": 29,
+        "board_tier": "Watchlist",
+        "season_hits": 5,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 29
+    },
+    {
+      "name": "Rumfield",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 31.3,
+      "scorecard": {
+        "raw_edge": 24.14,
+        "sample_adjusted_edge": 21.3,
+        "confidence_adjusted_edge": 20.83,
+        "board_rank_score": 31.3,
+        "sample_reliability": 92,
+        "sample_size": 368,
+        "board_tier": "Watchlist",
+        "season_hits": 96,
+        "season_hr": 12
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 368
+    },
+    {
+      "name": "Tovar",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 30.83,
+      "scorecard": {
+        "raw_edge": 23.2,
+        "sample_adjusted_edge": 20.78,
+        "confidence_adjusted_edge": 20.2,
+        "board_rank_score": 30.83,
+        "sample_reliability": 90,
+        "sample_size": 329,
+        "board_tier": "Watchlist",
+        "season_hits": 62,
+        "season_hr": 8
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 329
+    },
+    {
+      "name": "Freeman, T",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 30.57,
+      "scorecard": {
+        "raw_edge": 22.7,
+        "sample_adjusted_edge": 22.14,
+        "confidence_adjusted_edge": 20.96,
+        "board_rank_score": 30.57,
+        "sample_reliability": 81,
+        "sample_size": 239,
+        "board_tier": "Watchlist",
+        "season_hits": 56,
+        "season_hr": 3
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 239
+    },
+    {
+      "name": "Trevino",
+      "team": "CIN",
+      "boardTier": "Watchlist",
+      "boardRankScore": 28.75,
+      "scorecard": {
+        "raw_edge": 11.26,
+        "sample_adjusted_edge": 26.47,
+        "confidence_adjusted_edge": 21.8,
+        "board_rank_score": 28.75,
+        "sample_reliability": 37,
+        "sample_size": 67,
+        "board_tier": "Watchlist",
+        "season_hits": 16,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 67
+    },
+    {
+      "name": "Gonzalez, R",
+      "team": "BOS",
+      "boardTier": "Watchlist",
+      "boardRankScore": 27.76,
+      "scorecard": {
+        "raw_edge": 33.27,
+        "sample_adjusted_edge": 42.16,
+        "confidence_adjusted_edge": 29.88,
+        "board_rank_score": 27.76,
+        "sample_reliability": 18,
+        "sample_size": 28,
+        "board_tier": "Watchlist",
+        "season_hits": 8,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 28
+    },
+    {
+      "name": "Fulford",
+      "team": "COL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 27.47,
+      "scorecard": {
+        "raw_edge": 22.43,
+        "sample_adjusted_edge": 30.02,
+        "confidence_adjusted_edge": 24.56,
+        "board_rank_score": 27.47,
+        "sample_reliability": 35,
+        "sample_size": 63,
+        "board_tier": "Watchlist",
+        "season_hits": 10,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 63
+    },
+    {
+      "name": "Cauley",
+      "team": "TEX",
+      "boardTier": "Watchlist",
+      "boardRankScore": 26.95,
+      "scorecard": {
+        "raw_edge": 26.53,
+        "sample_adjusted_edge": 39.76,
+        "confidence_adjusted_edge": 27.57,
+        "board_rank_score": 26.95,
+        "sample_reliability": 12,
+        "sample_size": 18,
+        "board_tier": "Watchlist",
+        "season_hits": 3,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 18
+    },
+    {
+      "name": "Eaton",
+      "team": "BOS",
+      "boardTier": "Watchlist",
+      "boardRankScore": 26.62,
+      "scorecard": {
+        "raw_edge": 25.95,
+        "sample_adjusted_edge": 38.5,
+        "confidence_adjusted_edge": 27.58,
+        "board_rank_score": 26.62,
+        "sample_reliability": 21,
+        "sample_size": 34,
+        "board_tier": "Watchlist",
+        "season_hits": 4,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 34
+    },
+    {
+      "name": "Jarvis",
+      "team": "ATL",
+      "boardTier": "Watchlist",
+      "boardRankScore": 26.41,
+      "scorecard": {
+        "raw_edge": 26.03,
+        "sample_adjusted_edge": 40.09,
+        "confidence_adjusted_edge": 27.9,
+        "board_rank_score": 26.41,
+        "sample_reliability": 13,
+        "sample_size": 20,
+        "board_tier": "Watchlist",
+        "season_hits": 4,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 20
+    },
+    {
+      "name": "Perez, J",
+      "team": "CWS",
+      "boardTier": "Watchlist",
+      "boardRankScore": 26.15,
+      "scorecard": {
+        "raw_edge": 39.73,
+        "sample_adjusted_edge": 39.08,
+        "confidence_adjusted_edge": 27.7,
+        "board_rank_score": 26.15,
+        "sample_reliability": 18,
+        "sample_size": 29,
+        "board_tier": "Watchlist",
+        "season_hits": 5,
+        "season_hr": 2
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 29
+    },
+    {
+      "name": "Kuroda-Grauer",
+      "team": "ATH",
+      "boardTier": "Watchlist",
+      "boardRankScore": 26.14,
+      "scorecard": {
+        "raw_edge": 26.16,
+        "sample_adjusted_edge": 38.01,
+        "confidence_adjusted_edge": 27.04,
+        "board_rank_score": 26.14,
+        "sample_reliability": 19,
+        "sample_size": 31,
+        "board_tier": "Watchlist",
+        "season_hits": 15,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 31
+    },
+    {
+      "name": "Cavanaugh",
+      "team": "SF",
+      "boardTier": "Watchlist",
+      "boardRankScore": 26.02,
+      "scorecard": {
+        "raw_edge": 18.94,
+        "sample_adjusted_edge": 38.43,
+        "confidence_adjusted_edge": 27.04,
+        "board_rank_score": 26.02,
+        "sample_reliability": 16,
+        "sample_size": 26,
+        "board_tier": "Watchlist",
+        "season_hits": 4,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 26
+    },
+    {
+      "name": "Roden",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 23.77,
+      "scorecard": {
+        "raw_edge": 72.23,
+        "sample_adjusted_edge": 53.14,
+        "confidence_adjusted_edge": 32.51,
+        "board_rank_score": 23.77,
+        "sample_reliability": 3,
+        "sample_size": 5,
+        "board_tier": "Deep Longshot",
+        "season_hits": 2,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "estimated",
+        "seasonStatsVerified": true
+      },
+      "sample": 5
+    },
+    {
+      "name": "Maile",
+      "team": "KC",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 22.62,
+      "scorecard": {
+        "raw_edge": 49.81,
+        "sample_adjusted_edge": 48.13,
+        "confidence_adjusted_edge": 29.45,
+        "board_rank_score": 22.62,
+        "sample_reliability": 3,
+        "sample_size": 5,
+        "board_tier": "Deep Longshot",
+        "season_hits": 1,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 5
+    },
+    {
+      "name": "Flores Jr.",
+      "team": "PIT",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.96,
+      "scorecard": {
+        "raw_edge": 62.02,
+        "sample_adjusted_edge": 49.09,
+        "confidence_adjusted_edge": 30.04,
+        "board_rank_score": 21.96,
+        "sample_reliability": 3,
+        "sample_size": 5,
+        "board_tier": "Deep Longshot",
+        "season_hits": 2,
+        "season_hr": 1
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 5
+    },
+    {
+      "name": "Martin",
+      "team": "MIN",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 21.91,
+      "scorecard": {
+        "raw_edge": 28.34,
+        "sample_adjusted_edge": 48.35,
+        "confidence_adjusted_edge": 29.81,
+        "board_rank_score": 21.91,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Walker, J",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.44,
+      "scorecard": {
+        "raw_edge": 63.75,
+        "sample_adjusted_edge": 45.75,
+        "confidence_adjusted_edge": 28.21,
+        "board_rank_score": 20.44,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "D\u00edaz, E",
+      "team": "TEX",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 20.3,
+      "scorecard": {
+        "raw_edge": 32.77,
+        "sample_adjusted_edge": 42.85,
+        "confidence_adjusted_edge": 26.42,
+        "board_rank_score": 20.3,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Harris, B",
+      "team": "BOS",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.68,
+      "scorecard": {
+        "raw_edge": 40.01,
+        "sample_adjusted_edge": 40.42,
+        "confidence_adjusted_edge": 24.83,
+        "board_rank_score": 19.68,
+        "sample_reliability": 4,
+        "sample_size": 6,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 6
+    },
+    {
+      "name": "Smith, D",
+      "team": "ATL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.66,
+      "scorecard": {
+        "raw_edge": 26.21,
+        "sample_adjusted_edge": 42.94,
+        "confidence_adjusted_edge": 26.47,
+        "board_rank_score": 19.66,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Gilbert",
+      "team": "SF",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.26,
+      "scorecard": {
+        "raw_edge": 22.23,
+        "sample_adjusted_edge": 41.72,
+        "confidence_adjusted_edge": 25.72,
+        "board_rank_score": 19.26,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Lara",
+      "team": "MIL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 19.25,
+      "scorecard": {
+        "raw_edge": 22.68,
+        "sample_adjusted_edge": 39.07,
+        "confidence_adjusted_edge": 24.18,
+        "board_rank_score": 19.25,
+        "sample_reliability": 6,
+        "sample_size": 9,
+        "board_tier": "Deep Longshot",
+        "season_hits": 2,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "verified",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": true
+      },
+      "sample": 9
+    },
+    {
+      "name": "Rogers",
+      "team": "DET",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.54,
+      "scorecard": {
+        "raw_edge": 23.6,
+        "sample_adjusted_edge": 39.49,
+        "confidence_adjusted_edge": 24.35,
+        "board_rank_score": 18.54,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    },
+    {
+      "name": "Ferm\u00edn",
+      "team": "STL",
+      "boardTier": "Deep Longshot",
+      "boardRankScore": 18.18,
+      "scorecard": {
+        "raw_edge": 16.69,
+        "sample_adjusted_edge": 38.2,
+        "confidence_adjusted_edge": 23.55,
+        "board_rank_score": 18.18,
+        "sample_reliability": 5,
+        "sample_size": 0,
+        "board_tier": "Deep Longshot",
+        "season_hits": 0,
+        "season_hr": 0
+      },
+      "provenance": {
+        "pitcherFieldsUsed": [
+          "barrelA",
+          "hardHitA"
+        ],
+        "isoStatus": "estimated",
+        "xwobaconStatus": "calculated",
+        "seasonStatsVerified": false
+      },
+      "sample": 0
+    }
+  ]
+}
